@@ -68,7 +68,7 @@
 (1) Not sure if 2D SCAD functions are supported.
 
 ***
-### Test Results for Browsers on Applie iPad iOS (8.3)
+### Test Results for Browsers on Apple iPad iOS (8.3)
     |                Example                        | Opera   | Chrome | Safari  |
     | OpenJSCAD.org Logo                            | Pass    | Pass   | Pass    |
     | OpenJSCAD.org Logo (AMF)                      | Pass    | Pass   | Pass    |
@@ -104,7 +104,7 @@
     | Interactive Params: Grille                    | Pass    | Pass   | Pass    |
     | Interactive Params: Axis Coupler              | Pass    | Pass   | Pass    |
     | Interactive Params: Lamp Shade                | Pass    | Pass   | Pass    |
-    | Interactive Params: Celtic Knot Ring          | Pass    | Fail(3) | Fail(1) |
+    | Interactive Params: Celtic Knot Ring          | Fail(4) | Fail(3) | Fail(1) |
     | Interactive Params: Stepper Motor             | Pass    | Pass    | Pass    |
     | Interactive Params: iPhone4 Case              | Pass    | Pass    | Pass    |
     | Interactive Params: Name Plate                | Pass    | Pass    | Pass    |
@@ -112,12 +112,13 @@
     | Recursive Include(): Platonics                | Pass    | Pass    | Pass    |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    | Pass    | Pass    |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass    | Pass    |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Fail(2) | Fail(2) |
-    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Fail(2) | Fail(2) |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(2) | Fail(2) | Fail(2) |
+    | 3D Model: Yoda (RichRap) (STL)                | Fail(2) | Fail(2) | Fail(2) |
 
 (1) Safari reloads page
 
-(2) Safari / Chrome stop processing with "Maximum call stack size exceeded"
+(2) Safari / Chrome / Opera stop processing with "Maximum call stack size exceeded"
 
 (3) Chrome crashes with black screen. Restarting says "Chrome did not shutdown correctly"
 
+(4) Opera Mini crashes with black screen. No message on restart.
