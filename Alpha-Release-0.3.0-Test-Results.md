@@ -58,9 +58,11 @@
 ***
 ### Test Results for CLI (openjscad script) on Mac OS X
 
-    |       Input     | JSCAD | STL ASCII | STL Binary | AMF  |
-    | JSCAD script    | Pass  | Pass      | Pass       | Pass |
-    | SCAD script     | Pass  | Pass      | Pass       | Pass |
-    | STL ASCII file  | Pass  | Pass      | Pass       | Pass |
-    | STL Binary file | Pass  | Pass      | Pass       | Pass |
-    | AMF file        | Pass  | Pass      | Pass       | Pass |
+    |       Input     | JSCAD | STL ASCII | STL Binary | AMF  | DXF  |
+    | JSCAD script    | Pass  | Pass      | Pass       | Pass | Pass |
+    | SCAD script     | Pass  | Pass      | Pass       | Pass | (1)  |
+    | STL ASCII file  | Pass  | Pass      | Pass       | Pass | -na- |
+    | STL Binary file | Pass  | Pass      | Pass       | Pass | -na- |
+    | AMF file        | Pass  | Pass      | Pass       | Pass | -na- |
+
+(1) Not sure if 2D SCAD functions are supported.
