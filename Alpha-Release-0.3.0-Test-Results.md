@@ -1,8 +1,4 @@
 ### Test Results for Browsers on Mac OS X (10.10.3)
-* Firefox 37.0.2
-* Chrome 43.0.2357.130
-* Safari 8.0.5
-
     |                Example                        | Firefox | Chrome | Safari |
     | OpenJSCAD.org Logo                            | Pass    | Pass   | Pass   |
     | OpenJSCAD.org Logo (AMF)                      | Pass    | Pass   | Pass   |
@@ -70,3 +66,54 @@
     | AMF file        | Pass  | Pass      | Pass       | Pass | -na- |
 
 (1) Not sure if 2D SCAD functions are supported.
+
+***
+### Test Results for Browsers on Applie iPad iOS (8.3)
+    |                Example                        | Opera   | Chrome | Safari  |
+    | OpenJSCAD.org Logo                            | Pass    | Pass   | Pass    |
+    | OpenJSCAD.org Logo (AMF)                      | Pass    | Pass   | Pass    |
+    | Sphere with cutouts                           | Pass    | Pass   | Pass    |
+    | Sphere with cutouts (OpenSCAD)                | Pass    | Pass   | Pass    |
+    | Cone with cutouts                             | Pass    | Pass   | Pass    |
+    | Cone with cutouts (OpenSCAD)                  | Pass    | Pass   | Pass    |
+    | Cube with cutouts                             | Pass    | Pass   | Pass    |
+    | Cube with cutouts (OpenSCAD)                  | Pass    | Pass   | Pass    | 
+    | Pavillon                                      | Pass    | Pass   | Pass    |
+    | Lookup()                                      | Pass    | Pass   | Pass    |
+    | Expand()                                      | Pass    | Pass   | Pass    |
+    | Rectangular_extrude()                         | Pass    | Pass   | Pass    |
+    | Linear_extrude()                              | Pass    | Pass   | Pass    |
+    | Rotate_extrude()                              | Pass    | Pass   | Pass    |
+    | Polyhedron()                                  | Pass    | Pass   | Pass    |
+    | Hull()                                        | Pass    | Pass   | Pass    |
+    | Chain_hull()                                  | Pass    | Pass   | Pass    |
+    | Torus()                                       | Pass    | Pass   | Pass    |
+    | Vector_text()                                 | Pass    | Pass   | Pass    |
+    | Transparency                                  | Pass    | Pass   | Pass    |
+    | Transparency (AMF)                            | Pass    | Pass   | Pass    |
+    | Transparency 2                                | Pass    | Pass   | Pass    |
+    | SolidFromSlices(): Double Screw               | Pass    | Pass   | Pass    |
+    | SolidFromSlices(): 4 to 3                     | Pass    | Pass   | Pass    |
+    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass   | Pass    |
+    | SolidFromSlices(): Spring                     | Pass    | Pass   | Pass    |
+    | SolidFromSlices(): Tor (multi-color)          | Pass    | Pass   | Pass    |
+    | SolidFromSlices(): Rose Curve                 | Pass    | Pass   | Pass    | 
+    | Interactive Params: Servo Motor               | Pass    | Pass   | Pass    |
+    | Interactive Params: Gear                      | Pass    | Pass   | Pass    |
+    | Interactive Params: S Hook                    | Pass    | Pass   | Pass    |
+    | Interactive Params: Grille                    | Pass    | Pass   | Pass    |
+    | Interactive Params: Axis Coupler              | Pass    | Pass   | Pass    |
+    | Interactive Params: Lamp Shade                | Pass    | Pass   | Pass    |
+    | Interactive Params: Celtic Knot Ring          | Pass    | Pass   | Fail(1) |
+    | Interactive Params: Stepper Motor             | Pass    | Pass   | Pass    |
+    | Interactive Params: iPhone4 Case              | Pass    | Pass   | Pass    |
+    | Interactive Params: Name Plate                | Pass    | Pass   | Pass    |
+    | Globe                                         | Fail(1) | Pass   | Pass    | 
+    | Recursive Include(): Platonics                | Fail(1) | Pass   | Pass    |
+    | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    | Pass   | Pass    |
+    | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass   | Pass    |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | Fail(2) |
+    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Fail(2) |
+
+(1) Safari reloads page
+(2) Safari stops processing with "Maximum stack size exceeded"
