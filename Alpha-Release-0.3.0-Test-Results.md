@@ -1,4 +1,8 @@
 ### Test Results for Browsers on Mac OS X (10.10.3)
+* Firefox 37.0.2
+* Chrome 43.0.2357.130
+* Safari 8.0.5
+
     |                Example                        | Firefox | Chrome | Safari |
     | OpenJSCAD.org Logo                            | Pass    | Pass   | Pass   |
     | OpenJSCAD.org Logo (AMF)                      | Pass    | Pass   | Pass   |
