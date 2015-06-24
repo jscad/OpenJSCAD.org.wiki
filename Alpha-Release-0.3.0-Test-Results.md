@@ -63,6 +63,4 @@
     | SCAD script     | Pass  | Pass      | Pass       | Pass |
     | STL ASCII file  | Pass  | Pass      | Pass       | Pass |
     | STL Binary file | Pass  | Pass      | Pass       | Pass |
-    | AMF file        | 
-
-
+    | AMF file        | Pass  | Pass      | Pass       | Pass |
