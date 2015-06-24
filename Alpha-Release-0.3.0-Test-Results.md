@@ -116,4 +116,5 @@
     | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Fail(2) |
 
 (1) Safari reloads page
+
 (2) Safari stops processing with "Maximum stack size exceeded"
