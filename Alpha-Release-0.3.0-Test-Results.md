@@ -122,3 +122,11 @@
 (3) Chrome crashes with black screen. Restarting says "Chrome did not shutdown correctly"
 
 (4) Opera Mini crashes with black screen. No message on restart.
+
+    | Download Format | Firefox | Chrome  | Safari  |
+    | STL ASCII       | Fail(1) | Fail(1) | Fail(1) |
+    | STL Binary      | Fail(1) | Fail(1) | Fail(1) |
+    | AMF             | Fail(1) | Fail(1) | Fail(1) |
+    | X3D             | Fail(1) | Fail(1) | Fail(1) |
+
+(1) Downloading is not possible. Reason unknown.
