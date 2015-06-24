@@ -1,4 +1,4 @@
-### Test Results for Browsers on Mac OS X
+### Test Results for Browsers on Mac OS X (10.10.3)
     |                Example                        | Firefox | Chrome | Safari |
     | OpenJSCAD.org Logo                            | Pass    | Pass   | Pass   |
     | OpenJSCAD.org Logo (AMF)                      | Pass    | Pass   | Pass   |
