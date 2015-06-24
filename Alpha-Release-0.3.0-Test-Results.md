@@ -104,17 +104,20 @@
     | Interactive Params: Grille                    | Pass    | Pass   | Pass    |
     | Interactive Params: Axis Coupler              | Pass    | Pass   | Pass    |
     | Interactive Params: Lamp Shade                | Pass    | Pass   | Pass    |
-    | Interactive Params: Celtic Knot Ring          | Pass    | Pass   | Fail(1) |
-    | Interactive Params: Stepper Motor             | Pass    | Pass   | Pass    |
-    | Interactive Params: iPhone4 Case              | Pass    | Pass   | Pass    |
-    | Interactive Params: Name Plate                | Pass    | Pass   | Pass    |
-    | Globe                                         | Fail(1) | Pass   | Pass    | 
-    | Recursive Include(): Platonics                | Fail(1) | Pass   | Pass    |
-    | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    | Pass   | Pass    |
-    | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass   | Pass    |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | Fail(2) |
-    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Fail(2) |
+    | Interactive Params: Celtic Knot Ring          | Pass    | Fail(3) | Fail(1) |
+    | Interactive Params: Stepper Motor             | Pass    | Pass    | Pass    |
+    | Interactive Params: iPhone4 Case              | Pass    | Pass    | Pass    |
+    | Interactive Params: Name Plate                | Pass    | Pass    | Pass    |
+    | Globe                                         | Pass    | Pass    | Pass    | 
+    | Recursive Include(): Platonics                | Pass    | Pass    | Pass    |
+    | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    | Pass    | Pass    |
+    | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass    | Pass    |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Fail(2) | Fail(2) |
+    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Fail(2) | Fail(2) |
 
 (1) Safari reloads page
 
-(2) Safari stops processing with "Maximum stack size exceeded"
+(2) Safari / Chrome stop processing with "Maximum call stack size exceeded"
+
+(3) Chrome crashes with black screen. Restarting says "Chrome did not shutdown correctly"
+
