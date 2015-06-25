@@ -58,14 +58,18 @@
 ***
 ### Test Results for CLI (openjscad script) on Mac OS X
 
-    |       Input     | JSCAD | STL ASCII | STL Binary | AMF  | DXF  |
-    | JSCAD script    | Pass  | Pass      | Pass       | Pass | Pass |
-    | SCAD script     | Pass  | Pass      | Pass       | Pass | (1)  |
-    | STL ASCII file  | Pass  | Pass      | Pass       | Pass | -na- |
-    | STL Binary file | Pass  | Pass      | Pass       | Pass | -na- |
-    | AMF file        | Pass  | Pass      | Pass       | Pass | -na- |
+    |       Input     | JSCAD | STL ASCII | STL Binary | AMF     | DXF  |
+    | JSCAD script    | Pass  | Pass      | Pass       | Pass    | Pass |
+    | JSCAD w/ params | -na-  | Pass      | Pass       | Pass    | -na- |
+    | JSCAD w/ include| -na-  | Pass(2)   | Pass(2)    | Pass(2) | -na- |
+    | SCAD script     | Pass  | Pass      | Pass       | Pass    | (1)  |
+    | STL ASCII file  | Pass  | Pass      | Pass       | Pass    | -na- |
+    | STL Binary file | Pass  | Pass      | Pass       | Pass    | -na- |
+    | AMF file        | Pass  | Pass      | Pass       | Pass    | -na- |
 
 (1) Not sure if 2D SCAD functions are supported.
+
+(2) Only one include is supported. Multiple include statements are not possible.
 
 ***
 ### Test Results for Browsers on Apple iPad iOS (8.3)
