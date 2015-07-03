@@ -1,3 +1,3 @@
-# Browser Performance
+### Browser Performance
 
-# CLI Performance
+### CLI Performance
