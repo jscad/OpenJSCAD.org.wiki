@@ -38,14 +38,12 @@
     | Interactive Params: Stepper Motor             | Pass    | Pass   | Pass   |
     | Interactive Params: iPhone4 Case              | Pass    | Pass   | Pass   |
     | Interactive Params: Name Plate                | Pass    | Pass   | Pass   |
-    | Globe                                         | Fail(1) | Pass   | Pass   |
-    | Recursive Include(): Platonics                | Fail(1) | Pass   | Pass   |
+    | Globe                                         | Pass    | Pass   | Pass   |
+    | Recursive Include(): Platonics                | Pass    | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass   | Pass   |
     | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | Pass   |
     | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Pass   |
-
-(1) Firefox fails with "Error: Script file not found: http://.../openjscad/platonics/maths_geodesic.jscad"
 
     | Download Format | Firefox | Chrome | Safari  |
     | STL ASCII       | Pass    | Pass   | Fail(1) |
