@@ -51,7 +51,7 @@
     | AMF             | Pass    | Pass   | Fail(1) |
     | X3D             | Pass    | Pass   | Fail(1) |
 
-(1) Safari fails to download all formats. No error messages.
+(1) Safari fails to download all formats. No error messages. This is a known limitation of Safari, which only Apple can fix.
 
 ***
 ### Test Results for CLI (openjscad script) on Mac OS X
