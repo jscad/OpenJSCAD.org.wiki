@@ -4,6 +4,7 @@
 ### CLI Performance
 
 ./openjscad examples/benchmark.jscad
+
     |Version     0.018          0.3.0	
     |spheres      113.64         208.33	per sec
     |cubes       2000.00        1000.00	per sec
