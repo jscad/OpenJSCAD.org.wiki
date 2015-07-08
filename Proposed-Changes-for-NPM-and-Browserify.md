@@ -8,7 +8,13 @@ This page details the changes required to move OpenJSCAD.org to more modern vers
 ## Restructure Source into Modules
 1. Remove all global variables
 1. Break dependencies between modules
+  1. Add version to each module
+  1. Import dependencies if required
 1. Move functions to appropriate module if necessary
+  1. Proposed modules
+    1. SCAD functions (all)
+    1. OpenJsCad CAD functions (TBD; those functions required by CLI?)
+    1. OpenJsCad Viewer functions (viewer class)
 1. Add 'namespace' to functions if necessary
 1. Export functions for use in NODEJS, etc.
 
