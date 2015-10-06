@@ -1,4 +1,7 @@
 ### Test Results for Browsers on Mac OS X (10.10.4)
+
+TO BE CONFIRMED
+
     |                Example                        | Firefox | Chrome | Safari | Opera  |
     | OpenJSCAD.org Logo                            | Pass    | Pass   | Pass   | Pass   |
     | OpenJSCAD.org Logo (AMF)                      | Pass    | Pass   | Pass   | Pass   |
@@ -71,6 +74,9 @@
 
 ***
 ### Test Results for Browsers on Apple iPad iOS (8.3)
+
+TO BE CONFIRMED
+
     |                Example                        | Opera   | Chrome  | Safari  |
     | OpenJSCAD.org Logo                            | Pass    | Pass    | Pass    |
     | OpenJSCAD.org Logo (AMF)                      | Pass    | Pass    | Pass    |
