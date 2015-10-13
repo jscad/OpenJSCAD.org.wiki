@@ -1,6 +1,5 @@
 ### Test Results for Browsers on Mac OS X (10.10.4)
-
-TO BE CONFIRMED
+Completed 2015.10.13
 
     |                Example                        | Firefox | Chrome | Safari | Opera  |
     | OpenJSCAD.org Logo                            | Pass    | Pass   | Pass   | Pass   |
@@ -60,8 +59,7 @@ TO BE CONFIRMED
 
 ***
 ### Test Results for CLI (openjscad script) on Mac OS X
-
-CONFIRMED
+Completed 2015.10.13
 
     |  Input/Output   | JSCAD | STL ASCII | STL Binary | AMF     | DXF  |
     | JSCAD script    | Pass  | Pass      | Pass       | Pass    | Pass |
