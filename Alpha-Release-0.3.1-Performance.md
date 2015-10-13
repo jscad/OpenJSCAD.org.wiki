@@ -8,11 +8,11 @@ _Note: Larger numbers indicate better performance._
 ./openjscad examples/benchmark.jscad
 
     |Version     0.3.0          0.3.1
-    |spheres     208.33         206.1209 iterations per sec
-    |cubes      1000.00        1104.6864 iterations per sec
-    |cylinders  1250.00        1182.1460 iterations per sec
-    |toruses     125.00         137.0786 iterations per sec
-    |total      2583.33        2360.0319 score
+    |cubes                     2606.5999 iterations per second
+    |cylinders                  832.5357 iterations per second
+    |spheres                    215.0455 iterations per second
+    |torus                      179.1937 iterations per second
+    |total                     3833.3750 score
 
 #### CSG Primitives
 ./openjscad examples/benchmark_csg.jscad
