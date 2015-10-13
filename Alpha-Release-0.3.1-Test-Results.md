@@ -104,7 +104,7 @@ TO BE CONFIRMED
     | Transparency 2                                | Pass    | Pass    | Pass    |
     | SolidFromSlices(): Double Screw               | Pass    | Pass    | Pass    |
     | SolidFromSlices(): 4 to 3                     | Pass    | Pass    | Pass    |
-    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass    | Pass    |
+    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass    | (5)     |
     | SolidFromSlices(): Spring                     | Pass    | Pass    | Pass    |
     | SolidFromSlices(): Tor (multi-color)          | Pass    | Pass    | Pass    |
     | SolidFromSlices(): Rose Curve                 | Pass    | Pass    | Pass    | 
@@ -132,6 +132,8 @@ TO BE CONFIRMED
 (3) Chrome crashes with black screen. Restarting says "Chrome did not shutdown correctly"
 
 (4) Opera Mini crashes with black screen. No message on restart.
+
+(5) Exception thrown in Javascript with "Area is not closed!"
 
     | Download Format | Opera   | Chrome  | Safari  |
     | STL ASCII       | Fail(1) | Fail(1) | Fail(1) |
