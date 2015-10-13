@@ -76,8 +76,7 @@ Completed 2015.10.13
 
 ***
 ### Test Results for Browsers on Apple iPad iOS (8.3)
-
-TO BE CONFIRMED
+Completed 2015.10.13
 
     |                Example                        | Opera   | Chrome  | Safari  |
     | OpenJSCAD.org Logo                            | Pass    | Pass    | Pass    |
@@ -104,7 +103,7 @@ TO BE CONFIRMED
     | Transparency 2                                | Pass    | Pass    | Pass    |
     | SolidFromSlices(): Double Screw               | Pass    | Pass    | Pass    |
     | SolidFromSlices(): 4 to 3                     | Pass    | Pass    | Pass    |
-    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass    | (5)     |
+    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass    | Fail(5) |
     | SolidFromSlices(): Spring                     | Pass    | Pass    | Pass    |
     | SolidFromSlices(): Tor (multi-color)          | Pass    | Pass    | Pass    |
     | SolidFromSlices(): Rose Curve                 | Pass    | Pass    | Pass    | 
