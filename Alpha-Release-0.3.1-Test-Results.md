@@ -59,6 +59,8 @@ TO BE CONFIRMED
 ***
 ### Test Results for CLI (openjscad script) on Mac OS X
 
+CONFIRMED
+
     |  Input/Output   | JSCAD | STL ASCII | STL Binary | AMF     | DXF  |
     | JSCAD script    | Pass  | Pass      | Pass       | Pass    | Pass |
     | JSCAD w/ params | -na-  | Pass      | Pass       | Pass    | -na- |
