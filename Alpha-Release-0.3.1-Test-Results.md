@@ -55,6 +55,7 @@ TO BE CONFIRMED
     | X3D             | Pass    | Pass   | Fail(1) | Pass   |
 
 (1) Safari fails to download all formats. No error messages. This is a known limitation of Safari, which only Apple can fix.
+
 (2) Safari / Chrome / Opera stop processing with "Maximum call stack size exceeded"
 
 ***
