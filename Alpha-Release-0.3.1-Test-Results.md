@@ -75,7 +75,7 @@ Completed 2015.10.13
 (2) Only one include is supported. Multiple include statements are not possible.
 
 ***
-### Test Results for Browsers on Apple iPad iOS (8.3)
+### Test Results for Browsers on Apple iPad iOS (9.0.2)
 Completed 2015.10.13
 
     |                Example                        | Opera   | Chrome  | Safari  |
