@@ -2,6 +2,8 @@
 
 ***
 ### CLI Performance
+Completed 2015-10-12
+
 _Note: Larger numbers indicate better performance._
 
 #### SCAD Compatibility
