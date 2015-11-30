@@ -1002,23 +1002,40 @@ Essentially whenever named arguments in .scad appear func(a=1), translate it int
 
 ## Interactive Parametric Models
 
-It is possible to make certain parameters editable in the browser. This allows users not familiar with JavaScript to create customized STL files. 
+Models can have interactive parameters, allowing users to change values via familiar forms, i.e. typing in numbers, sliding bars, pulling down menus, etc. This allows the user to change values and create any number of possible combinations, allowing the model to become dynamic in nature. Any number of custom designs can be created, which can then be down loaded in any supported format. 
 
-To do so, add a function getParameterDefinitions() to your .jscad source. This function should return an array with parameter definitions. Currently 4 parameters types are supported: float, int, text and choice. The user edited values of the parameters will be supplied as an object parameter to the main() function of your .jscad file. 
+Interactive parameters are possible by adding a specific function called getParameterDefinitions(). This function can be added anywhere in to your JSCAD script, but must return an array of parameter definitions.
+<pre>
+function getParameterDefinitions() {
+  return [{ name: 'width', type: 'float', initial: 10, caption: "Width of the cube:" }];
+}
+</pre>
 
-A float, int or text parameter is created by including the following object in the array returned by getParameterDefinitions():
+The parameter definitions are used to create a set of fields which the user can change, i.e. options. The values of the fields are supplied to the main() function of your JSCAD script. For example, the value of the 'width' parameter is supplied as the 'params.width' attribute, and so on.
+<pre>
+function main(params) {
+  // custom error checking:
+  if(params.width &lt;= 0) throw new Error("Width should be positive!");
+  var mycube = CSG.cube({radius: params.width});
+  return mycube();
+}
+</pre>
 
+All the common HTML5 field types are available as interactive parameters. This includes checkbox, color, date, email, float, int, number, password, slider, text and url. As well as two special parameter types for pull down choices, and grouping parameters.
+
+A minimum parameter specification contains only 'name' and 'type'. However, a complete parameter specification should have a 'caption' and 'initial' value. In addition, there are 'min', 'max', 'step', 'checked', 'size, 'maxlength', and 'placeholder' which are relevant to specific parameter types. Just keep try different combinations to get a nice parameter specification. Here's an good example.
 <pre>
 {
   name: 'width',
-  type: 'float',                      // or 'text' or 'int'
-  initial: 1.23,                      // optional, sets the initial value
-                                      // NOTE: parameter "default" is deprecated
-  caption: 'Width of the thingy:',    // optional, displayed left of the input field
-                                      // if omitted, the 'name' is displayed (i.e. 'width')
+  type: 'float',
+  initial: 1.20,
+  caption: 'Width of the thingy:',
+  min: 1.0,
+  max: 5.0,
+  step: 0.5
 }
 </pre>
-A 'choice' parameter is created using the following object:
+In addition, there is the 'choice' type which creates a drop down list of choices for the user. The choices are provided by specifying the 'values' and 'captions'. The chosen value is passed into the main() function of the model.
 <pre>
 {
   name: 'shape',
@@ -1032,17 +1049,7 @@ A 'choice' parameter is created using the following object:
                                                // NOTE: parameter "default" is deprecated
 }
 </pre>
-To use the values add an argument to your main() function. This argument will be supplied an object with the user edited parameter values:
-<pre>
-function main(params) {
-  // custom error checking:
-  if(params.width &lt;= 0) throw new Error("Width should be positive!");
-  
-  if(params.shape == "TRI") {
-    // do something
-  }
-}
-</pre>
+
 A complete example:
 <pre>
 function getParameterDefinitions() {
@@ -1064,8 +1071,7 @@ function main(params) {
   return result;
 }
 </pre>
-
-or see <a href="https://github.com/Spiritdude/OpenJSCAD.org/blob/master/examples/example032.jscad">example032.jscad</a> (gear demo) for another example of interactive parameters:
+There are plenty of examples of "Interactive" parameters available at http://www.openjscad.org/
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-03-illu.png" width=600>
 
