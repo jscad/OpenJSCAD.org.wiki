@@ -1299,7 +1299,7 @@ ProjectName/
    Makefile            # possible Makefile to do the same on CLI                  
 </pre>
 
-**Note:** **main.jscad** will be the default file which will be executed, and has to contain "function main()" declaration.
+**Note:** The file named **"main.jscad"** must be present, and must contain the "function main()" declaration.
 
 ##Developing with Multiple JSCAD Files
 
