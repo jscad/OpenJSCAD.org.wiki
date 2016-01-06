@@ -1,6 +1,10 @@
 These tests were conducted to verify core functionality.
 
-### Functional Tests - Viewer
+### Functional Tests - Pages
+
+Test index.html
+
+Test min.html
 
 ### Functional Tests - Drag and Drop with Web Access
 Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and directories to verify functionality.
