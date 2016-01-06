@@ -6,16 +6,21 @@ These tests were conducted to verify core functionality.
 Drag and Drop files and directories to verify functionality.
 
     | File Format      | Firefox | Chrome | Safari  | Opera  |
-    | JSCAD            | Pass    | Pass   | Fail(1) | Pass   |
+    | JSCAD (CAG)      | Pass    | Pass   | Fail(1) | Pass   |
+    | JSCAD (CSG)      | Pass    | Pass   | Fail(1) | Pass   |
     | JSCAD (multiple) | Pass    | Pass   | Fail(1) | Pass   |
-    | JSCAD (directory)| Pass    | Pass   | Fail(1) | Pass   |
+    | JSCAD (directory)| Fail (2)| Pass   | Fail(1) | Pass   |
     | JS               | Pass    | Pass   | Fail(1) | Pass   |
     | SCAD             | Pass    | Pass   | Fail(1) | Pass   |
     | STL Text         | Pass    | Pass   | Fail(1) | Pass   |
     | STL Binary       | Pass    | Pass   | Fail(1) | Pass   |
     | AMF              | Pass    | Pass   | Fail(1) | Pass   |
     | GCODE Text       | ?       | ?      | ?       | ?      |
-    | OBJ              | ?       | ?      | ?       | ?      |
+    | OBJ              | Fail (3)| ?      | ?       | ?      |
+
+1. GCODE conversion is considered experimental
+1. Only Chrome supports drag and drop of directories.
+1. Converts to JSCAD script but surfaces are inverted or missing.
 
 ### Functional Tests - Download
 Generate and Download designs in all available formats. And verify that the files are compatible with other applications.
