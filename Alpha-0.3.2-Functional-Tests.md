@@ -6,19 +6,19 @@ These tests were conducted to verify core functionality.
 Drag and Drop files and directories to verify functionality.
 
     | File Format      | Firefox | Chrome  | Safari  | Opera  |
-    | JSCAD (CAG)      | Pass    | Pass    | Fail(1) | Pass   |
-    | JSCAD (CSG)      | Pass    | Pass    | Fail(1) | Pass   |
-    | JSCAD (multiple) | Pass    | Pass    | Fail(1) | Pass   |
-    | JSCAD (directory)| Fail (2)| Pass    | Fail(1) | Pass   |
-    | JS               | Pass    | Pass    | Fail(1) | Pass   |
-    | SCAD             | Pass    | Pass    | Fail(1) | Pass   |
-    | STL Text         | Pass    | Pass    | Fail(1) | Pass   |
-    | STL Binary       | Pass    | Pass    | Fail(1) | Pass   |
-    | AMF              | Pass    | Pass    | Fail(1) | Pass   |
-    | GCODE Text (1)   | Fail (3)| Fail (3)| ?       | ?      |
-    | OBJ              | Fail (4)| Fail (4)| ?       | ?      |
+    | JSCAD (CAG)      | Pass    | Pass    | Pass    | Pass   |
+    | JSCAD (CSG)      | Pass    | Pass    | Pass    | Pass   |
+    | JSCAD (multiple) | Pass    | Pass    | Pass    | Pass   |
+    | JSCAD (directory)| Fail (2)| Pass    | Fail (2)| Pass   |
+    | JS               | Pass    | Pass    | Pass    | Pass   |
+    | SCAD             | Pass    | Pass    | Pass    | Pass   |
+    | STL Text         | Pass    | Pass    | Pass    | Pass   |
+    | STL Binary       | Pass    | Pass    | Pass    | Pass   |
+    | AMF              | Pass    | Pass    | Pass    | Pass   |
+    | GCODE Text (1)   | Fail (3)| Fail (3)| Fail (3)| ?      |
+    | OBJ              | Fail (4)| Fail (4)| Fail (4)| ?      |
 
-1. GCODE conversion is considered experimental
+1. Considered experimental
 1. Only Chrome supports drag and drop of directories.
 1. Converts but fails to render due enormous calculations.
 1. Converts to JSCAD script but surfaces are inverted or missing.
