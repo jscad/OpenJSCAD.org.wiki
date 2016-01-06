@@ -2,8 +2,8 @@ These tests were conducted to verify core functionality.
 
 ### Functional Tests - Viewer
 
-### Functional Tests - Drag and Drop
-Drag and Drop files and directories to verify functionality.
+### Functional Tests - Drag and Drop with Web Access
+Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and directories to verify functionality.
 
     | File Format      | Firefox | Chrome  | Safari  | Opera   |
     | JSCAD (CAG)      | Pass    | Pass    | Pass    | Pass    |
@@ -18,10 +18,29 @@ Drag and Drop files and directories to verify functionality.
     | GCODE Text (1)   | Fail (3)| Fail (3)| Fail (3)| Fail (3)|
     | OBJ              | Fail (4)| Fail (4)| Fail (4)| Fail (4)|
 
-1. Considered experimental
+1. Considered experimental.
 1. Only Chrome and Opera supports drag and drop of directories.
 1. Converts but fails to render due enormous calculations.
 1. Converts to JSCAD script but surfaces are inverted or missing.
+
+### Functional Tests - Drag and Drop with File Access
+Directly open index.html from file system. Drag and Drop files and directories to verify functionality.
+
+    | File Format      | Firefox | Chrome  | Safari  | Opera   |
+    | JSCAD (CAG)      | Pass    | Fail (2)| Pass    | Fail (2)|
+    | JSCAD (CSG)      | Pass    | Fail (2)| Pass    | Fail (2)|
+    | JSCAD (multiple) | Pass    | Fail (2)| Pass    | Fail (2)|
+    | JSCAD (directory)| Fail (2)| Fail (2)| Fail (2)| Fail (2)|
+    | JS               | Pass    | Fail (2)| Pass    | Fail (2)|
+    | SCAD             | Pass    | Fail (2)| Pass    | Fail (2)|
+    | STL Text         | Pass    | Fail (2)| Pass    | Fail (2)|
+    | STL Binary       | Pass    | Fail (2)| Pass    | Fail (2)|
+    | AMF              | Pass    | Fail (2)| Pass    | Fail (2)|
+    | GCODE Text (1)   | Fail (3)| Fail (2)| Fail (3)| Fail (2)|
+    | OBJ              | Fail (4)| Fail (2)| Fail (4)| Fail (2)|
+
+1. Considered experimental.
+2. File access denied by browser with "ENCODING" error.
 
 ### Functional Tests - Download
 Generate and Download designs in all available formats. And verify that the files are compatible with other applications.
