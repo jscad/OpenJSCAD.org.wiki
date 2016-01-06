@@ -19,9 +19,9 @@ Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and dire
     | OBJ              | Fail (4)| Fail (4)| Fail (4)| Fail (4)|
 
 1. Considered experimental.
-1. Only Chrome and Opera supports drag and drop of directories.
-1. Converts but fails to render due enormous calculations.
-1. Converts to JSCAD script but surfaces are inverted or missing.
+2. Only Chrome and Opera supports drag and drop of directories.
+3. Converts but fails to render due enormous calculations.
+4. Converts to JSCAD script but surfaces are inverted or missing.
 
 ### Functional Tests - Drag and Drop with File Access
 Directly open index.html from file system. Drag and Drop files and directories to verify functionality.
@@ -41,6 +41,8 @@ Directly open index.html from file system. Drag and Drop files and directories t
 
 1. Considered experimental.
 2. File access denied by browser with "ENCODING" error.
+3. Converts but fails to render due enormous calculations.
+4. Converts to JSCAD script but surfaces are inverted or missing.
 
 ### Functional Tests - Download
 Generate and Download designs in all available formats. And verify that the files are compatible with other applications.
