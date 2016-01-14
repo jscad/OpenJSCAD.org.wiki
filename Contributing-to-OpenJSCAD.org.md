@@ -11,3 +11,5 @@ For those new to GitHub, here's a few simple steps to make sure that your change
 1. Browse the new project again, and verify that the 'Branch' is correct.
 
 You can now make changes or add new files. Once you changes are complete and tested, then please commit those changes to your version of OpenJSCAD.org, and make a 'Pull Request'.
+
+FYI, small incremental changes are easier to review and merge. If possible, split large changes into smaller sets.
