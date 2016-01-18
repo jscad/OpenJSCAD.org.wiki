@@ -13,7 +13,7 @@ Test Results for Browsers on Mac OS X (10.10.5), conducted 2016.01.18
 Test Interactive Parameters
 * Load Balloons example, and set Instant Update
 * Change each parameter to verify instant update
-* Verify design reflect the provided parameters
+* Verify the design (viewer) reflects the provided parameters
 
 #### Test min.html
 
