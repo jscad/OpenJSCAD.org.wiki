@@ -113,7 +113,7 @@ Results:
     | Transparency 2                                | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Double Screw               | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): 4 to 3                     | Pass    | Pass   | Pass   | Pass   |
-    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass   | Pass   | Pass   |
+    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass   | Fail(?)| Pass   |
     | SolidFromSlices(): Spring                     | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Tor (multi-color)          | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Rose Curve                 | Pass    | Pass   | Pass   | Pass   |
@@ -123,7 +123,7 @@ Results:
     | Interactive Params: Grille                    | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Axis Coupler              | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Lamp Shade                | Pass    | Pass   | Pass   | Pass   |
-    | Interactive Params: Celtic Knot Ring          | Pass    | Pass   | Pass   | Pass   |
+    | Interactive Params: Celtic Knot Ring          | Pass    | Pass   | Pass(3)| Pass   |
     | Interactive Params: Stepper Motor             | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: iPhone4 Case              | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Name Plate                | Pass    | Pass   | Pass   | Pass   |
@@ -135,3 +135,7 @@ Results:
     | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | (1)    | Pass   |
 
 (1) Safari / Chrome / Opera stop processing with "Maximum call stack size exceeded"
+
+(2) Safari fails with "Error: Area is not closed!"
+
+(3) Safari completes after minutes of high CPU load
