@@ -69,7 +69,8 @@ Steps:
 * - Generate the contents
 * - Download the contents, and save to a file
 * - Rename the file
-* - Verify the file contents by opening in Meshlab, etc.
+* - Verify the file contents by opening in Meshlab, etc
+* End
 
 
     | Download Format | Firefox | Chrome | Safari  | Opera  |
