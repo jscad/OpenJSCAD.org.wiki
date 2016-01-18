@@ -71,6 +71,7 @@ Steps:
 * - Rename the file
 * - Verify the file contents by opening in Meshlab, etc.
 
+
     | Download Format | Firefox | Chrome | Safari  | Opera  |
     | STL ASCII       | Pass    | Pass   | Fail(1) | Pass   |
     | STL Binary      | Pass    | Pass   | Fail(1) | Pass   |
