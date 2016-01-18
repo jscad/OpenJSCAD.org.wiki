@@ -126,7 +126,7 @@ Results:
     | Interactive Params: Stepper Motor             | Pass   | Pass   | Pass   |
     | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   |
     | Interactive Params: Name Plate                | Pass   | Pass   | Pass   |
-    | Globe                                         | Pass   | Pass   | Pass   |
+    | Globe                                         | Pass   | Fail(1)| Pass   |
     | Recursive Include(): Platonics                | Pass   | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   |
