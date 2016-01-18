@@ -26,7 +26,7 @@ Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and dire
     | STL Binary       | Pass    | Pass    | Pass    | Pass    |
     | AMF              | Pass    | Pass    | Pass    | Pass    |
     | GCODE Text (1)   | Fail (3)| Fail (3)| Fail (3)| Fail (3)|
-    | OBJ              | Fail (4)| Fail (4)| Fail (4)| Fail (4)|
+    | OBJ (1)          | Fail (4)| Fail (4)| Fail (4)| Fail (4)|
 
 1. Considered experimental.
 2. Only Chrome and Opera supports drag and drop of directories.
@@ -47,7 +47,7 @@ Directly open index.html from file system. Drag and Drop files and directories t
     | STL Binary       | Pass    | Fail (5)| Pass    | Fail (5)|
     | AMF              | Pass    | Fail (5)| Pass    | Fail (5)|
     | GCODE Text (1)   | Fail (3)| Fail (5)| Fail (3)| Fail (5)|
-    | OBJ              | Fail (4)| Fail (5)| Fail (4)| Fail (5)|
+    | OBJ (1)          | Fail (4)| Fail (5)| Fail (4)| Fail (5)|
 
 1. Considered experimental.
 2. Only Chrome and Opera supports drag and drop of directories.
