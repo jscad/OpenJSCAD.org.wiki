@@ -123,19 +123,21 @@ Results:
     | Interactive Params: Grille                    | Pass   | Pass   | Pass   |
     | Interactive Params: Axis Coupler              | Pass   | Pass   | Pass   |
     | Interactive Params: Lamp Shade                | Pass   | Pass   | Pass   |
-    | Interactive Params: Celtic Knot Ring          | Pass   | Fail(1)| Pass   |
+    | Interactive Params: Celtic Knot Ring          | Fail(4)| Fail(1)| Pass   |
     | Interactive Params: Stepper Motor             | Pass   | Pass   | Pass   |
     | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   |
     | Interactive Params: Name Plate                | Pass   | Pass   | Pass   |
-    | Globe                                         | Pass   | Fail(1)| Pass   |
+    | Globe                                         | Fail(4)| Fail(1)| Pass   |
     | Recursive Include(): Platonics                | Pass   | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass   | Fail(1)| Pass   |
-    | 3D Model: Yoda (RichRap) (STL)                | Pass   | Fail(1)| Pass   |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(3)| Fail(3)| Pass   |
+    | 3D Model: Yoda (RichRap) (STL)                | Fail(3)| Fail(3)| Pass   |
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
 (2) Safari fails with "Error: Area is not closed!"
 
-(3) Safari fails with "Maximum call stack size exceeded"
+(3) Safari / Chrome fails with "Maximum call stack size exceeded"
+
+(4) Chrome dies. The current tab is gone, but Chrome is still running in the background.
