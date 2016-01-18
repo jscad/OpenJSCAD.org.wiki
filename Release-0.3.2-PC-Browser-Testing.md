@@ -8,9 +8,14 @@ Test Results for Browsers on Mac OS X (10.10.5), conducted 2016.01.18
 
 ### Functional Tests - Pages
 
-Test index.html
+#### Test index.html
 
-Test min.html
+Test Interactive Parameters
+* Load Balloons examples, and set Instant Update
+* Change each parameter to verify instant update
+* Verify design reflect the provided parameters
+
+#### Test min.html
 
 ### Functional Tests - Drag and Drop with Web Access
 Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and directories to verify functionality.
