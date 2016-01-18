@@ -1,5 +1,5 @@
 These tests were conducted to verify core functionality across current versions of browsers.
-* Firefox 39.0
+* Firefox 43.0.4
 * Chrome ??
 * Safari ??
 * Opera ??
