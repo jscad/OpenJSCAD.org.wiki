@@ -1,4 +1,10 @@
-These tests were conducted to verify core functionality across current versions of browsers; Firefox, Chrome, Safari, and Opera.
+These tests were conducted to verify core functionality across current versions of browsers.
+* Firefox 39.0
+* Chrome ??
+* Safari ??
+* Opera ??
+
+Test Results for Browsers on Mac OS X (10.10.5), conducted 2016.01.18
 
 ### Functional Tests - Pages
 
@@ -63,7 +69,6 @@ Generate and Download designs in all available formats. And verify that the file
 1. Safari fails to download all formats. No error messages. This is a known limitation of Safari, which only Apple can fix.
 
 ### Functional Tests - Examples
-Completed 2016.01.18
 
     |                Example                        | Firefox | Chrome | Safari | Opera  |
     | OpenJSCAD.org Logo                            | Pass    | Pass   | Pass   | Pass   |
