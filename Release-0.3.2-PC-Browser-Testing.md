@@ -134,7 +134,7 @@ Results:
     | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | (1)    | Pass   |
     | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | (1)    | Pass   |
 
-(1) Safari / Chrome / Opera stop processing with "Maximum call stack size exceeded"
+(1) Safari stops processing with "Maximum call stack size exceeded"
 
 (2) Safari fails with "Error: Area is not closed!"
 
