@@ -4,7 +4,7 @@ These tests were conducted to verify core functionality across current versions 
 * Opera 12.1.1
 * Puffin 4.7.2
 
-Test Results for Browsers on Apple iOS ??, conducted 2016.01.18
+Test Results for Browsers on Apple iOS 9.2, conducted 2016.01.18
 
 ### Functional Tests - Pages
 
