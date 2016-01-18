@@ -1,7 +1,8 @@
 These tests were conducted to verify core functionality across current versions of browsers.
-* Chrome 47.0.2526.111
+* Chrome 47.0.2526.107
 * Safari 9.0.2
-* Opera 34.0.2036.47
+* Opera 12.1.1
+* Puffin 4.7.2
 
 Test Results for Browsers on Apple iOS ??, conducted 2016.01.18
 
