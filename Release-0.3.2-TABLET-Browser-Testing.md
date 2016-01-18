@@ -112,7 +112,7 @@ Results:
     | Transparency 2                                | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Double Screw               | Pass   | Pass   | Pass   |
     | SolidFromSlices(): 4 to 3                     | Pass   | Pass   | Pass   |
-    | SolidFromSlices(): 4 to 3 round               | Pass   | Fail(?)| Pass   |
+    | SolidFromSlices(): 4 to 3 round               | Pass   | Fail(2)| Pass   |
     | SolidFromSlices(): Spring                     | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Tor (multi-color)          | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Rose Curve                 | Pass   | Pass   | Pass   |
