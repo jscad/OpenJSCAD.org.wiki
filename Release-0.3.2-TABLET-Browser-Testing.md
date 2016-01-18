@@ -18,52 +18,11 @@ Test Interactive Parameters
 Results:
 
     | Function               | Chrome  | Safari  | Opera   |
-    | Interactive Parameters | Pass    | Pass    | Pass    |
+    | Interactive Parameters | Pass(1) | Pass    | Pass    |
+
+(1) Chrome throws error "TypeError: undefined is not an object" but rendering continues.
 
 #### Test min.html
-
-### Functional Tests - Drag and Drop with Web Access
-Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and directories to verify functionality.
-
-    | File Format      | Chrome  | Safari  | Opera   |
-    | JSCAD (CAG)      | Pass    | Pass    | Pass    |
-    | JSCAD (CSG)      | Pass    | Pass    | Pass    |
-    | JSCAD (multiple) | Pass    | Pass    | Pass    |
-    | JSCAD (directory)| Pass    | Fail (2)| Pass    |
-    | JS               | Pass    | Pass    | Pass    |
-    | SCAD             | Pass    | Pass    | Pass    |
-    | STL Text         | Pass    | Pass    | Pass    |
-    | STL Binary       | Pass    | Pass    | Pass    |
-    | AMF              | Pass    | Pass    | Pass    |
-    | GCODE Text (1)   | Fail (3)| Fail (3)| Fail (3)|
-    | OBJ (1)          | Fail (4)| Fail (4)| Fail (4)|
-
-1. Considered experimental.
-2. Only Chrome and Opera supports drag and drop of directories.
-3. Converts but fails to render due enormous calculations.
-4. Converts to JSCAD script but surfaces are inverted or missing.
-
-### Functional Tests - Drag and Drop with File Access
-Directly open index.html from file system. Drag and Drop files and directories to verify functionality.
-
-    | File Format      | Firefox | Chrome  | Safari  | Opera   |
-    | JSCAD (CAG)      | Pass    | Fail (5)| Pass    | Fail (5)|
-    | JSCAD (CSG)      | Pass    | Fail (5)| Pass    | Fail (5)|
-    | JSCAD (multiple) | Pass    | Fail (5)| Pass    | Fail (5)|
-    | JSCAD (directory)| Fail (2)| Fail (5)| Fail (2)| Fail (5)|
-    | JS               | Pass    | Fail (5)| Pass    | Fail (5)|
-    | SCAD             | Pass    | Fail (5)| Pass    | Fail (5)|
-    | STL Text         | Pass    | Fail (5)| Pass    | Fail (5)|
-    | STL Binary       | Pass    | Fail (5)| Pass    | Fail (5)|
-    | AMF              | Pass    | Fail (5)| Pass    | Fail (5)|
-    | GCODE Text (1)   | Fail (3)| Fail (5)| Fail (3)| Fail (5)|
-    | OBJ (1)          | Fail (4)| Fail (5)| Fail (4)| Fail (5)|
-
-1. Considered experimental.
-2. Only Chrome and Opera supports drag and drop of directories.
-3. Converts but fails to render due enormous calculations.
-4. Converts to JSCAD script but surfaces are inverted or missing.
-5. File access denied by browser with "ENCODING" error.
 
 ### Functional Tests - Download
 Generate and Download designs in all available formats. And verify that the files are compatible with other applications.
