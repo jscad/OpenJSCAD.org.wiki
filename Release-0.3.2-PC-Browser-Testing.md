@@ -63,14 +63,20 @@ Directly open index.html from file system. Drag and Drop files and directories t
 ### Functional Tests - Download
 Generate and Download designs in all available formats. And verify that the files are compatible with other applications.
 
-    | Download Format | Firefox | Chrome | Safari  | Opera  |
-    | STL ASCII       | Pass    | Pass   | Fail(2) | Pass   |
-    | STL Binary      | Pass    | Pass   | Fail(2) | Pass   |
-    | AMF             | Pass    | Pass   | Fail(2) | Pass   |
-    | X3D             | Pass    | Pass   | Fail(2) | Pass   |
-    | DXF (1)         |         |        |         |        |
+Steps:
+* Load the Pavillion example
+* For each available format
+* - Generate the contents
+* - Download the contents, and save to a file
+* - Rename the file
+* - Verify the file contents by opening in Meshlab, etc.
 
-1. DXF export is only available for 2D objects (CAG).
+    | Download Format | Firefox | Chrome | Safari  | Opera  |
+    | STL ASCII       | Pass    | Pass   | Fail(1) | Pass   |
+    | STL Binary      | Pass    | Pass   | Fail(1) | Pass   |
+    | AMF             | Pass    | Pass   | Fail(1) | Pass   |
+    | X3D             | Pass    | Pass   | Fail(1) | Pass   |
+
 1. Safari fails to download all formats. No error messages. This is a known limitation of Safari, which only Apple can fix.
 
 ### Functional Tests - Examples
