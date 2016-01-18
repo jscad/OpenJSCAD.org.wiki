@@ -1,6 +1,6 @@
 These tests were conducted to verify core functionality across current versions of browsers.
 * Firefox 43.0.4
-* Chrome ??
+* Chrome 47.0.2526.111
 * Safari ??
 * Opera ??
 
