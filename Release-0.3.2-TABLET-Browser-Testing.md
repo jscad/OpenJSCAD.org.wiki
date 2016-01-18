@@ -83,7 +83,7 @@ Results:
     | AMF             | Pass   | Pass(1) | Pass   |
     | X3D             | Pass   | Pass(1) | Pass   |
 
-1. Safari downloads contents with "Unknown" as the file name. The file must be manually renamed.
+1. Safari downloads contents with "Unknown" as the file name. The file must be manually renamed. Saving to DropBox is possible.
 
 ### Functional Tests - Examples
 
