@@ -79,12 +79,12 @@ Steps:
 Results:
 
     | Download Format | Firefox | Chrome | Safari  | Opera  |
-    | STL ASCII       | Pass    | Pass   | Fail(1) | Pass   |
-    | STL Binary      | Pass    | Pass   | Fail(1) | Pass   |
-    | AMF             | Pass    | Pass   | Fail(1) | Pass   |
-    | X3D             | Pass    | Pass   | Fail(1) | Pass   |
+    | STL ASCII       | Pass    | Pass   | Pass(1) | Pass   |
+    | STL Binary      | Pass    | Pass   | Pass(1) | Pass   |
+    | AMF             | Pass    | Pass   | Pass(1) | Pass   |
+    | X3D             | Pass    | Pass   | Pass(1) | Pass   |
 
-1. Safari fails to download all formats. No error messages. This is a known limitation of Safari, which only Apple can fix.
+1. Safari downloads contents with "Unknown" as the file name. The file must be manually renamed.
 
 ### Functional Tests - Examples
 
