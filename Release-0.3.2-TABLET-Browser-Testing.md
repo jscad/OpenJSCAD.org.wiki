@@ -122,7 +122,7 @@ Results:
     | Interactive Params: Grille                    | Pass   | Pass   | Pass   |
     | Interactive Params: Axis Coupler              | Pass   | Pass   | Pass   |
     | Interactive Params: Lamp Shade                | Pass   | Pass   | Pass   |
-    | Interactive Params: Celtic Knot Ring          | Pass   | Pass(3)| Pass   |
+    | Interactive Params: Celtic Knot Ring          | Pass   | Fail(1)| Pass   |
     | Interactive Params: Stepper Motor             | Pass   | Pass   | Pass   |
     | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   |
     | Interactive Params: Name Plate                | Pass   | Pass   | Pass   |
@@ -133,7 +133,7 @@ Results:
     | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass   | (1)    | Pass   |
     | 3D Model: Yoda (RichRap) (STL)                | Pass   | (1)    | Pass   |
 
-(1) Safari stops processing with "Maximum call stack size exceeded"
+(1) Safari stops processing with "A problem has occured with this webpage so it was reloaded"
 
 (2) Safari fails with "Error: Area is not closed!"
 
