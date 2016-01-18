@@ -44,18 +44,10 @@ Completed 2016.01.18
     | Recursive Include(): Platonics                | Pass    | Pass   | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass   | Pass   | Pass   |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | (2)    | Pass   |
-    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | (2)    | Pass   |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | (1)    | Pass   |
+    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | (1)    | Pass   |
 
-    | Download Format | Firefox | Chrome | Safari  | Opera  |
-    | STL ASCII       | Pass    | Pass   | Fail(1) | Pass   |
-    | STL Binary      | Pass    | Pass   | Fail(1) | Pass   |
-    | AMF             | Pass    | Pass   | Fail(1) | Pass   |
-    | X3D             | Pass    | Pass   | Fail(1) | Pass   |
-
-(1) Safari fails to download all formats. No error messages. This is a known limitation of Safari, which only Apple can fix.
-
-(2) Safari / Chrome / Opera stop processing with "Maximum call stack size exceeded"
+(1) Safari / Chrome / Opera stop processing with "Maximum call stack size exceeded"
 
 ***
 ### Test Results for CLI (openjscad script) on Mac OS X  (10.10.5)
