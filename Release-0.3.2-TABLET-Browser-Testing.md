@@ -130,11 +130,11 @@ Results:
     | Recursive Include(): Platonics                | Pass   | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass   | (1)    | Pass   |
-    | 3D Model: Yoda (RichRap) (STL)                | Pass   | (1)    | Pass   |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass   | Fail(1)| Pass   |
+    | 3D Model: Yoda (RichRap) (STL)                | Pass   | Fail(1)| Pass   |
 
-(1) Safari stops processing with "A problem has occured with this webpage so it was reloaded"
+(1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
 (2) Safari fails with "Error: Area is not closed!"
 
-(3) Safari completes after minutes of high CPU load
+(3) Safari fails with "Maximum call stack size exceeded"
