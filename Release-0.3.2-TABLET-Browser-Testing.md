@@ -84,16 +84,16 @@ Results:
     | Interactive Params: Grille                    | Pass   | Pass   | Pass   |
     | Interactive Params: Axis Coupler              | Pass   | Pass   | Pass   |
     | Interactive Params: Lamp Shade                | Pass   | Pass   | Pass   |
-    | Interactive Params: Celtic Knot Ring          | Fail(4)| Fail(1)| Pass   |
+    | Interactive Params: Celtic Knot Ring          | Fail(4)| Fail(1)| Fail(4)|
     | Interactive Params: Stepper Motor             | Pass   | Pass   | Pass   |
     | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   |
     | Interactive Params: Name Plate                | Pass   | Pass   | Pass   |
-    | Globe                                         | Fail(4)| Fail(1)| Pass   |
+    | Globe                                         | Fail(4)| Fail(1)| Fail(4)|
     | Recursive Include(): Platonics                | Pass   | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(3)| Fail(3)| Pass   |
-    | 3D Model: Yoda (RichRap) (STL)                | Fail(3)| Fail(3)| Pass   |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(3)| Fail(3)| Fail(3)|
+    | 3D Model: Yoda (RichRap) (STL)                | Fail(3)| Fail(3)| Fail(3)|
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
