@@ -15,6 +15,8 @@ Test Interactive Parameters
 * Change each parameter to verify instant update
 * Verify the design (viewer) reflects the provided parameters
 
+Results:
+
     | Function               | Firefox | Chrome  | Safari  | Opera   |
     | Interactive Parameters | Pass    | Pass    | Pass    | Pass    |
 
