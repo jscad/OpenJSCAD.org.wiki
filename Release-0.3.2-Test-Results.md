@@ -121,7 +121,7 @@ Completed 2016.01.18
 
 (1) Not sure if 2D SCAD functions are supported.
 
-(2) Only one include is supported. Multiple include statements are not possible.
+(2) Include is not supported from outside of openjscad/examples
 
 ***
 ### Test Results for Browsers on Apple iPad iOS (9.0.2)
