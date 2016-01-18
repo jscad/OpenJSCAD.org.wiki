@@ -15,6 +15,9 @@ Test Interactive Parameters
 * Change each parameter to verify instant update
 * Verify the design (viewer) reflects the provided parameters
 
+    | Function               | Firefox | Chrome  | Safari  | Opera   |
+    | Interactive Parameters | Pass    | Pass    | Pass    | Pass    |
+
 #### Test min.html
 
 ### Functional Tests - Drag and Drop with Web Access
