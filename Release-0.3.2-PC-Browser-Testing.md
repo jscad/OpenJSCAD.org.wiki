@@ -70,8 +70,8 @@ Steps:
 * - Download the contents, and save to a file
 * - Rename the file
 * - Verify the file contents by opening in Meshlab, etc
-* End
 
+Results:
 
     | Download Format | Firefox | Chrome | Safari  | Opera  |
     | STL ASCII       | Pass    | Pass   | Fail(1) | Pass   |
