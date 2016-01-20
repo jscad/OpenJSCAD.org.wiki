@@ -34,8 +34,8 @@ _Note: Larger numbers indicate better performance._
 #### CAG Primitives
 ./openjscad examples/benchmark_cag.jscad
 
-    |Version              0.3.0         0.3.1
-    |circles            33366.6666    32849.9999 iterations per second
-    |rectangles          5906.6698     5946.1816 iterations per second
-    |roundedRectangles     96.532        95.7394 iterations per second
-    |total              39369.8692    38891.9210 score
+    |Version              0.3.1         0.3.2
+    |circles            32849.9999    33193.5897 iterations per second
+    |rectangles          5946.1816     5930.1685 iterations per second
+    |roundedRectangles     95.7394       92.5113 iterations per second
+    |total              38891.9210    39216.2696 score
