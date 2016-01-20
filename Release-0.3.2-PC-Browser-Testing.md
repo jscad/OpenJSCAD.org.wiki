@@ -113,7 +113,7 @@ Results:
     | Transparency 2                                | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Double Screw               | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): 4 to 3                     | Pass    | Pass   | Pass   | Pass   |
-    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass   | Fail(?)| Pass   |
+    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass   | Fail(2)| Pass   |
     | SolidFromSlices(): Spring                     | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Tor (multi-color)          | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Rose Curve                 | Pass    | Pass   | Pass   | Pass   |
@@ -131,8 +131,8 @@ Results:
     | Recursive Include(): Platonics                | Pass    | Pass   | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass   | Pass   | Pass   |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | (1)    | Pass   |
-    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | (1)    | Pass   |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | Fail(1)| Pass   |
+    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Fail(1)| Pass   |
 
 (1) Safari stops processing with "Maximum call stack size exceeded"
 
