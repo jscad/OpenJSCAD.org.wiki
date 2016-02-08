@@ -15,5 +15,6 @@ Update All Versions and Dates:
 * openjscad.js
   * change OpenJsCad.version and date
 * openscad.js
+  * change Version at top of file
   * add release note to top of file
   * change version array
