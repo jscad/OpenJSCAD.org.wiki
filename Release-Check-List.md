@@ -1,8 +1,9 @@
 Update All Versions and Dates:
 * index.html
-  * add release note to top of file
+  * add release note to top of file (if changes made)
   * change all script version numbers
 * min.html
+  * add release note to top of file (if changes made)
   * change all script version numbers
 * Makefile
   * change Version
