@@ -9,9 +9,9 @@ Update All Versions and Dates:
 * README.md
   * change version number and date
 * js/*
-  should each script have a version number?
+  * should each script have a version number?
 * openjscad (Nodejs script)
-  add release note to top of file
+  * add release note to top of file
 * openjscad.js
   * change OpenJsCad.version and date
 * openscad.js
