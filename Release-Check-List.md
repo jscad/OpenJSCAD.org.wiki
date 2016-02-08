@@ -1,0 +1,19 @@
+Update All Versions and Dates:
+* index.html
+  * add release note to top of file
+  * change all script version numbers
+* min.html
+  * change all script version numbers
+* Makefile
+  * change Version
+* README.md
+  * change version number and date
+* js/*
+  should each script have a version number?
+* openjscad (Nodejs script)
+  add release note to top of file
+* openjscad.js
+  * change OpenJsCad.version and date
+* openscad.js
+  * add release note to top of file
+  * change version array
