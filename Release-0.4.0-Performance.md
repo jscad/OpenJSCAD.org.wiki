@@ -13,7 +13,7 @@ _Note: Larger numbers indicate better performance._
 #### SCAD Compatibility
 ./openjscad examples/benchmark.jscad
 
-    |Version              0.3.1         0.3.2
+    |Version              0.3.1         0.4.0
     |cubes               2606.5999     2612.0116 iterations per second
     |cylinders            832.5357      846.9630 iterations per second
     |spheres              215.0455      217.9565 iterations per second
@@ -23,7 +23,7 @@ _Note: Larger numbers indicate better performance._
 #### CSG Primitives
 ./openjscad examples/benchmark_csg.jscad
 
-    |Version              0.3.1         0.3.2
+    |Version              0.3.1         0.4.0
     |cubes               7429.4650     7512.7747 iterations per second
     |roundedCubes          10.1197        9.9083 iterations per second
     |cylinders            884.3236      911.5730 iterations per second
@@ -34,7 +34,7 @@ _Note: Larger numbers indicate better performance._
 #### CAG Primitives
 ./openjscad examples/benchmark_cag.jscad
 
-    |Version              0.3.1         0.3.2
+    |Version              0.3.1         0.4.0
     |circles            32849.9999    33193.5897 iterations per second
     |rectangles          5946.1816     5930.1685 iterations per second
     |roundedRectangles     95.7394       92.5113 iterations per second
