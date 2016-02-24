@@ -20,6 +20,19 @@ Results:
     | Function               | Firefox | Chrome  | Safari  | Opera   |
     | Interactive Parameters | Pass    | Pass    | Pass    | Pass    |
 
+Test URL Links
+* Create a special URL using the '#' parameter for the link
+* Input the special URL into the browser, and load the URL
+* Verify the design reflects the link provided
+
+Example URL:
+http://153.142.230.27:7443/openjscad/#http://153.142.230.27:7443/openjscad/examples/example001.jscad
+
+Results:
+
+    | Function               | Firefox | Chrome  | Safari  | Opera   |
+    | Interactive Parameters | Pass    | Pass    | Pass    | Pass    |
+
 #### Test min.html
 
 ### Functional Tests - Drag and Drop with Web Access
