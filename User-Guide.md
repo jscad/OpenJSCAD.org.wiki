@@ -30,7 +30,7 @@ where you can
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-06-illu.png" width=600>
 
-**Note:** right now **Google Chrome** and **Firefox** are supported (requires WebGL), Opera and IE10 might follow.
+**Note: Browzers (Firefox, Chrome, IE, etc) support different functionality. Try another browser if your not satisfied with the performance of your current browser.
 
 ### Local Installation (Offline)
 
@@ -48,9 +48,9 @@ Assuming you cloned the depository:
 
 #### Web Browser (Offline)
 
-Access the local copy of `index.html` with your browser (<b>Google Chrome</b> or <b>Firefox</b> for now, Opera and IE10 will follow).
+Access the local copy of `index.html` with your browser. The initial example should display. You can now open other OpenJSCAD files by dragging and dropping the file to the viewer. Other supported file formats can be converted and displayed as well.
 
-**Note:** You can only drag & drop multiple .jscad files, but not a folder as such (regardless of Chrome or Firefox)
+**Note:** While offline, you can drag & drop multiple .jscad files, but not a folder.
 
 #### Command-Line Interface (Offline)
 
