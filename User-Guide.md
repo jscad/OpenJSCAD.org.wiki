@@ -30,7 +30,7 @@ where you can
 
 <img src="https://raw.github.com/Spiritdude/OpenJSCAD.org/master/doc/sshot-06-illu.png" width=600>
 
-**Note: Browzers (Firefox, Chrome, IE, etc) support different functionality. Try another browser if your not satisfied with the performance of your current browser.
+**Note:** Each browzer (Firefox, Chrome, IE, etc) supports different functionality. Try another browser if your not satisfied with the performance of your current browser.
 
 ### Local Installation (Offline)
 
