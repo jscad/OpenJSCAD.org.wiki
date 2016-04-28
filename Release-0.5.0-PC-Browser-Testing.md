@@ -4,7 +4,8 @@ These tests were conducted to verify core functionality across current versions 
 * Safari 9.0.2
 * Opera 36.0.2130.65
 
-Test Results for Browsers on Mac OS X (10.10.5), conducted 2016.01.18
+Test Results for Browsers on Mac OS X (10.10.5)
+Completed 2016.04.28
 
 ### Functional Tests - Pages
 
@@ -31,7 +32,7 @@ http://153.142.230.27:7443/openjscad/#http://153.142.230.27:7443/openjscad/examp
 Results:
 
     | Function               | Firefox | Chrome  | Safari  | Opera   |
-    | Interactive Parameters | Pass    | Pass    | Pass    | Pass    |
+    | Interactive Parameters | Fail    | Pass    | Pass    | Pass    |
 
 #### Test min.html
 
@@ -57,7 +58,9 @@ Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and dire
 4. Converts to JSCAD script but surfaces are inverted or missing.
 
 ### Functional Tests - Drag and Drop with File Access
-Directly open index.html from file system. Drag and Drop files and directories to verify functionality.
+Directly open index.html from file system.
+Verify that Examples are disabled.
+Drag and Drop files and directories to verify functionality.
 
     | File Format      | Firefox | Chrome  | Safari  | Opera   |
     | JSCAD (CAG)      | Pass    | Fail (5)| Pass    | Fail (5)|
@@ -71,6 +74,7 @@ Directly open index.html from file system. Drag and Drop files and directories t
     | AMF              | Pass    | Fail (5)| Pass    | Fail (5)|
     | GCODE Text (1)   | Fail (3)| Fail (5)| Fail (3)| Fail (5)|
     | OBJ (1)          | Fail (4)| Fail (5)| Fail (4)| Fail (5)|
+    | SVG              | Pass    | tbt     | tbt     | tbt     |
 
 1. Considered experimental.
 2. Only Chrome and Opera supports drag and drop of directories.
@@ -88,6 +92,12 @@ Steps:
 * - Download the contents, and save to a file
 * - Rename the file
 * - Verify the file contents by opening in Meshlab, etc
+* Load the SVG example
+* For each available format
+* - Generate the contents
+* - Download the contents, and save to a file
+* - Rename the file
+* - Verify the file contents by opening in Meshlab, etc
 
 Results:
 
@@ -96,6 +106,8 @@ Results:
     | STL Binary      | Pass    | Pass   | Pass(1) | Pass   |
     | AMF             | Pass    | Pass   | Pass(1) | Pass   |
     | X3D             | Pass    | Pass   | Pass(1) | Pass   |
+    | DXF             | Pass    | tbt   | tbt | tbt   |
+    | SVG             | Pass    | tbt   | tbt | tbt   |
 
 1. Safari downloads contents with "Unknown" as the file name. The file must be manually renamed.
 
