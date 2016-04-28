@@ -27,12 +27,12 @@ Test URL Links
 * Verify the design reflects the link provided
 
 Example URL:
-http://153.142.230.27:7443/openjscad/#http://153.142.230.27:7443/openjscad/examples/example001.jscad
+http://110.4.181.190:7443/openjscad/#http://110.4.181.190:7443/openjscad/examples/example001.jscad
 
 Results:
 
     | Function               | Firefox | Chrome  | Safari  | Opera   |
-    | Interactive Parameters | Fail    | Pass    | Pass    | Pass    |
+    | Interactive Parameters | Fail    | Fail    | Pass    | Pass    |
 
 #### Test min.html
 
@@ -74,7 +74,7 @@ Drag and Drop files and directories to verify functionality.
     | AMF              | Pass    | Fail (5)| Pass    | Fail (5)|
     | GCODE Text (1)   | Fail (3)| Fail (5)| Fail (3)| Fail (5)|
     | OBJ (1)          | Fail (4)| Fail (5)| Fail (4)| Fail (5)|
-    | SVG              | Pass    | tbt     | tbt     | tbt     |
+    | SVG              | Pass    | Fail (5)| tbt     | tbt     |
 
 1. Considered experimental.
 2. Only Chrome and Opera supports drag and drop of directories.
@@ -106,8 +106,8 @@ Results:
     | STL Binary      | Pass    | Pass   | Pass(1) | Pass   |
     | AMF             | Pass    | Pass   | Pass(1) | Pass   |
     | X3D             | Pass    | Pass   | Pass(1) | Pass   |
-    | DXF             | Pass    | tbt   | tbt | tbt   |
-    | SVG             | Pass    | tbt   | tbt | tbt   |
+    | DXF             | Pass    | Pass   | tbt | tbt   |
+    | SVG             | Pass    | Pass   | tbt | tbt   |
 
 1. Safari downloads contents with "Unknown" as the file name. The file must be manually renamed.
 
@@ -124,7 +124,7 @@ Results:
     | Cube with cutouts (OpenSCAD)                  | Pass    | Pass   | Pass   | Pass   |
     | Pavillon                                      | Pass    | Pass   | Pass   | Pass   |
     | Lookup()                                      | Pass    | Pass   | Pass   | Pass   |
-    | Expand()                                      | Pass    | Pass   | Pass   | Pass   |
+    | Expand()                                      | Pass(5) | Pass   | Pass   | Pass   |
     | Rectangular_extrude()                         | Pass    | Pass   | Pass   | Pass   |
     | Linear_extrude()                              | Pass    | Pass   | Pass   | Pass   |
     | Rotate_extrude()                              | Pass    | Pass   | Pass   | Pass   |
@@ -145,7 +145,7 @@ Results:
     | Interactive Params: Servo Motor               | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Gear                      | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: S Hook                    | Pass    | Pass   | Pass   | Pass   |
-    | Interactive Params: Grille                    | Pass    | Pass   | Pass   | Pass   |
+    | Interactive Params: Grille                    | Pass(5) | Pass   | Pass   | Pass   |
     | Interactive Params: Axis Coupler              | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Lamp Shade                | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Celtic Knot Ring          | Pass    | Pass   | Pass(3)| Pass   |
@@ -163,4 +163,4 @@ Results:
 
 (2) Safari fails with "Error: Area is not closed!"
 
-(3) Safari completes after minutes of high CPU load
+(3) Firefox / Safari completes after minutes of high CPU load
