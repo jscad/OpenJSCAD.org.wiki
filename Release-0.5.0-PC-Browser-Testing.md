@@ -32,7 +32,7 @@ http://110.4.181.190:7443/openjscad/#http://110.4.181.190:7443/openjscad/example
 Results:
 
     | Function               | Firefox | Chrome  | Safari  | Opera   |
-    | Interactive Parameters | Fail    | Fail    | Fail    | Pass    |
+    | Interactive Parameters | Fail    | Fail    | Fail    | Fail    |
 
 #### Test min.html
 
@@ -51,7 +51,7 @@ Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and dire
     | AMF              | Pass    | Pass    | Pass    | Pass    |
     | GCODE Text (1)   | Fail (3)| Fail (3)| Fail (3)| Fail (3)|
     | OBJ (1)          | Fail (4)| Fail (4)| Fail (4)| Fail (4)|
-    | SVG              | Pass    | Pass    | Pass    | tbt     |
+    | SVG              | Pass    | Pass    | Pass    | Pass    |
 
 1. Considered experimental.
 2. Only Chrome and Opera supports drag and drop of directories.
@@ -75,7 +75,7 @@ Drag and Drop files and directories to verify functionality.
     | AMF              | Pass    | Fail (5)| Pass    | Fail (5)|
     | GCODE Text (1)   | Fail (3)| Fail (5)| Fail (3)| Fail (5)|
     | OBJ (1)          | Fail (4)| Fail (5)| Fail (4)| Fail (5)|
-    | SVG              | Pass    | Fail (5)| Pass    | tbt     |
+    | SVG              | Pass    | Fail (5)| Pass    | Fail (5)|
 
 1. Considered experimental.
 2. Only Chrome and Opera supports drag and drop of directories.
@@ -107,8 +107,8 @@ Results:
     | STL Binary      | Pass    | Pass   | Pass(1) | Pass   |
     | AMF             | Pass    | Pass   | Pass(1) | Pass   |
     | X3D             | Pass    | Pass   | Pass(1) | Pass   |
-    | DXF             | Pass    | Pass   | Pass(1) | tbt   |
-    | SVG             | Pass    | Pass   | Pass(1) | tbt   |
+    | DXF             | Pass    | Pass   | Pass(1) | Pass   |
+    | SVG             | Pass    | Pass   | Pass(1) | Pass   |
 
 1. Safari downloads contents with "Unknown" as the file name. The file must be manually renamed.
 
