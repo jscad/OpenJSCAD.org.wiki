@@ -2,7 +2,7 @@
 
 ***
 ### CLI Performance
-Completed 2016-01-20
+Completed 2016-04-28
 
 Environment:
 * Mac Mini running OSX 10.10.5
@@ -13,12 +13,12 @@ _Note: Larger numbers indicate better performance._
 #### SCAD Compatibility
 ./openjscad examples/benchmark.jscad
 
-    |Version              0.3.1         0.4.0
-    |cubes               2606.5999     2612.0116 iterations per second
-    |cylinders            832.5357      846.9630 iterations per second
-    |spheres              215.0455      217.9565 iterations per second
-    |torus                179.1937      183.7650 iterations per second
-    |total               3833.3750     3860.6963 score
+    |Version                 0.4.0       0.5.0
+    |cubes               2612.0116   2575.3826 iterations per second
+    |cylinders            846.9630    831.4930 iterations per second
+    |spheres              217.9565    212.5516 iterations per second
+    |torus                183.7650    180.3173 iterations per second
+    |total               3860.6963   3799.7447 score
 
 #### CSG Primitives
 ./openjscad examples/benchmark_csg.jscad
