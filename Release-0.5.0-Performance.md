@@ -23,13 +23,13 @@ _Note: Larger numbers indicate better performance._
 #### CSG Primitives
 ./openjscad examples/benchmark_csg.jscad
 
-    |Version              0.3.1         0.4.0
-    |cubes               7429.4650     7512.7747 iterations per second
-    |roundedCubes          10.1197        9.9083 iterations per second
-    |cylinders            884.3236      911.5730 iterations per second
-    |roundedCylinders    1941.1932     1999.1925 iterations per second
-    |spheres             2142.7693     2170.0864 iterations per second
-    |total              12407.8711    12603.5350 score
+    |Version                  0.4.0       0.5.0
+    |cubes                7512.7747   7334.6153 iterations per second
+    |roundedCubes            9.9083      9.5054 iterations per second
+    |cylinders             911.5730    874.8799 iterations per second
+    |roundedCylinders     1999.1925   1833.3164 iterations per second
+    |spheres              2170.0864   2147.8970 iterations per second
+    |total               12603.5350  12200.2141 score
 
 #### CAG Primitives
 ./openjscad examples/benchmark_cag.jscad
