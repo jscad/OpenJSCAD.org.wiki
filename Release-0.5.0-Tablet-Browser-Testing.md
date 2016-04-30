@@ -52,6 +52,7 @@ Note: Using an iPAD, the files can be loaded via DropBox.
 (2) Chrome does not support the selection of directories.
 (3) Chrome loads AMF file, shows source, renders, then dies with "something went wrong... RELOAD"
 (4) Chrome loads GCODE file, shows source, then dies with "something went wrong... RELOAD"
+(5) Converts to JSCAD script and renders but surfaces are inverted or missing.
 
 ### Functional Tests - Download
 Generate and Download designs in all available formats. And verify that the files are compatible with other applications.
@@ -103,7 +104,7 @@ Results:
     | Transparency 2                                | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Double Screw               | Pass   | Pass   | Pass   |
     | SolidFromSlices(): 4 to 3                     | Pass   | Pass   | Pass   |
-    | SolidFromSlices(): 4 to 3 round               | Pass   | Fail(2)| Pass   |
+    | SolidFromSlices(): 4 to 3 round               | Fail(2)| Fail(2)| Pass   |
     | SolidFromSlices(): Spring                     | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Tor (multi-color)          | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Rose Curve                 | Pass   | Pass   | Pass   |
@@ -113,21 +114,20 @@ Results:
     | Interactive Params: Grille                    | Pass   | Pass   | Pass   |
     | Interactive Params: Axis Coupler              | Pass   | Pass   | Pass   |
     | Interactive Params: Lamp Shade                | Pass   | Pass   | Pass   |
-    | Interactive Params: Celtic Knot Ring          | Fail(4)| Fail(1)| Fail(4)|
+    | Interactive Params: Celtic Knot Ring          | Fail(3)| Fail(1)| Fail(4)|
     | Interactive Params: Stepper Motor             | Pass   | Pass   | Pass   |
     | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   |
     | Interactive Params: Name Plate                | Pass   | Pass   | Pass   |
-    | Globe                                         | Fail(4)| Fail(1)| Fail(4)|
+    | Globe                                         | Pass   | Fail(1)| Fail(4)|
     | Recursive Include(): Platonics                | Pass   | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(3)| Fail(3)| Fail(3)|
-    | 3D Model: Yoda (RichRap) (STL)                | Fail(3)| Fail(3)| Fail(3)|
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(4)| Fail(3)| Fail(3)|
+    | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(3)| Fail(3)|
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
-
-(2) Safari fails with "Error: Area is not closed!"
-
-(3) Safari / Chrome fails with "Maximum call stack size exceeded"
+(2) Chrome / Safari fails with "Error: Area is not closed!"
+(3) Chrome loads example, then dies with "something went wrong... RELOAD"
+(4) Safari / Chrome fails with "Maximum call stack size exceeded"
 
 (4) Chrome dies. The current tab is gone, but Chrome is still running in the background.
