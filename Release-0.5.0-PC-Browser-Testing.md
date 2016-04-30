@@ -35,6 +35,10 @@ Results:
     | Interactive Parameters | Fail    | Fail    | Fail    | Fail    |
 
 #### Test min.html
+Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
+
+    | Function               | Firefox | Chrome  | Safari  | Opera   |
+    | Page loaded properly   | Pass    | Pass    | Pass    | Pass    |
 
 ### Functional Tests - Drag and Drop with Web Access
 Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and directories to verify functionality.
