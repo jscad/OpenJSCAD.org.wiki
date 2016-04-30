@@ -24,6 +24,10 @@ Results:
 (1) Chrome throws error "TypeError: undefined is not an object" but rendering continues.
 
 #### Test min.html
+Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
+
+    | Function               | Chrome  | Safari  | Opera   |
+    | Page loaded properly   | Pass    | Pass    | Pass    |
 
 ### Functional Tests - Download
 Generate and Download designs in all available formats. And verify that the files are compatible with other applications.
