@@ -30,23 +30,28 @@ Load the page and verify that the LOGO design is rendered, and functional. Note:
     | Page loaded properly   | Pass    | Pass    | Pass    |
 
 ### Functional Tests - File Load
-Access OpenJSCAD.org index.html via HTTP webserver. Load different files to verify functionality.
+Access OpenJSCAD.org index.html via HTTP webserver. Add Supported Files to verify conversions and functionality.
 
 Note: Using an iPAD, the files can be loaded via DropBox.
 
     | File Format      | Chrome  | Safari  | Opera   |
     | JSCAD (CAG)      | Pass    | Pass    | Pass    |
     | JSCAD (CSG)      | Pass    | Pass    | Pass    |
-    | JSCAD (multiple) | Pass    | Pass    | Pass    |
-    | JSCAD (directory)| Pass    | Fail (2)| Pass    |
+    | JSCAD (multiple) | Fail(1) | Pass    | Pass    |
+    | JSCAD (directory)| Fail(2) | Fail (2)| Pass    |
     | JS               | Pass    | Pass    | Pass    |
     | SCAD             | Pass    | Pass    | Pass    |
     | STL Text         | Pass    | Pass    | Pass    |
     | STL Binary       | Pass    | Pass    | Pass    |
-    | AMF              | Pass    | Pass    | Pass    |
-    | GCODE Text (1)   | Fail (3)| Fail (3)| Fail (3)|
-    | OBJ (1)          | Fail (4)| Fail (4)| Fail (4)|
+    | AMF              | Fail(3) | Pass    | Pass    |
+    | GCODE Text (1)   | Fail(4) | Fail(3) | Fail(3) |
+    | OBJ (1)          | Fail(5) | Fail(5) | Fail(5) |
     | SVG              | Pass    | Pass    | Pass    |
+
+(1) Chrome does not support the selection of multiple files.
+(2) Chrome does not support the selection of directories.
+(3) Chrome loads AMF file, shows source, renders, then dies with "something went wrong... RELOAD"
+(4) Chrome loads GCODE file, shows source, then dies with "something went wrong... RELOAD"
 
 ### Functional Tests - Download
 Generate and Download designs in all available formats. And verify that the files are compatible with other applications.
