@@ -29,6 +29,25 @@ Load the page and verify that the LOGO design is rendered, and functional. Note:
     | Function               | Chrome  | Safari  | Opera   |
     | Page loaded properly   | Pass    | Pass    | Pass    |
 
+### Functional Tests - File Load
+Access OpenJSCAD.org index.html via HTTP webserver. Load different files to verify functionality.
+
+Note: Using an iPAD, the files can be loaded via DropBox.
+
+    | File Format      | Chrome  | Safari  | Opera   |
+    | JSCAD (CAG)      | Pass    | Pass    | Pass    |
+    | JSCAD (CSG)      | Pass    | Pass    | Pass    |
+    | JSCAD (multiple) | Pass    | Pass    | Pass    |
+    | JSCAD (directory)| Pass    | Fail (2)| Pass    |
+    | JS               | Pass    | Pass    | Pass    |
+    | SCAD             | Pass    | Pass    | Pass    |
+    | STL Text         | Pass    | Pass    | Pass    |
+    | STL Binary       | Pass    | Pass    | Pass    |
+    | AMF              | Pass    | Pass    | Pass    |
+    | GCODE Text (1)   | Fail (3)| Fail (3)| Fail (3)|
+    | OBJ (1)          | Fail (4)| Fail (4)| Fail (4)|
+    | SVG              | Pass    | Pass    | Pass    |
+
 ### Functional Tests - Download
 Generate and Download designs in all available formats. And verify that the files are compatible with other applications.
 
