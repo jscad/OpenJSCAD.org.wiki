@@ -49,9 +49,13 @@ Note: Using an iPAD, the files can be loaded via DropBox.
     | SVG              | Pass    | Pass    | Pass    |
 
 (1) Chrome does not support the selection of multiple files.
+
 (2) Chrome does not support the selection of directories.
+
 (3) Chrome loads AMF file, shows source, renders, then dies with "something went wrong... RELOAD"
+
 (4) Chrome loads GCODE file, shows source, then dies with "something went wrong... RELOAD"
+
 (5) Converts to JSCAD script and renders but surfaces are inverted or missing.
 
 ### Functional Tests - Download
@@ -126,8 +130,11 @@ Results:
     | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(3)| Fail(3)|
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
+
 (2) Chrome / Safari fails with "Error: Area is not closed!"
+
 (3) Chrome loads example, then dies with "something went wrong... RELOAD"
+
 (4) Safari / Chrome fails with "Maximum call stack size exceeded"
 
 (4) Chrome dies. The current tab is gone, but Chrome is still running in the background.
