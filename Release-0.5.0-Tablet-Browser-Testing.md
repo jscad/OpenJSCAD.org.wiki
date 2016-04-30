@@ -5,6 +5,7 @@ These tests were conducted to verify core functionality across current versions 
 * Puffin 5.0.1 (Not tested as there is no support for WebGL)
 
 Test Results for Browsers on Apple iOS 9.3.1
+
 Completed 2016.04.30
 
 ### Functional Tests - Pages
