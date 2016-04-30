@@ -142,4 +142,3 @@ Results:
 
 (4) Safari / Chrome fails with "Maximum call stack size exceeded"
 
-(4) Chrome dies. The current tab is gone, but Chrome is still running in the background.
