@@ -1,7 +1,7 @@
 These tests were conducted to verify core functionality across current versions of browsers.
 * Chrome 50.1.2661.77
 * Safari 9.0.2 ??
-* Opera Mini 12.1.1 ??
+* Opera Mini 13.0.1.100754
 * Puffin 5.0.1 (Not tested as there is no support for WebGL)
 
 Test Results for Browsers on Apple iOS 9.3.1
