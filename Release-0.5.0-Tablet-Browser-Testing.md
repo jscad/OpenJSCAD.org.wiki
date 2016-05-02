@@ -51,9 +51,9 @@ Note: Using Safari, the files can be loaded via DropBox or iCloud Drive.
     | OBJ (1)          | Fail(5) | Fail(5) | Fail(5) |
     | SVG              | Pass    | Pass    | Pass    |
 
-(1) Chrome / Safari do not support the selection of multiple files.
+(1) Chrome / Safari / Opera do not support the selection of multiple files.
 
-(2) Chrome / Safari do not support the selection of directories.
+(2) Chrome / Safari / Opera do not support the selection of directories.
 
 (3) Chrome / Safari loads AMF file, shows source, renders, then dies.
 
@@ -126,16 +126,19 @@ Results:
     | Interactive Params: Grille                    | Pass   | Pass   | Pass   |
     | Interactive Params: Axis Coupler              | Pass   | Pass   | Pass   |
     | Interactive Params: Lamp Shade                | Pass   | Pass   | Pass   |
-    | Interactive Params: Celtic Knot Ring          | Fail(3)| Fail(3)| Fail(4)|
+    | Interactive Params: Celtic Knot Ring          | Fail(3)| Fail(3)| Fail(5)|
     | Interactive Params: Stepper Motor             | Pass   | Pass   | Pass   |
     | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   |
     | Interactive Params: Name Plate                | Pass   | Pass   | Pass   |
-    | Globe                                         | Pass   | Pass   | Fail(4)|
+    | Interactive Params: Name Plate                | Pass   | Pass   | Pass   |
+    | Interactive Params: Balloon                   | Pass   | Pass   | Pass   |
+    | Globe                                         | Pass   | Pass   | Pass   |
     | Recursive Include(): Platonics                | Pass   | Pass   | Pass   |
+    | SVG Image: Baby Pands                         | Pass   | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(4)| Fail(4)| Fail(3)|
-    | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(4)| Fail(3)|
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(4)| Fail(4)| Fail(4)|
+    | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(4)| Fail(4)|
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
@@ -143,5 +146,7 @@ Results:
 
 (3) Chrome / Safari load the example, then dies.
 
-(4) Safari / Chrome fails with "Maximum call stack size exceeded"
+(4) Safari / Chrome / Opera fails with "Maximum call stack size exceeded"
+
+(5) Opera crashes
 
