@@ -10,4 +10,4 @@ Other websites of interest.
 
 * [Flood](www.floodeditor.com) - Flood beta is a parametric solid modeler in your browser.
 
-[z3d](www.z3d.jp)
+[z3d](http://www.z3d.jp)
