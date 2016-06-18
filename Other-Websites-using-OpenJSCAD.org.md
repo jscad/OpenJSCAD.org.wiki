@@ -5,6 +5,7 @@ The number of websites that use OpenJSCAD.org continues to grow. Be sure to chec
 * [Z3D.jp Laboratory](http://www.z3d.jp/lab/) - Free online design tools and design repository based on OpenJSCAD.org
 * [BlocksCAD](https://blockscad.einsteinsworkshop.com/) - Easy, Open-Source Solid CAD for Everyone!
 * [LaserWeb](https://github.com/openhardwarecoza/LaserWeb) - A fully functional Laser Cutter Controller which runs over HTTP
+* [Gear Model](http://www.knowhave.com/gear/worm.php) - Interactive Gear Model for 3D Printing
 
 Other websites of interest.
 
