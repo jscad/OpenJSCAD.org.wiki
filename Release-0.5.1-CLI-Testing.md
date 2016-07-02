@@ -1,5 +1,6 @@
 ### Test Results for CLI (openjscad script) on Mac OS X  (10.10.5)
 OpenJSCAD 0.5.1 (2016/06/27) [Darwin:14.5.0,darwin:x64]
+
 Completed 2016.07.02
 
     |                Example                        | Result  |
