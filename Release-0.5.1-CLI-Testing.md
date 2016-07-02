@@ -2,10 +2,10 @@
 OpenJSCAD 0.5.1 (2016/06/27) [Darwin:14.5.0,darwin:x64]
 Completed 2016.07.02
 
-|                Example                        | Result  |
-| examples/3d_sculpture-VernonBussler.stl                | Pass    |
-| examples/feathers_mcgraw.stl                | Pass    |
-| examples/frog-OwenCollins.stl                | Pass    |
+    |                Example                        | Result  |
+    | examples/3d_sculpture-VernonBussler.stl                | Pass    |
+    | examples/feathers_mcgraw.stl                | Pass    |
+    | examples/frog-OwenCollins.stl                | Pass    |
 | examples/thing_7-Zomboe.stl                | Pass    |
 | examples/yoda-RichRap.stl                | Pass    |
 | examples/logo.amf                | Pass    |
