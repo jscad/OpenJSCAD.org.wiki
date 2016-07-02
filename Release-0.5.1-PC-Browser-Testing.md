@@ -130,7 +130,7 @@ Results:
     | Cube with cutouts (OpenSCAD)                  | Pass    | Pass   | Pass   | Pass   |
     | Pavillon                                      | Pass    | Pass   | Pass   | Pass   |
     | Lookup()                                      | Pass    | Pass   | Pass   | Pass   |
-    | Expand()                                      | Pass(5) | Pass   | Pass   | Pass   |
+    | Expand()                                      | Pass    | Pass   | Pass   | Pass   |
     | Rectangular_extrude()                         | Pass    | Pass   | Pass   | Pass   |
     | Linear_extrude()                              | Pass    | Pass   | Pass   | Pass   |
     | Rotate_extrude()                              | Pass    | Pass   | Pass   | Pass   |
@@ -151,7 +151,7 @@ Results:
     | Interactive Params: Servo Motor               | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Gear                      | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: S Hook                    | Pass    | Pass   | Pass   | Pass   |
-    | Interactive Params: Grille                    | Pass(5) | Pass   | Pass   | Pass   |
+    | Interactive Params: Grille                    | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Axis Coupler              | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Lamp Shade                | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Celtic Knot Ring          | Pass    | Pass   | Pass(3)| Pass   |
@@ -164,9 +164,10 @@ Results:
     | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass   | Pass   | Pass   |
     | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | Fail(1)| Pass   |
     | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Fail(1)| Pass   |
+    | 3D Model: Feathers Mcgraw (q1g0ng) (STL)      | Pass    | Pass   | Fail(1)| Pass   |
 
 (1) Safari stops processing with "Maximum call stack size exceeded"
 
 (2) Safari fails with "Error: Area is not closed!"
 
-(3) Firefox / Safari completes after minutes of high CPU load
+(3) Safari completes after minutes of high CPU load
