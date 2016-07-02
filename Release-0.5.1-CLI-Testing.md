@@ -1,55 +1,69 @@
 ### Test Results for CLI (openjscad script) on Mac OS X  (10.10.5)
-OpenJSCAD 0.5.0 (2016/05/01) [Darwin:14.5.0,darwin:x64]
-Completed 2016.04.27
+OpenJSCAD 0.5.1 (2016/06/27) [Darwin:14.5.0,darwin:x64]
+Completed 2016.07.02
 
-    |                Example                        | Result  |
-    | OpenJSCAD.org Logo                            | Pass    |
-    | OpenJSCAD.org Logo (AMF)                      | Pass    |
-    | Sphere with cutouts                           | Pass    |
-    | Sphere with cutouts (OpenSCAD)                | Pass    |
-    | Cone with cutouts                             | Pass    |
-    | Cone with cutouts (OpenSCAD)                  | Pass    |
-    | Cube with cutouts                             | Pass    |
-    | Cube with cutouts (OpenSCAD)                  | Pass    |
-    | Pavillon                                      | Pass    |
-    | Lookup()                                      | Pass    |
-    | Expand()                                      | Pass    |
-    | Rectangular_extrude()                         | Pass    |
-    | Linear_extrude()                              | Pass    |
-    | Rotate_extrude()                              | Pass    |
-    | Polyhedron()                                  | Pass    |
-    | Hull()                                        | Pass    |
-    | Chain_hull()                                  | Pass    |
-    | Torus()                                       | Pass    |
-    | Vector_text()                                 | Pass    |
-    | Transparency                                  | Pass    |
-    | Transparency (AMF)                            | Pass    |
-    | Transparency 2                                | Pass    |
-    | SolidFromSlices(): Double Screw               | Pass    |
-    | SolidFromSlices(): 4 to 3                     | Pass    |
-    | SolidFromSlices(): 4 to 3 round               | Pass    |
-    | SolidFromSlices(): Spring                     | Pass    |
-    | SolidFromSlices(): Tor (multi-color)          | Pass    |
-    | SolidFromSlices(): Rose Curve                 | Pass    |
-    | Interactive Params: Servo Motor               | Pass    |
-    | Interactive Params: Gear                      | Pass    |
-    | Interactive Params: S Hook                    | Pass    |
-    | Interactive Params: Grille                    | Pass    |
-    | Interactive Params: Axis Coupler              | Pass    |
-    | Interactive Params: Lamp Shade                | Pass    |
-    | Interactive Params: Celtic Knot Ring          | Pass    |
-    | Interactive Params: Stepper Motor             | Pass    |
-    | Interactive Params: iPhone4 Case              | Pass    |
-    | Interactive Params: Name Plate                | Pass    |
-    | Interactive Params: Balloons                  | Pass    |
-    | Globe                                         | Fail(1) |
-    | Recursive Include(): Platonics                | Fail(1) |
-    | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    |
-    | 3D Model: Frog (Owen Collins) (STL)           | Pass    |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    |
-    | 3D Model: Yoda (RichRap) (STL)                | Pass    |
+|                Example                        | Result  |
+| examples/3d_sculpture-VernonBussler.stl                | Pass    |
+| examples/feathers_mcgraw.stl                | Pass    |
+| examples/frog-OwenCollins.stl                | Pass    |
+| examples/thing_7-Zomboe.stl                | Pass    |
+| examples/yoda-RichRap.stl                | Pass    |
+| examples/logo.amf                | Pass    |
+| examples/transparency.amf                | Pass    |
+| examples/axis-coupler.jscad                | Pass    |
+| examples/balloons.jscad                | Pass    |
+| examples/benchmark.jscad                | Pass    |
+| examples/benchmark_cag.jscad                | Fail(1)    |
+| examples/benchmark_csg.jscad                | Pass    |
+| examples/bunch-cubes.jscad                | Pass    |
+| examples/celtic-knot-ring.jscad                | Pass    |
+| examples/center.jscad                | Pass    |
+| examples/chain_hull.jscad                | Pass    |
+| examples/cnc-cutout.jscad                | Pass    |
+| examples/colors.jscad                | Pass    |
+| examples/dodecahedron.jscad                | Pass    |
+| examples/example001.jscad                | Pass    |
+| examples/example002.jscad                | Pass    |
+| examples/example003.jscad                | Pass    |
+| examples/example004.jscad                | Pass    |
+| examples/example005.jscad                | Pass    |
+| examples/expand.jscad                | Pass    |
+| examples/gear.jscad                | Pass    |
+| examples/globe.jscad                | Fail(2)    |
+| examples/grille.jscad                | Pass    |
+| examples/hull.jscad                | Pass    |
+| examples/iphone4-case.jscad                | Pass    |
+| examples/lamp-shade.jscad                | Pass    |
+| examples/linear_extrude.jscad                | Pass    |
+| examples/logo.jscad                | Pass    |
+| examples/lookup.jscad                | Pass    |
+| examples/name_plate.jscad                | Pass    |
+| examples/polyhedron.jscad                | Pass    |
+| examples/primitives.jscad                | Pass    |
+| examples/rectangular_extrude.jscad                | Pass    |
+| examples/rotate_extrude.jscad                | Pass    |
+| examples/rounded-cube.jscad                | Pass    |
+| examples/s-hook.jscad                | Pass    |
+| examples/servo.jscad                | Pass    |
+| examples/simplex.jscad                | Pass    |
+| examples/sphere.jscad                | Pass    |
+| examples/stepper-motor.jscad                | Pass    |
+| examples/text.jscad                | Pass    |
+| examples/torus.jscad                | Pass    |
+| examples/transparency.jscad                | Pass    |
+| examples/transparency2.jscad                | Pass    |
+| examples/umbilical_torus.jscad                | Pass    |
+| examples/example001.scad                | Pass    |
+| examples/example002.scad                | Pass    |
+| examples/example003.scad                | Pass    |
+| examples/example004.scad                | Pass    |
+| examples/example005.scad                | Pass    |
+| examples/umbilical_torus.scad                | Pass    |
+| examples/babypanda2.svg                | Pass    |
 
-(1) Include is not supported from outside of openjscad/examples
+(1) Example returns CAG (2D) which is not convertible to STL
+
+(2) Include is not supported from outside of openjscad/examples
 
     |  Input/Output   | JSCAD | STL ASCII | STL Binary | AMF     | DXF  | SVG  |
     | JSCAD script    | Pass  | Pass      | Pass       | Pass    | Pass | Pass |
