@@ -1,10 +1,11 @@
 These tests were conducted to verify core functionality across current versions of browsers.
-* Firefox 46.0
+* Firefox 47.0.1
 * Chrome 50.0.2661.86 (64-bit)
 * Safari 9.0.2
 * Opera 36.0.2130.65
 
 Test Results for Browsers on Mac OS X (10.10.5)
+
 Completed 2016.07.02
 
 ### Functional Tests - Pages
