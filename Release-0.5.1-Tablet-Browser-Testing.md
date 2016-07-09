@@ -94,7 +94,7 @@ Results:
 
     |                Example                        | Chrome | Safari | Opera  | Firefox |
     | OpenJSCAD.org Logo                            | Pass   | Pass   | Pass   | Pass    |
-    | OpenJSCAD.org Logo (AMF)                      | Pass   | Pass   | Pass   | Fail(3) |
+    | OpenJSCAD.org Logo (AMF)                      | Fail(6)| Fail(6)| Pass   | Fail(6) |
     | Sphere with cutouts                           | Pass   | Pass   | Pass   | Pass    |
     | Sphere with cutouts (OpenSCAD)                | Pass   | Pass   | Pass   | Pass    |
     | Cone with cutouts                             | Pass   | Pass   | Pass   | Pass    |
@@ -113,7 +113,7 @@ Results:
     | Torus()                                       | Pass   | Pass   | Pass   | Pass    |
     | Vector_text()                                 | Pass   | Pass   | Pass   | Pass    |
     | Transparency                                  | Pass   | Pass   | Pass   | Pass    |
-    | Transparency (AMF)                            | Pass   | Pass   | Pass   | Fail(3) |
+    | Transparency (AMF)                            | Fail(6)| Fail(6)| Pass   | Fail(6) |
     | Transparency 2                                | Pass   | Pass   | Pass   | Pass    |
     | SolidFromSlices(): Double Screw               | Pass   | Pass   | Pass   | Pass    |
     | SolidFromSlices(): 4 to 3                     | Pass   | Pass   | Pass   | Pass    |
@@ -149,4 +149,6 @@ Results:
 (4) Safari / Chrome / Opera / Firefox fails with "Maximum call stack size exceeded"
 
 (5) Opera / Firefox crashes
+
+(6) Chrome / Safari / Firefox loads AMF file, shows source, renders, then dies.
 
