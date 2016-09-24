@@ -42,8 +42,10 @@ Test Selection Of Objects
 
 Results:
 
-    | Function               | Firefox | Chrome  | Safari  | Opera   |
-    | Selection of Objects   | Pass    | Pass    | Fail    | Fail    |
+    | Function               | Firefox | Chrome  | Safari   | Opera   |
+    | Selection of Objects   | Pass    | Pass    | Pass (1) | Pass    |
+
+1. Arrow keys do not move the selector.
 
 #### Test min.html
 Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
