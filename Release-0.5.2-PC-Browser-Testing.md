@@ -28,7 +28,7 @@ Test URL Links
 * Verify the design reflects the link provided
 
 Example URL:
-http://110.4.181.190:7443/openjscad/#http://110.4.181.190:7443/openjscad/examples/example001.jscad
+http://110.4.181.190:7443/openjscad/#http://110.4.181.190:7443/openjscad/examples/example006.jscad
 
 Results:
 
