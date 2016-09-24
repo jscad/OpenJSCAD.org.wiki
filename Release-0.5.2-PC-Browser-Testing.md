@@ -120,6 +120,8 @@ Results:
     | STL Binary      | Pass    | Pass   | Pass(1) | Pass   |
     | AMF             | Pass    | Pass   | Pass(1) | Pass   |
     | X3D             | Pass    | Pass   | Pass(1) | Pass   |
+    | JSCAD           | Pass    | Pass   | Pass(1) | Pass   |
+    | JSON            | Pass    | Pass   | Pass(1) | Pass   |
     | DXF             | Pass    | Pass   | Pass(1) | Pass   |
     | SVG             | Pass    | Pass   | Pass(1) | Pass   |
 
