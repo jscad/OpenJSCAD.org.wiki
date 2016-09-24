@@ -131,9 +131,9 @@ Results:
     | AMF             | Pass    | Pass   | Pass(1) | Pass   |
     | X3D             | Pass    | Pass   | Pass(1) | Pass   |
     | JSCAD           | Pass    | Pass   | Pass(2) | Pass   |
-    | JSON            | Pass    | Pass   | Pass(1) | Pass   |
+    | JSON            | Pass    | Pass   | Pass(2) | Pass   |
     | DXF             | Pass    | Pass   | Pass(1) | Pass   |
-    | SVG             | Pass    | Pass   | Pass(1) | Pass   |
+    | SVG             | Pass    | Pass   | Pass(2) | Pass   |
 
 1. Safari downloads contents with "Unknown" as the file name. The file must be manually renamed.
 2. Opens content in browser tab.
