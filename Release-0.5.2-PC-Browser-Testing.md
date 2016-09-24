@@ -41,8 +41,9 @@ Test Selection Of Objects
 * Use the selectors to select various ranges of objects for display
 
 Results:
+
     | Function               | Firefox | Chrome  | Safari  | Opera   |
-    | Selection of Objects   | Pass    | Fail    | Fail    | Fail    |
+    | Selection of Objects   | Pass    | Pass    | Fail    | Fail    |
 
 #### Test min.html
 Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
