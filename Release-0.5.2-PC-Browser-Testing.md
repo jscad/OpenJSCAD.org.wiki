@@ -54,10 +54,10 @@ Load the page and verify that the LOGO design is rendered, and functional. Note:
 #### Test big.html
 Load the page and verify that the LOGO design (both BIG and little) is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
-    | Function               | Firefox  | Chrome  | Safari  | Opera   |
-    | Page loaded properly   | Pass (1) | Pass    | Pass    | Pass    |
+    | Function               | Firefox  | Chrome  | Safari   | Opera   |
+    | Page loaded properly   | Pass (1) | Pass    | Pass (1) | Pass    |
 
-1. Firefox is very slow to rotate, etc.
+1. Rendering is very slow, i.e. rotate, zoom, etc.
 
 ### Functional Tests - Drag and Drop with Web Access
 Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and directories to verify functionality.
