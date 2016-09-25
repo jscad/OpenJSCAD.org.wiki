@@ -99,6 +99,9 @@ Results:
     | STL Binary      | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
     | AMF             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
     | X3D             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
+    | JSCAD           | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
+    | JSON            | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
+    | DXF             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
     | SVG             | Fail(2)| Fail(3) | Fail(4) | Fail(2)  |
 
 (1) Safari downloads contents with "Unknown" as the file name. The file must be manually renamed. Saving to DropBox is possible.
