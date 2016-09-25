@@ -101,8 +101,8 @@ Results:
     | X3D             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(2) |
     | JSCAD           | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(5) |
     | JSON            | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(5) |
-    | DXF             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | 
-    | SVG             | Fail(2)| Fail(3) | Fail(4) | Fail(2)  |
+    | DXF             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(2) |
+    | SVG             | Fail(2)| Fail(3) | Fail(4) | Fail(2)  | Fail(5) |
 
 (1) Safari downloads contents with "Unknown" as the file name. The file must be manually renamed. Saving to DropBox is possible.
 
@@ -112,7 +112,7 @@ Results:
 
 (4) Opera cannot download, opening new tab saying "Cannot connect to website."
 
-(5) Mercury cannot download, opening page to display text.
+(5) Mercury cannot download, opening page to display text / SVG image.
 
 ### Functional Tests - Examples
 
