@@ -34,7 +34,9 @@ Test Selection Of Objects
 Results:
 
     | Function               | Chrome  | Safari  | Opera    | Firefox  |
-    | Selection of Objects   | Pass    | Pass    | Pass (1) | Pass     |
+    | Selection of Objects   | Pass(1) | Pass    | Pass (1) | Pass     |
+
+(1) Chrome throws error "TypeError: undefined is not an object" but rendering continues.
 
 #### Test min.html
 Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
