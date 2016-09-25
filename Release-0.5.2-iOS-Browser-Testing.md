@@ -116,7 +116,7 @@ Results:
 
     |                Example                        | Chrome | Safari | Opera  | Firefox |
     | OpenJSCAD.org Logo                            | Pass   | Pass   | Pass   | Pass    |
-    | OpenJSCAD.org Logo (AMF)                      | Pass   | Fail(6)| Pass   | Fail(6) |
+    | OpenJSCAD.org Logo (AMF)                      | Pass   | Pass   | Pass   | Fail(6) |
     | Sphere with cutouts                           | Pass   | Pass   | Pass   | Pass    |
     | Sphere with cutouts (OpenSCAD)                | Pass   | Pass   | Pass   | Pass    |
     | Cone with cutouts                             | Pass   | Pass   | Pass   | Pass    |
@@ -161,7 +161,7 @@ Results:
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   | Pass    |
     | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
     | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
-    | 3D Model: Feathers McGraw (STL)               | Fail(4)| Fail(4)| ?? | ?? |
+    | 3D Model: Feathers McGraw (STL)               | Fail(4)| Fail(4)| Fail(4)| ?? |
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
