@@ -57,19 +57,19 @@ Note: Using Chrome / Opera, the files can be loaded via DropBox.
 
 Note: Using Safari, the files can be loaded via DropBox or iCloud Drive.
 
-    | File Format      | Chrome  | Safari  | Opera   | Firefox  |
-    | JSCAD (CAG)      | Pass    | Pass    | Pass    | Pass     |
-    | JSCAD (CSG)      | Pass    | Pass    | Pass    | Pass     |
-    | JSCAD (multiple) | Fail(1) | Fail(1) | Fail(1) | Fail(1)  |
-    | JSCAD (directory)| Fail(2) | Fail(2) | Fail(2) | Fail(2)  |
-    | JS               | Pass    | Pass    | Pass    | Pass     |
-    | SCAD             | Pass    | Pass    | Pass    | Pass     |
-    | STL Text         | Fail(3) | Fail(3) | Pass    | Fail(3)  |
-    | STL Binary       | Fail(3) | Fail(3) | Pass    | Pass     |
-    | AMF              | Pass    | Pass    | Pass    | Pass     |
-    | GCODE Text (1)   | Fail(4) | Fail(4) | Fail(4) | Fail(4)  |
-    | OBJ (1)          | Pass(5) | Pass(5) | Pass(5) | Pass(5)  |
-    | SVG              | Pass    | Pass    | Pass    | Pass     |
+    | File Format      | Chrome  | Safari  | Opera   | Firefox  | Mercury |
+    | JSCAD (CAG)      | Pass    | Pass    | Pass    | Pass     | Pass    |
+    | JSCAD (CSG)      | Pass    | Pass    | Pass    | Pass     | Pass    |
+    | JSCAD (multiple) | Fail(1) | Fail(1) | Fail(1) | Fail(1)  | Fail(1) |
+    | JSCAD (directory)| Fail(2) | Fail(2) | Fail(2) | Fail(2)  | Fail(2) |
+    | JS               | Pass    | Pass    | Pass    | Pass     | Pass    |
+    | SCAD             | Pass    | Pass    | Pass    | Pass     | Pass    |
+    | STL Text         | Fail(3) | Fail(3) | Pass    | Fail(3)  | Pass    |
+    | STL Binary       | Fail(3) | Fail(3) | Pass    | Pass     | Pass    |
+    | AMF              | Pass    | Pass    | Pass    | Pass     | Pass    |
+    | GCODE Text (1)   | Fail(4) | Fail(4) | Fail(4) | Fail(4)  | Fail(4) |
+    | OBJ (1)          | Pass(5) | Pass(5) | Pass(5) | Pass(5)  | Pass(5) |
+    | SVG              | Pass    | Pass    | Pass    | Pass     | Pass    |
 
 (1) Chrome / Safari / Opera / Firefox do not support the selection of multiple files.
 
