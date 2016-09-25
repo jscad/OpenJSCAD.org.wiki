@@ -101,7 +101,7 @@ Results:
 
     |                Example                        | Chrome | Safari | Opera  | Firefox |
     | OpenJSCAD.org Logo                            | Pass   | Pass   | Pass   | Pass    |
-    | OpenJSCAD.org Logo (AMF)                      | Fail(6)| Fail(6)| Pass   | Fail(6) |
+    | OpenJSCAD.org Logo (AMF)                      | Pass   | Fail(6)| Pass   | Fail(6) |
     | Sphere with cutouts                           | Pass   | Pass   | Pass   | Pass    |
     | Sphere with cutouts (OpenSCAD)                | Pass   | Pass   | Pass   | Pass    |
     | Cone with cutouts                             | Pass   | Pass   | Pass   | Pass    |
@@ -120,7 +120,7 @@ Results:
     | Torus()                                       | Pass   | Pass   | Pass   | Pass    |
     | Vector_text()                                 | Pass   | Pass   | Pass   | Pass    |
     | Transparency                                  | Pass   | Pass   | Pass   | Pass    |
-    | Transparency (AMF)                            | Fail(6)| Fail(6)| Pass   | Fail(6) |
+    | Transparency (AMF)                            | Pass   | Fail(6)| Pass   | Fail(6) |
     | Transparency 2                                | Pass   | Pass   | Pass   | Pass    |
     | SolidFromSlices(): Double Screw               | Pass   | Pass   | Pass   | Pass    |
     | SolidFromSlices(): 4 to 3                     | Pass   | Pass   | Pass   | Pass    |
@@ -139,13 +139,14 @@ Results:
     | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   | Pass    |
     | Interactive Params: Name Plate                | Pass   | Pass   | Pass   | Pass    |
     | Interactive Params: Balloon                   | Pass   | Pass   | Pass   | Pass    |
-    | Globe                                         | Pass   | Pass   | Pass   | Pass    |
+    | Globe                                         | Fail(3)| Pass   | Pass   | Pass    |
     | Recursive Include(): Platonics                | Pass   | Pass   | Pass   | Pass    |
     | SVG Image: Baby Panda                         | Pass   | Pass   | Pass   | Pass    |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass   | Pass   | Pass   | Pass    |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   | Pass    |
     | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
     | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
+    | 3D Model: aa (STL)               | Fail(4)| ?? | ?? | ?? |
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
