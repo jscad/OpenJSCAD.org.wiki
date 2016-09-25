@@ -1,13 +1,14 @@
 These tests were conducted to verify core functionality across current versions of browsers.
-* Chrome 51.0.2704.104
+* Chrome 53.0.2785.109
 * Safari 9.1.??
 * Opera Mini 14.0.0.104835
-* Firefox 0.5.1 (NEW)
-* Puffin 5.0.1 (Not tested as there is no support for WebGL)
+* Firefox 5.2 (1)
+* Mercury 9.1.0
+* Puffin 5.1.1 (Not tested as there is no support for WebGL)
 
-Test Results for Browsers on Apple iOS 9.3.2
+Test Results for Browsers on Apple iOS 9.3.5
 
-Completed 2016.07.02
+Completed 2016.09.25
 
 ### Functional Tests - Pages
 
