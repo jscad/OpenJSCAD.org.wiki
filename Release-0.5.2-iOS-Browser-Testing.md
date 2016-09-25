@@ -94,23 +94,25 @@ Steps:
 
 Results:
 
-    | Download Format | Chrome | Safari  | Opera   | Firefox  |
-    | STL ASCII       | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
-    | STL Binary      | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
-    | AMF             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
-    | X3D             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
-    | JSCAD           | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
-    | JSON            | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
-    | DXF             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  |
+    | Download Format | Chrome | Safari  | Opera   | Firefox  | Mecury  |
+    | STL ASCII       | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(2) |
+    | STL Binary      | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(2) |
+    | AMF             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(2) |
+    | X3D             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(2) |
+    | JSCAD           | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(5) |
+    | JSON            | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | Fail(5) |
+    | DXF             | Fail(2)| Pass(1) | Fail(4) | Fail(2)  | 
     | SVG             | Fail(2)| Fail(3) | Fail(4) | Fail(2)  |
 
 (1) Safari downloads contents with "Unknown" as the file name. The file must be manually renamed. Saving to DropBox is possible.
 
-(2) Chrome / Firefox generate, but download is not possible. Reason unknown. No errors.
+(2) Chrome / Firefox /Mecury generate, but download is not possible. Reason unknown. No errors.
 
 (3) Safari opens SVG image in a new tab. The image cannot be downloaded.
 
 (4) Opera cannot download, opening new tab saying "Cannot connect to website."
+
+(5) Mercury cannot download, opening page to display text.
 
 ### Functional Tests - Examples
 
