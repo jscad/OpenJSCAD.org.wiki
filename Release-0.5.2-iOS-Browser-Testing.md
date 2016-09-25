@@ -132,7 +132,7 @@ Results:
     | Torus()                                       | Pass   | Pass   | Pass   | Pass    |
     | Vector_text()                                 | Pass   | Pass   | Pass   | Pass    |
     | Transparency                                  | Pass   | Pass   | Pass   | Pass    |
-    | Transparency (AMF)                            | Pass   | Fail(6)| Pass   | Fail(6) |
+    | Transparency (AMF)                            | Pass   | Pass   | Pass   | Fail(6) |
     | Transparency 2                                | Pass   | Pass   | Pass   | Pass    |
     | SolidFromSlices(): Double Screw               | Pass   | Pass   | Pass   | Pass    |
     | SolidFromSlices(): 4 to 3                     | Pass   | Pass   | Pass   | Pass    |
@@ -158,7 +158,7 @@ Results:
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   | Pass    |
     | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
     | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
-    | 3D Model: aa (STL)               | Fail(4)| ?? | ?? | ?? |
+    | 3D Model: Feathers McGraw (STL)               | Fail(4)| Fail(4)| ?? | ?? |
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
