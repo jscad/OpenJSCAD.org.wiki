@@ -68,7 +68,7 @@ Note: Using Safari, the files can be loaded via DropBox or iCloud Drive.
     | STL Binary       | Fail(3) | Fail(3) | Pass    | Pass     |
     | AMF              | Pass    | Pass    | Pass    | Fail(3)  |
     | GCODE Text (1)   | Fail(4) | Fail(4) | Fail(4) | Fail(4)  |
-    | OBJ (1)          | Pass(5) | Pass(5) | Fail(5) | Fail(5)  |
+    | OBJ (1)          | Pass(5) | Pass(5) | Pass(5) | Fail(5)  |
     | SVG              | Pass    | Pass    | Pass    | Pass     |
 
 (1) Chrome / Safari / Opera / Firefox do not support the selection of multiple files.
