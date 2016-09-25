@@ -32,6 +32,12 @@ Load the page and verify that the LOGO design is rendered, and functional. Note:
     | Function               | Chrome  | Safari  | Opera   | Firefox  |
     | Page loaded properly   | Pass    | Pass    | Pass    | Pass     |
 
+#### Test big.html
+Load the page and verify that both large and small LOGO designs are rendered, and functional. Note: Only the design is viewable, no parameters, etc.
+
+    | Function               | Chrome  | Safari  | Opera   | Firefox  |
+    | Page loaded properly   | Pass    | Pass    | Pass    | Pass     |
+
 ### Functional Tests - File Load
 Access OpenJSCAD.org index.html via HTTP webserver. Add Supported Files to verify conversions and functionality.
 
