@@ -52,18 +52,18 @@ Note: Using Safari, the files can be loaded via DropBox or iCloud Drive.
     | JSCAD (directory)| Fail(2) | Fail(2) | Fail(2) | Fail(2)  |
     | JS               | Pass    | Pass    | Pass    | Pass     |
     | SCAD             | Pass    | Pass    | Pass    | Pass     |
-    | STL Text         | Pass    | Pass    | Pass    | Pass     |
-    | STL Binary       | Pass    | Pass    | Pass    | Pass     |
-    | AMF              | Fail(3) | Fail(3) | Pass    | Fail(3)  |
+    | STL Text         | Fail(3) | Pass    | Pass    | Pass     |
+    | STL Binary       | Fail(3) | Pass    | Pass    | Pass     |
+    | AMF              | Pass    | Fail(3) | Pass    | Fail(3)  |
     | GCODE Text (1)   | Fail(4) | Fail(4) | Fail(4) | Fail(4)  |
-    | OBJ (1)          | Fail(5) | Fail(5) | Fail(5) | Fail(5)  |
+    | OBJ (1)          | Pass(5) | Fail(5) | Fail(5) | Fail(5)  |
     | SVG              | Pass    | Pass    | Pass    | Pass     |
 
 (1) Chrome / Safari / Opera / Firefox do not support the selection of multiple files.
 
 (2) Chrome / Safari / Opera / Firefox do not support the selection of directories.
 
-(3) Chrome / Safari / Firefox loads AMF file, shows source, renders, then dies.
+(3) Chrome / Safari / Firefox loads file, shows source, renders, then dies.
 
 (4) Chrome / Safari / Opera / Firefox loads GCODE file, shows source, then dies.
 
