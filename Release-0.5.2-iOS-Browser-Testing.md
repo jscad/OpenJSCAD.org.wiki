@@ -21,8 +21,8 @@ Test Interactive Parameters
 
 Results:
 
-    | Function               | Chrome  | Safari  | Opera   | Firefox  |
-    | Interactive Parameters | Pass(1) | Pass    | Pass    | Pass     |
+    | Function               | Chrome  | Safari  | Opera   | Firefox  | Mecury |
+    | Interactive Parameters | Pass(1) | Pass    | Pass    | Pass     | Pass   |
 
 (1) Chrome throws error "TypeError: undefined is not an object" but rendering continues.
 
@@ -33,22 +33,22 @@ Test Selection Of Objects
 
 Results:
 
-    | Function               | Chrome  | Safari  | Opera    | Firefox  |
-    | Selection of Objects   | Pass(1) | Pass    | Pass     | Pass     |
+    | Function               | Chrome  | Safari  | Opera    | Firefox  | Mecury |
+    | Selection of Objects   | Pass(1) | Pass    | Pass     | Pass     | Pass   |
 
 (1) Chrome throws error "TypeError: undefined is not an object" but rendering continues.
 
 #### Test min.html
 Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
-    | Function               | Chrome  | Safari  | Opera   | Firefox  |
-    | Page loaded properly   | Pass    | Pass    | Pass    | Pass     |
+    | Function               | Chrome  | Safari  | Opera   | Firefox  | Mercury |
+    | Page loaded properly   | Pass    | Pass    | Pass    | Pass     | Pass    |
 
 #### Test big.html
 Load the page and verify that both large and small LOGO designs are rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
-    | Function               | Chrome  | Safari  | Opera   | Firefox  |
-    | Page loaded properly   | Pass    | Pass    | Pass    | Pass     |
+    | Function               | Chrome  | Safari  | Opera   | Firefox  | Mercury |
+    | Page loaded properly   | Pass    | Pass    | Pass    | Pass     | Pass    |
 
 ### Functional Tests - File Load
 Access OpenJSCAD.org index.html via HTTP webserver. Add Supported Files to verify conversions and functionality.
