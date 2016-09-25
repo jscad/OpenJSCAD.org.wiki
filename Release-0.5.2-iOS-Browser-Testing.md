@@ -91,7 +91,7 @@ Results:
 
 (1) Safari downloads contents with "Unknown" as the file name. The file must be manually renamed. Saving to DropBox is possible.
 
-(2) Chrome / Firefox cannot download. Reason unknown.
+(2) Chrome / Firefox generate, but download is not possible. Reason unknown. No errors.
 
 (3) Safari opens SVG image in a new tab. The image cannot be downloaded.
 
