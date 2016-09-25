@@ -116,7 +116,7 @@ Results:
 
     |                Example                        | Chrome | Safari | Opera  | Firefox |
     | OpenJSCAD.org Logo                            | Pass   | Pass   | Pass   | Pass    |
-    | OpenJSCAD.org Logo (AMF)                      | Pass   | Pass   | Pass   | Fail(6) |
+    | OpenJSCAD.org Logo (AMF)                      | Pass   | Pass   | Pass   | Pass    |
     | Sphere with cutouts                           | Pass   | Pass   | Pass   | Pass    |
     | Sphere with cutouts (OpenSCAD)                | Pass   | Pass   | Pass   | Pass    |
     | Cone with cutouts                             | Pass   | Pass   | Pass   | Pass    |
@@ -135,7 +135,7 @@ Results:
     | Torus()                                       | Pass   | Pass   | Pass   | Pass    |
     | Vector_text()                                 | Pass   | Pass   | Pass   | Pass    |
     | Transparency                                  | Pass   | Pass   | Pass   | Pass    |
-    | Transparency (AMF)                            | Pass   | Pass   | Pass   | Fail(6) |
+    | Transparency (AMF)                            | Pass   | Pass   | Pass   | Pass    |
     | Transparency 2                                | Pass   | Pass   | Pass   | Pass    |
     | SolidFromSlices(): Double Screw               | Pass   | Pass   | Pass   | Pass    |
     | SolidFromSlices(): 4 to 3                     | Pass   | Pass   | Pass   | Pass    |
@@ -149,7 +149,7 @@ Results:
     | Interactive Params: Grille                    | Pass   | Pass   | Pass   | Pass    |
     | Interactive Params: Axis Coupler              | Pass   | Pass   | Pass   | Pass    |
     | Interactive Params: Lamp Shade                | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: Celtic Knot Ring          | Fail(3)| Fail(3)| Fail(5)| Fail(5) |
+    | Interactive Params: Celtic Knot Ring          | Fail(3)| Fail(3)| Fail(5)| Fail(3) |
     | Interactive Params: Stepper Motor             | Pass   | Pass   | Pass   | Pass    |
     | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   | Pass    |
     | Interactive Params: Name Plate                | Pass   | Pass   | Pass   | Pass    |
@@ -161,7 +161,7 @@ Results:
     | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   | Pass    |
     | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
     | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
-    | 3D Model: Feathers McGraw (STL)               | Fail(4)| Fail(4)| Fail(4)| ?? |
+    | 3D Model: Feathers McGraw (STL)               | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
