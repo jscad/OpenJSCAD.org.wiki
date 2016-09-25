@@ -116,62 +116,62 @@ Results:
 
 ### Functional Tests - Examples
 
-    |                Example                        | Chrome | Safari | Opera  | Firefox |
-    | OpenJSCAD.org Logo                            | Pass   | Pass   | Pass   | Pass    |
-    | OpenJSCAD.org Logo (AMF)                      | Pass   | Pass   | Pass   | Pass    |
-    | Sphere with cutouts                           | Pass   | Pass   | Pass   | Pass    |
-    | Sphere with cutouts (OpenSCAD)                | Pass   | Pass   | Pass   | Pass    |
-    | Cone with cutouts                             | Pass   | Pass   | Pass   | Pass    |
-    | Cone with cutouts (OpenSCAD)                  | Pass   | Pass   | Pass   | Pass    |
-    | Cube with cutouts                             | Pass   | Pass   | Pass   | Pass    |
-    | Cube with cutouts (OpenSCAD)                  | Pass   | Pass   | Pass   | Pass    |
-    | Pavillon                                      | Pass   | Pass   | Pass   | Pass    |
-    | Lookup()                                      | Pass   | Pass   | Pass   | Pass    |
-    | Expand()                                      | Pass   | Pass   | Pass   | Pass    |
-    | Rectangular_extrude()                         | Pass   | Pass   | Pass   | Pass    |
-    | Linear_extrude()                              | Pass   | Pass   | Pass   | Pass    |
-    | Rotate_extrude()                              | Pass   | Pass   | Pass   | Pass    |
-    | Polyhedron()                                  | Pass   | Pass   | Pass   | Pass    |
-    | Hull()                                        | Pass   | Pass   | Pass   | Pass    |
-    | Chain_hull()                                  | Pass   | Pass   | Pass   | Pass    |
-    | Torus()                                       | Pass   | Pass   | Pass   | Pass    |
-    | Vector_text()                                 | Pass   | Pass   | Pass   | Pass    |
-    | Transparency                                  | Pass   | Pass   | Pass   | Pass    |
-    | Transparency (AMF)                            | Pass   | Pass   | Pass   | Pass    |
-    | Transparency 2                                | Pass   | Pass   | Pass   | Pass    |
-    | SolidFromSlices(): Double Screw               | Pass   | Pass   | Pass   | Pass    |
-    | SolidFromSlices(): 4 to 3                     | Pass   | Pass   | Pass   | Pass    |
-    | SolidFromSlices(): 4 to 3 round               | Fail(2)| Fail(2)| Pass   | Fail(2) |
-    | SolidFromSlices(): Spring                     | Pass   | Pass   | Pass   | Pass    |
-    | SolidFromSlices(): Tor (multi-color)          | Pass   | Pass   | Pass   | Pass    |
-    | SolidFromSlices(): Rose Curve                 | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: Servo Motor               | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: Gear                      | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: S Hook                    | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: Grille                    | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: Axis Coupler              | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: Lamp Shade                | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: Celtic Knot Ring          | Fail(3)| Fail(3)| Fail(5)| Fail(3) |
-    | Interactive Params: Stepper Motor             | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: Name Plate                | Pass   | Pass   | Pass   | Pass    |
-    | Interactive Params: Balloon                   | Pass   | Pass   | Pass   | Pass    |
-    | Globe                                         | Fail(3)| Pass   | Pass   | Pass    |
-    | Recursive Include(): Platonics                | Pass   | Pass   | Pass   | Pass    |
-    | SVG Image: Baby Panda                         | Pass   | Pass   | Pass   | Pass    |
-    | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass   | Pass   | Pass   | Pass    |
-    | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   | Pass    |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
-    | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
-    | 3D Model: Feathers McGraw (STL)               | Fail(4)| Fail(4)| Fail(4)| Fail(4) |
+    |                Example                        | Chrome | Safari | Opera  | Firefox | Mecury 
+    | OpenJSCAD.org Logo                            | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | OpenJSCAD.org Logo (AMF)                      | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Sphere with cutouts                           | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Sphere with cutouts (OpenSCAD)                | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Cone with cutouts                             | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Cone with cutouts (OpenSCAD)                  | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Cube with cutouts                             | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Cube with cutouts (OpenSCAD)                  | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Pavillon                                      | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Lookup()                                      | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Expand()                                      | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Rectangular_extrude()                         | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Linear_extrude()                              | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Rotate_extrude()                              | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Polyhedron()                                  | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Hull()                                        | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Chain_hull()                                  | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Torus()                                       | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Vector_text()                                 | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Transparency                                  | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Transparency (AMF)                            | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Transparency 2                                | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | SolidFromSlices(): Double Screw               | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | SolidFromSlices(): 4 to 3                     | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | SolidFromSlices(): 4 to 3 round               | Fail(2)| Fail(2)| Pass   | Fail(2) | Pass    |
+    | SolidFromSlices(): Spring                     | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | SolidFromSlices(): Tor (multi-color)          | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | SolidFromSlices(): Rose Curve                 | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: Servo Motor               | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: Gear                      | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: S Hook                    | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: Grille                    | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: Axis Coupler              | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: Lamp Shade                | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: Celtic Knot Ring          | Fail(3)| Fail(3)| Fail(5)| Fail(3) | Fail(3) |
+    | Interactive Params: Stepper Motor             | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: iPhone4 Case              | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: Name Plate                | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Interactive Params: Balloon                   | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | Globe                                         | Fail(3)| Pass   | Pass   | Pass    | Pass    |
+    | Recursive Include(): Platonics                | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | SVG Image: Baby Panda                         | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | 3D Model: Frog (Owen Collins) (STL)           | Pass   | Pass   | Pass   | Pass    | Pass    |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Fail(4)| Fail(4)| Fail(4)| Fail(4) | Fail(4) |
+    | 3D Model: Yoda (RichRap) (STL)                | Fail(4)| Fail(4)| Fail(4)| Fail(4) | Fail(4) |
+    | 3D Model: Feathers McGraw (STL)               | Fail(4)| Fail(4)| Fail(4)| Fail(4) | Fail(4) |
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
 (2) Chrome / Safari / Firefox fails with "Error: Area is not closed!"
 
-(3) Chrome / Safari / Firefox load the example, then dies.
+(3) Chrome / Safari / Firefox / Mecury load the example, then dies.
 
-(4) Safari / Chrome / Opera / Firefox fails with "Maximum call stack size exceeded"
+(4) Safari / Chrome / Opera / Firefox / Mecury fails with "Maximum call stack size exceeded"
 
 (5) Opera / Firefox crashes
 
