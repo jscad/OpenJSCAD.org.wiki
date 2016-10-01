@@ -5,6 +5,9 @@ Update All Versions and Dates:
 * min.html
   * change all script version numbers
   * add release note to History section (if changes made)
+* big.html
+  * change all script version numbers
+  * add release note to History section (if changes made)
 * Makefile
   * change Version
 * README.md
