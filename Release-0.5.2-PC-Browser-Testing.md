@@ -47,6 +47,13 @@ Results:
 
 1. Arrow keys do not move the selector.
 
+Test Local Storage
+* Load the Axis Coupler example
+* Change one the parameters
+* Save the design to local storage (Using key strokes)
+* Close the browser
+* Load the browser and verify that the saved design and parameters are restored
+
 #### Test min.html
 Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
