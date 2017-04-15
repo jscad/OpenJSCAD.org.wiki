@@ -38,7 +38,7 @@ Results:
 Test Local Storage
 * Load the Axis Coupler example
 * Change one the parameters
-* Save the design to local storage (Using key strokes)
+* Save the design to local storage (Using key strokes; command+s)
 * Close the browser
 * Load the browser and verify that the saved design and parameters are restored
 
