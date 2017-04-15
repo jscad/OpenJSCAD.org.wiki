@@ -71,7 +71,7 @@ Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and dire
     | JSCAD (CAG)      | Pass    | Pass    | Pass    | Pass    |
     | JSCAD (CSG)      | Pass    | Pass    | Pass    | Pass    |
     | JSCAD (multiple) | Pass    | Pass    | Pass    | Pass    |
-    | JSCAD (directory)| Fail (2)| Pass    | Fail (2)| Pass    |
+    | JSCAD (directory)| Pass+   | Pass    | Fail (2)| Pass    |
     | JS               | Pass    | Pass    | Pass    | Pass    |
     | SCAD             | Pass    | Pass    | Pass    | Pass    |
     | STL Text         | Pass    | Pass    | Pass    | Pass    |
