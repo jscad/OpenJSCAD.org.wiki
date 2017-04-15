@@ -143,6 +143,16 @@ Results:
 1. Safari downloads contents with "Unknown" as the file name. The file must be manually renamed.
 2. Opens content in browser tab.
 
+### Functional Tests - Hot Keys
+Test that each special key works as defined.
+
+    |    Function       | Firefox | Chrome | Safari | Opera  |
+    | Render Code       | Pass    | Pass   | Pass   | Pass   |
+    | Save to Cache     | Pass    | Pass   | Pass   | Pass   |
+    | Load from Cache   | Pass    | Pass   | Pass   | Pass   |
+    | Download Code     | Pass    | Pass   | Pass   | Pass   |
+    | Reset View        | Fail    | Pass   | Pass   | Pass   |
+
 ### Functional Tests - Examples
 
     |                Example                        | Firefox | Chrome | Safari | Opera  |
