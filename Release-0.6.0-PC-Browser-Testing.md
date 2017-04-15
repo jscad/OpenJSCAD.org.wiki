@@ -35,16 +35,6 @@ Results:
     | Function               | Firefox | Chrome  | Safari  | Opera   |
     | Interactive Parameters | Fail    | Fail    | Fail    | Fail    |
 
-Test Selection Of Objects
-* Load the Axis Coupler example
-* Close the editor pane
-* Use the selectors to select various ranges of objects for display
-
-Results:
-
-    | Function               | Firefox | Chrome  | Safari   | Opera   |
-    | Selection of Objects   | Pass    | Pass    | Pass (1) | Pass    |
-
 1. Arrow keys do not move the selector.
 
 Test Local Storage
