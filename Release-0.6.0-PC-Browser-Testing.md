@@ -95,7 +95,7 @@ Drag and Drop files and directories to verify functionality.
     | JSCAD (CAG)      | Pass    | Fail (5)| Pass    | Fail (5)|
     | JSCAD (CSG)      | Pass    | Fail (5)| Pass    | Fail (5)|
     | JSCAD (multiple) | Pass    | Fail (5)| Pass    | Fail (5)|
-    | JSCAD (directory)| Fail (2)| Fail (5)| Fail (2)| Fail (5)|
+    | JSCAD (directory)| Pass+   | Fail (5)| Fail (2)| Fail (5)|
     | JS               | Pass    | Fail (5)| Pass    | Fail (5)|
     | SCAD             | Pass    | Fail (5)| Pass    | Fail (5)|
     | STL Text         | Pass    | Fail (5)| Pass    | Fail (5)|
