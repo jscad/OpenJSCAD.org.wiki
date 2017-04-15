@@ -35,8 +35,6 @@ Results:
     | Function               | Firefox | Chrome  | Safari  | Opera   |
     | Interactive Parameters | Fail    | Fail    | Fail    | Fail    |
 
-1. Arrow keys do not move the selector.
-
 Test Local Storage
 * Load the Axis Coupler example
 * Change one the parameters
