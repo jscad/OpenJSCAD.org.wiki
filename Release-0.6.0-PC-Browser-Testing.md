@@ -45,7 +45,7 @@ Test Local Storage
 Results:
 
     | Function               | Firefox | Chrome  | Safari  | Opera   |
-    | Interactive Parameters | Fail(1) | Fail    | Fail    | Fail    |
+    | Interactive Parameters | Fail(1) | Fail(1) | Fail    | Fail    |
 
 1. Design restored but parameters are not.
 
@@ -55,7 +55,7 @@ Load the page and verify that the LOGO design is rendered, and functional. Note:
     | Function               | Firefox | Chrome  | Safari  | Opera   |
     | Page loaded properly   | Pass    | Pass    | Pass    | Pass    |
 
-#### Test big.html
+#### Test viewer-options.html
 Load the page and verify that the LOGO design (both BIG and little) is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
     | Function               | Firefox  | Chrome  | Safari   | Opera   |
@@ -151,7 +151,7 @@ Test that each special key works as defined.
     | Save to Cache     | Pass    | Pass   | Pass   | Pass   |
     | Load from Cache   | Pass    | Pass   | Pass   | Pass   |
     | Download Code     | Pass    | Pass   | Pass   | Pass   |
-    | Reset View        | Fail    | Pass   | Pass   | Pass   |
+    | Reset View        | Fail    | Fail   | Pass   | Pass   |
 
 ### Functional Tests - Examples
 
