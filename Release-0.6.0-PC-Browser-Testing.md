@@ -121,7 +121,7 @@ Steps:
 * - Download the contents, and save to a file
 * - Rename the file
 * - Verify the file contents by opening in Meshlab, etc
-* Load the SVG example
+* Load the Baby Panda example
 * For each available format
 * - Generate the contents
 * - Download the contents, and save to a file
