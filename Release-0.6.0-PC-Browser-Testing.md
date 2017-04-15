@@ -42,7 +42,14 @@ Test Local Storage
 * Close the browser
 * Load the browser and verify that the saved design and parameters are restored
 
-#### Test min.html
+Results:
+
+    | Function               | Firefox | Chrome  | Safari  | Opera   |
+    | Interactive Parameters | Fail(1) | Fail    | Fail    | Fail    |
+
+1. Design restored but parameters are not.
+
+#### Test viewer-minimal.html
 Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
     | Function               | Firefox | Chrome  | Safari  | Opera   |
@@ -52,9 +59,10 @@ Load the page and verify that the LOGO design is rendered, and functional. Note:
 Load the page and verify that the LOGO design (both BIG and little) is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
     | Function               | Firefox  | Chrome  | Safari   | Opera   |
-    | Page loaded properly   | Pass (1) | Pass    | Pass (1) | Pass    |
+    | Page loaded properly   | Fail(2)  | Pass    | Pass (1) | Pass    |
 
 1. Rendering is very slow, i.e. rotate, zoom, etc.
+2. Viewer does not show LOGO, only square and HELLO.
 
 ### Functional Tests - Drag and Drop with Web Access
 Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and directories to verify functionality.
