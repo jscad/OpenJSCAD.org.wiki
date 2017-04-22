@@ -151,7 +151,7 @@ Test that each special key works as defined.
     | Save to Cache     | Pass    | Pass   | Pass   | Pass   |
     | Load from Cache   | Pass    | Pass   | Pass   | Pass   |
     | Download Code     | Pass    | Pass   | Pass   | Pass   |
-    | Reset View        | Fail    | Fail   | Pass   | Pass   |
+    | Reset View        | Pass    | Fail   | Pass   | Pass   |
 
 ### Functional Tests - Examples
 
