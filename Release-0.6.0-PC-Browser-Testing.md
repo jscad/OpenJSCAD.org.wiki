@@ -181,7 +181,7 @@ Test that each special key works as defined.
     | Transparency 2                                | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Double Screw               | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): 4 to 3                     | Pass    | Pass   | Pass   | Pass   |
-    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass   | Fail(2)| Pass   |
+    | SolidFromSlices(): 4 to 3 round               | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Spring                     | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Tor (multi-color)          | Pass    | Pass   | Pass   | Pass   |
     | SolidFromSlices(): Rose Curve                 | Pass    | Pass   | Pass   | Pass   |
@@ -199,11 +199,11 @@ Test that each special key works as defined.
     | Recursive Include(): Platonics                | Pass    | Pass   | Pass   | Pass   |
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass   | Pass   | Pass   |
-    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | Fail(1)| Pass   |
-    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Fail(1)| Pass   |
-    | 3D Model: Feathers Mcgraw (q1g0ng) (STL)      | Pass    | Pass   | Fail(1)| Pass   |
+    | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | Pass   | Pass   |
+    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Pass(1)| Pass   |
+    | 3D Model: Feathers Mcgraw (q1g0ng) (STL)      | Pass    | Pass   | Pass(1)| Pass   |
 
-(1) Safari stops processing with "Maximum call stack size exceeded"
+(1) Safari reports "Maximum call stack size exceeded" but completes processing.
 
 (2) Safari fails with "Error: Area is not closed!"
 
