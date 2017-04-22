@@ -59,7 +59,7 @@ Load the page and verify that the LOGO design is rendered, and functional. Note:
 Load the page and verify that the LOGO design (both BIG and little) is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
     | Function               | Firefox  | Chrome  | Safari   | Opera   |
-    | Page loaded properly   | Fail(2)  | Pass    | Pass (1) | Pass    |
+    | Page loaded properly   | Pass(1)  | Pass    | Pass (2) | Pass    |
 
 1. Rendering is very slow, i.e. rotate, zoom, etc.
 2. Viewer does not show LOGO, only square and HELLO.
@@ -151,7 +151,7 @@ Test that each special key works as defined.
     | Save to Cache     | Pass    | Pass   | Pass   | Pass   |
     | Load from Cache   | Pass    | Pass   | Pass   | Pass   |
     | Download Code     | Pass    | Pass   | Pass   | Pass   |
-    | Reset View        | Pass    | Fail   | Pass   | Pass   |
+    | Reset View        | Pass    | Pass   | Pass   | Pass   |
 
 ### Functional Tests - Examples
 
