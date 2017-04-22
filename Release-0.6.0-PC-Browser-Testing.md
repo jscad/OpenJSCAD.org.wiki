@@ -45,7 +45,7 @@ Test Local Storage
 Results:
 
     | Function               | Firefox | Chrome  | Safari  | Opera   |
-    | Interactive Parameters | Fail(1) | Fail(1) | Fail    | Fail    |
+    | Interactive Parameters | Fail(1) | Fail(1) | Fail(1) | Fail    |
 
 1. Design restored but parameters are not.
 
@@ -82,7 +82,7 @@ Access OpenJSCAD.org index.html via HTTP webserver. Drag and Drop files and dire
     | SVG              | Pass    | Pass    | Pass    | Pass    |
 
 1. Considered experimental.
-2. Only Chrome and Opera supports drag and drop of directories.
+2. Safari does not support drag and drop of directories.
 3. Converts but fails to render due enormous calculations.
 4. Converts to JSCAD script but surfaces are inverted or missing.
 
@@ -136,7 +136,6 @@ Results:
     | AMF             | Pass    | Pass   | Pass(1) | Pass   |
     | X3D             | Pass    | Pass   | Pass(1) | Pass   |
     | JSCAD           | Pass    | Pass   | Pass(2) | Pass   |
-    | JSON            | Pass    | Pass   | Pass(2) | Pass   |
     | DXF             | Pass    | Pass   | Pass(1) | Pass   |
     | SVG             | Pass    | Pass   | Pass(2) | Pass   |
 
@@ -149,9 +148,11 @@ Test that each special key works as defined.
     |    Function       | Firefox | Chrome | Safari | Opera  |
     | Render Code       | Pass    | Pass   | Pass   | Pass   |
     | Save to Cache     | Pass    | Pass   | Pass   | Pass   |
-    | Load from Cache   | Pass    | Pass   | Pass   | Pass   |
+    | Load from Cache   | Pass    | Pass   | Fail(1)| Pass   |
     | Download Code     | Pass    | Pass   | Pass   | Pass   |
     | Reset View        | Pass    | Pass   | Pass   | Pass   |
+
+1. Conflict with key stroke for menu options.
 
 ### Functional Tests - Examples
 
