@@ -45,7 +45,7 @@ Test Local Storage
 Results:
 
     | Function               | Firefox | Chrome  | Safari  | Opera   |
-    | Interactive Parameters | Fail(1) | Fail(1) | Fail(1) | Fail    |
+    | Interactive Parameters | Fail(1) | Fail(1) | Fail(1) | Fail(1) |
 
 1. Design restored but parameters are not.
 
