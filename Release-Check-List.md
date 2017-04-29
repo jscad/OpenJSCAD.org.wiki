@@ -2,10 +2,10 @@ Update All Versions and Dates:
 * index.html
   * change all script version numbers
   * add release note to History section (if changes made)
-* min.html
+* viewer-minimal.html
   * change all script version numbers
   * add release note to History section (if changes made)
-* big.html
+* viewer-options.html
   * change all script version numbers
   * add release note to History section (if changes made)
 * Makefile
