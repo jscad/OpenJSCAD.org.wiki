@@ -1,4 +1,6 @@
 Update All Versions and Dates:
+* package.json
+  * change version
 * index.html
   * change all script version numbers
   * add release note to History section (if changes made)
