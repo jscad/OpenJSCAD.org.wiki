@@ -1,6 +1,6 @@
 These tests were conducted to verify core functionality across current versions of browsers.
 * Chrome 53.0.2785.109
-* Safari 9.1.??
+* Safari 10.0 WebKit 603.1.30
 * Opera Mini 14.0.0.104835
 * Firefox 5.2 (1)
 * Mercury 9.1.0
@@ -8,7 +8,7 @@ These tests were conducted to verify core functionality across current versions 
 
 Test Results for Browsers on Apple iOS 9.3.5
 
-Completed 2016.09.25
+Completed 2017.05.22
 
 ### Functional Tests - Pages
 
