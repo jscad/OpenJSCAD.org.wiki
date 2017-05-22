@@ -192,7 +192,7 @@ Test that each special key works as defined.
     | Interactive Params: Grille                    | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Axis Coupler              | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Lamp Shade                | Pass    | Pass   | Pass   | Pass   |
-    | Interactive Params: Celtic Knot Ring          | Pass    | Pass   | Pass(3)| Pass   |
+    | Interactive Params: Celtic Knot Ring          | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Stepper Motor             | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: iPhone4 Case              | Pass    | Pass   | Pass   | Pass   |
     | Interactive Params: Name Plate                | Pass    | Pass   | Pass   | Pass   |
@@ -201,8 +201,8 @@ Test that each special key works as defined.
     | 3D Model: 3D Sculpture (Vernon Bussler) (STL) | Pass    | Pass   | Pass   | Pass   |
     | 3D Model: Frog (Owen Collins) (STL)           | Pass    | Pass   | Pass   | Pass   |
     | 3D Model: Thing 7 / Flower (Zomboe) (STL)     | Pass    | Pass   | Pass   | Pass   |
-    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Pass(1)| Pass   |
-    | 3D Model: Feathers Mcgraw (q1g0ng) (STL)      | Pass    | Pass   | Pass(1)| Pass   |
+    | 3D Model: Yoda (RichRap) (STL)                | Pass    | Pass   | Pass   | Pass   |
+    | 3D Model: Feathers Mcgraw (q1g0ng) (STL)      | Pass    | Pass   | Pass   | Pass   |
 
 (1) Safari reports "Maximum call stack size exceeded" but completes processing.
 
