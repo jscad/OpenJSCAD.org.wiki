@@ -26,25 +26,13 @@ Results:
 
 (1) Chrome throws error "TypeError: undefined is not an object" but rendering continues.
 
-Test Selection Of Objects
-* Load the Axis Coupler example
-* Close the editor pane
-* Use the selectors to select various ranges of objects for display
-
-Results:
-
-    | Function               | Chrome  | Safari  | Opera    | Firefox  | Mecury |
-    | Selection of Objects   | Pass(1) | Pass    | Pass     | Pass     | Pass   |
-
-(1) Chrome throws error "TypeError: undefined is not an object" but rendering continues.
-
-#### Test min.html
+#### Test veiwer-minimal.html
 Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
     | Function               | Chrome  | Safari  | Opera   | Firefox  | Mercury |
     | Page loaded properly   | Pass    | Pass    | Pass    | Pass     | Pass    |
 
-#### Test big.html
+#### Test viewer-options.html
 Load the page and verify that both large and small LOGO designs are rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
     | Function               | Chrome  | Safari  | Opera   | Firefox  | Mercury |
