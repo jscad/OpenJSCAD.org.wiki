@@ -129,7 +129,7 @@ Results:
     | Transparency 2                       | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SolidFromSlices(): Double Screw      | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SolidFromSlices(): 4 to 3            | Pass   | Pass   | Pass   | Pass    | Pass    |
-    | SolidFromSlices(): 4 to 3 round      | Fail(2)| Pass   | Pass   | Fail(2) | Pass    |
+    | SolidFromSlices(): 4 to 3 round      | Pass   | Pass   | Pass   | Fail(2) | Pass    |
     | SolidFromSlices(): Spring            | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SolidFromSlices(): Tor (multi-color) | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SolidFromSlices(): Rose Curve        | Pass   | Pass   | Pass   | Pass    | Pass    |
@@ -139,19 +139,19 @@ Results:
     | Interactive Params: Grille           | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Interactive Params: Axis Coupler     | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Interactive Params: Lamp Shade       | Pass   | Pass   | Pass   | Pass    | Pass    |
-    | Interactive Params: Celtic Knot Ring | Fail(3)| Pass   | Fail(5)| Fail(3) | Fail(3) |
+    | Interactive Params: Celtic Knot Ring | Pass   | Pass   | Fail(5)| Fail(3) | Fail(3) |
     | Interactive Params: Stepper Motor    | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Interactive Params: iPhone4 Case     | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Interactive Params: Name Plate       | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Interactive Params: Balloon          | Pass   | Pass   | Pass   | Pass    | Pass    |
-    | Globe                                | Fail(3)| Pass   | Pass   | Pass    | Pass    |
+    | Globe                                | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Recursive Include(): Platonics       | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SVG Image: Baby Panda                | Pass   | Pass   | Pass   | Pass    | Pass    |
     | 3D Model: 3D Sculpture (STL)         | Pass   | Pass   | Pass   | Pass    | Pass    |
     | 3D Model: Frog (STL)                 | Pass   | Pass   | Pass   | Pass    | Pass    |
-    | 3D Model: Thing 7 / Flower (STL)     | Fail(4)| Fail(4)| Fail(4)| Fail(4) | Fail(4) |
-    | 3D Model: Yoda (STL)                 | Fail(4)| Fail(4)| Fail(4)| Fail(4) | Fail(4) |
-    | 3D Model: Feathers McGraw (STL)      | Fail(4)| Fail(4)| Fail(4)| Fail(4) | Fail(4) |
+    | 3D Model: Thing 7 / Flower (STL)     | Fail(3)| Fail(1)| Fail(4)| Fail(4) | Fail(4) |
+    | 3D Model: Yoda (STL)                 | Fail(3)| Fail(1)| Fail(4)| Fail(4) | Fail(4) |
+    | 3D Model: Feathers McGraw (STL)      | Fail(3)| Fail(1)| Fail(4)| Fail(4) | Fail(4) |
 
 (1) Safari stops processing with "A problem has occurred with this webpage so it was reloaded"
 
