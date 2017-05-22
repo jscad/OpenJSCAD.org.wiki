@@ -1,7 +1,7 @@
 These tests were conducted to verify core functionality across current versions of browsers.
 * Firefox 53.0.3 (64-bit)
 * Chrome 58.0.3029.110 (64-bit)
-* Safari 9.1.3 (10601.7.8)
+* Safari 10.1.1 (10601.7.8)
 * Opera 44.0.2510.1218
 
 Test Results for Browsers on Mac OS X (10.10.5)
