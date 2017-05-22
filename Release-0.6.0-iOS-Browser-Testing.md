@@ -52,8 +52,8 @@ Note: Using Safari, the files can be loaded via DropBox or iCloud Drive.
     | JSCAD (directory)| Fail(2) | Fail(2) | Fail(2) | Fail(2)  | Fail(2) |
     | JS               | Pass    | Pass    | Pass    | Pass     | Pass    |
     | SCAD             | Pass    | Pass    | Pass    | Pass     | Pass    |
-    | STL Text         | Fail(3) | Fail(3) | Pass    | Fail(3)  | Pass    |
-    | STL Binary       | Fail(3) | Fail(3) | Pass    | Pass     | Pass    |
+    | STL Text         | Fail(3) | Pass    | Pass    | Fail(3)  | Pass    |
+    | STL Binary       | Fail(3) | Pass    | Pass    | Pass     | Pass    |
     | AMF              | Pass    | Pass    | Pass    | Pass     | Pass    |
     | GCODE Text (1)   | Fail(4) | Fail(4) | Fail(4) | Fail(4)  | Fail(4) |
     | OBJ (1)          | Pass(5) | Pass(5) | Pass(5) | Pass(5)  | Pass(5) |
