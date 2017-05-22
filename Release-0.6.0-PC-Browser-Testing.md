@@ -45,9 +45,10 @@ Test Local Storage
 Results:
 
     | Function               | Firefox | Chrome  | Safari  | Opera   |
-    | Interactive Parameters | Fail(1) | Fail(1) | Fail(1) | Fail(1) |
+    | Interactive Parameters | Fail(1) | Fail(1) | Fail(2) | Fail(1) |
 
 1. Design restored but parameters are not.
+2. Same as 1. And Command-L (load) blocked by menu option.
 
 #### Test viewer-minimal.html
 Load the page and verify that the LOGO design is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
