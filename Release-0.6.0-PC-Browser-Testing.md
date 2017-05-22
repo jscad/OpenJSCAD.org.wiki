@@ -59,7 +59,7 @@ Load the page and verify that the LOGO design is rendered, and functional. Note:
 Load the page and verify that the LOGO design (both BIG and little) is rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
     | Function               | Firefox  | Chrome  | Safari   | Opera   |
-    | Page loaded properly   | Pass(1)  | Pass    | Pass (2) | Pass    |
+    | Page loaded properly   | Pass     | Pass    | Pass (2) | Pass    |
 
 1. Rendering is very slow, i.e. rotate, zoom, etc.
 2. Viewer does not show LOGO, only square and HELLO.
