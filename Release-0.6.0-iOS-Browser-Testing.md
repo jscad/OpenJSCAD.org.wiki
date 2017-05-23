@@ -131,7 +131,7 @@ Results:
     | Transparency 2                       | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SolidFromSlices(): Double Screw      | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SolidFromSlices(): 4 to 3            | Pass   | Pass   | Pass   | Pass    | Pass    |
-    | SolidFromSlices(): 4 to 3 round      | Pass   | Pass   | Pass   | Fail(2) | Pass    |
+    | SolidFromSlices(): 4 to 3 round      | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SolidFromSlices(): Spring            | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SolidFromSlices(): Tor (multi-color) | Pass   | Pass   | Pass   | Pass    | Pass    |
     | SolidFromSlices(): Rose Curve        | Pass   | Pass   | Pass   | Pass    | Pass    |
@@ -141,7 +141,7 @@ Results:
     | Interactive Params: Grille           | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Interactive Params: Axis Coupler     | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Interactive Params: Lamp Shade       | Pass   | Pass   | Pass   | Pass    | Pass    |
-    | Interactive Params: Celtic Knot Ring | Pass   | Pass   | Fail(5)| Fail(3) | Fail(3) |
+    | Interactive Params: Celtic Knot Ring | Pass   | Pass   | Fail(5)| Pass    | Fail(3) |
     | Interactive Params: Stepper Motor    | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Interactive Params: iPhone4 Case     | Pass   | Pass   | Pass   | Pass    | Pass    |
     | Interactive Params: Name Plate       | Pass   | Pass   | Pass   | Pass    | Pass    |
