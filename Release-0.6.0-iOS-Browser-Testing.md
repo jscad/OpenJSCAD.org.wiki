@@ -36,7 +36,9 @@ Load the page and verify that the LOGO design is rendered, and functional. Note:
 Load the page and verify that both large and small LOGO designs are rendered, and functional. Note: Only the design is viewable, no parameters, etc.
 
     | Function               | Chrome  | Safari  | Opera   | Firefox  | Mercury |
-    | Page loaded properly   | Pass    | Pass    | Pass    | Pass     | Pass    |
+    | Page loaded properly   | Pass    | Pass    | Pass(1) | Pass     | Pass    |
+
+(1) Opera loads and renders but cannot rotate or pan properly.
 
 ### Functional Tests - File Load
 Access OpenJSCAD.org index.html via HTTP webserver. Add Supported Files to verify conversions and functionality.
