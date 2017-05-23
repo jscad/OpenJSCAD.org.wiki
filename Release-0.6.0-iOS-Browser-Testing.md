@@ -2,7 +2,7 @@ These tests were conducted to verify core functionality across current versions 
 * Chrome 53.0.2785.109
 * Safari 10.0 WebKit 603.1.30
 * Opera Mini 14.0.0.104835
-* Firefox 5.2 (1)
+* Firefox 7.5
 * Mercury 9.1.0
 * Puffin 5.1.1 (Not tested as there is no support for WebGL)
 
@@ -52,7 +52,7 @@ Note: Using Safari, the files can be loaded via DropBox or iCloud Drive.
     | JSCAD (directory)| Fail(2) | Fail(2) | Fail(2) | Fail(2)  | Fail(2) |
     | JS               | Pass    | Pass    | Pass    | Pass     | Pass    |
     | SCAD             | Pass    | Pass    | Pass    | Pass     | Pass    |
-    | STL Text         | Pass    | Pass    | Pass    | Fail(3)  | Pass    |
+    | STL Text         | Pass    | Pass    | Pass    | Pass     | Pass    |
     | STL Binary       | Pass    | Pass    | Pass    | Pass     | Pass    |
     | AMF              | Pass    | Pass    | Pass    | Pass     | Pass    |
     | GCODE Text (1)   | Fail(4) | Fail(4) | Fail(4) | Fail(4)  | Fail(4) |
