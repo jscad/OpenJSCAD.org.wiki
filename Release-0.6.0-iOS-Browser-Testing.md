@@ -3,7 +3,7 @@ These tests were conducted to verify core functionality across current versions 
 * Safari 10.0 WebKit 603.1.30
 * Opera Mini 14.0.0.104835
 * Firefox 7.5
-* Mercury 9.1.0
+* Mercury 9.1.0 (NO UPDATE SINCE 2015 - NOT TESTED)
 * Puffin 5.1.1 (Not tested as there is no support for WebGL)
 
 Test Results for Browsers on Apple iOS 9.3.5
