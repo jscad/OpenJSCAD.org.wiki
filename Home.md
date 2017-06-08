@@ -9,3 +9,5 @@
 **[Contributing to OpenJSCAD.org](wiki/Contributing-to-OpenJSCAD.org)**
 
 **[Contributing to OpenJSCAD.org Documentation](wiki/Contributing-to-OpenJSCAD.org-Documentation)**
+
+**[Procedure for publishing jscad packages(for-admins)](wiki/Procedure-for-publishing-jscad-packages-(for-admins)**
