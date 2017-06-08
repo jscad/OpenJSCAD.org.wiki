@@ -14,15 +14,14 @@ The aim is to fully automate things at some (near future) point, in order to rem
 - You should always use the **squash and merge** method for merging PRs : this allows to have only a SINGLE commit represent a new feature or a fix etc, instead of x commits during the lifespan of the PR.
 - Those final commit messages need to be one of the following:(based on a lot of projects using it, original created by the Angular project : read more [here](http://dbottiau.azurewebsites.net/the-git-commit-convention/)
  
-Allowed <type>
 This describes the kind of change that this commit is providing.
-*feat (feature)
-*fix (bug fix)
-*docs (documentation)
-*style (formatting, missing semi colons, …)
-*refactor
-*test (when adding missing tests)
-*chore (maintain)
+* feat (feature)
+* fix (bug fix)
+* docs (documentation)
+* style (formatting, missing semi colons, …)
+* refactor
+* test (when adding missing tests)
+* chore (maintain)
 
 this level of standardisation (trust me you get used to it fast) in turn will allow for automatic detection of WHAT happened in a given PR, for automatic changelog generation, etc
 
