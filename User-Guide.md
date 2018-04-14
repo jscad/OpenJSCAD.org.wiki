@@ -1,1 +1,1 @@
-**New location: [OpenJSCAD User Guide](https://en.wikibooks.org/wiki/OpenJSCAD_User_Guide)** (at wikibooks.org)
+**New location: [OpenJSCAD User Guide](https://www.openjscad.org/dokuwiki/doku.php)**
