@@ -10,4 +10,7 @@ How to report a new issue...
 - Describe the Actual Behavior
   -  Attach a screen shot for clarity if necessary
 - Provide the Specification of your environment, including versions numbers, etc.
-- Finally, if possible, provide a small test case (code example) of the issue. If a test case is not possible, provide a link to a live version of your design, or attach your design to the issue.
+
+Finally, if possible, provide a small test case (code example) of the issue. If a test case is not possible, provide a link to a live version of your design, or attach your design to the issue.
+
+NOTE: GitHub restricts the types of attachments. You can rename files to .txt to attach.
