@@ -2,7 +2,7 @@
 
 ### Preparation
 
-_**     Never publish from the direct branch of the MAJOR version     **_
+_** !!!!!     Never publish from the direct branch of the MAJOR version     !!!!! **_
 
 This project uses Lerna, which has automated publishing.
 
