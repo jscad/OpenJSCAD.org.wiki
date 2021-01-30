@@ -1,8 +1,8 @@
-### How to Merge Pull Requests:
+## How to Merge Pull Requests:
 * Always select Squash and Merge
 * Change the 'title' of the Merge, following Conventional Commits (Angular)
 
-Conventional Commits
+### Conventional Commits
 <type>(<scope>): <subject>
 Types:
 * feat : A new feature ==> MINOR version
