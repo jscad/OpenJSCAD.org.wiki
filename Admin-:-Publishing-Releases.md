@@ -18,7 +18,7 @@ If necessary, clone the repository and checkout the 'pre-release' branch.
 
 **Test the release:**
 * git pull
-* git pull origin V2 (major release branch with changes from merged pull requests)
+* git pull origin V2 (merge the changes from the major release branch)
 * npm run bootstrap
 * npm test
 
@@ -45,3 +45,13 @@ Create a new set of documentation: (Within the same local repository as above)
 * scp ./docs.tar.gz jscad@51.254.125.191:jscad-git/docs.tar.gz
 
 Push the release contents:
+* log into the production host as 'jscad'
+* cd jscad-git
+* tar xvf docs.tar.gz
+* become www-data to access the website contents
+* cd /var/www/jscad.xyz/release
+* ./distribute.sh
+* rsync --delete --recursive --times --itemize-changes /home/jscad/jscad-git/docs/ ./docs
+* rsync --delete --recursive --times --itemize-changes ./docs/ /var/www/jscad.xyz/public_html/docs
+
+Verify the changes were completed by accessing the website and the documentation.
