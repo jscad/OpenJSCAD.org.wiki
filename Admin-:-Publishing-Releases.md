@@ -24,3 +24,17 @@ Test the release:
 
 If there are any issues then stop and fix those now.
 
+Publish the release: (Automated so be 100% sure!)
+* npm login
+* npm run publish
+
+If there are any issue the stop and fix those now. And publish again.
+
+Commit the release:
+* git tag --list (check that the new tags are present)
+* git diff origin/V2 (check the changes from the publishing, i.e. version numbers, change logs, etc)
+* npm test (check again that all tests pass)
+* git push
+* git push --tags
+* Create a NEW PULL REQUEST from the 'pre-release' branch to the major version branch
+
