@@ -3,7 +3,7 @@
 * Change the 'title' of the Merge, following Conventional Commits (Angular)
 
 ### Conventional Commits
-<type>(<scope>): <subject>
+`<type>(<scope>): <subject>`
 Types:
 * feat : A new feature ==> MINOR version
 * fix : A bug fix ==> PATCH version
