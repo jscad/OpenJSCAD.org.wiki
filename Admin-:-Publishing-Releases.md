@@ -25,7 +25,7 @@ If necessary, clone the repository and checkout the 'pre-release' branch.
 If there are any issues then stop and fix those now.
 
 **Publish the release:** (Automated so be 100% sure!)
-* npm login
+* npm login (permission to publish all NPM packages is required)
 * npm run publish
 
 If there are any issue the stop and fix those now. And publish again.
