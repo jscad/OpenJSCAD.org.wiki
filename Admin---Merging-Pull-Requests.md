@@ -7,8 +7,8 @@
 `<type>(<scope>): <subject>`
 
 Types:
-* feat : A new feature ==> MINOR version
-* fix : A bug fix ==> PATCH version
+* feat : A new feature ==> **MINOR version**
+* fix : A bug fix ==> **PATCH version**
 
 * build : Changes that affect the build system or external dependencies
 * ci : Changes to CI configuration files and scripts
