@@ -55,3 +55,6 @@ Push the release contents:
 * rsync --delete --recursive --times --itemize-changes ./docs/ /var/www/jscad.xyz/public_html/docs
 
 Verify the changes were completed by accessing the website and the documentation.
+
+**Post a notification to the User Group:**
+* follow the contents of previous notices
