@@ -16,7 +16,7 @@ This project uses Lerna, which has automated revisioning and publishing.
 
 If necessary, clone the repository and checkout the 'pre-release' branch.
 
-Test the release:
+**Test the release:**
 * git pull
 * git pull origin V2 (major release branch with changes from merged pull requests)
 * npm run bootstrap
@@ -24,13 +24,13 @@ Test the release:
 
 If there are any issues then stop and fix those now.
 
-Publish the release: (Automated so be 100% sure!)
+**Publish the release:** (Automated so be 100% sure!)
 * npm login
 * npm run publish
 
 If there are any issue the stop and fix those now. And publish again.
 
-Commit the release:
+**Commit the release:**
 * git tag --list (check that the new tags are present)
 * git diff origin/V2 (check the changes from the publishing, i.e. version numbers, change logs, etc)
 * npm test (check again that all tests pass)
@@ -38,3 +38,10 @@ Commit the release:
 * git push --tags
 * Create a NEW PULL REQUEST from the 'pre-release' branch to the major version branch
 
+**Push the release to JSCAD Website:**
+
+Create a new set of documentation: (Within the same local repository as above)
+* tar -zcvf ./docs.tar.gz ./docs
+* scp ./docs.tar.gz jscad@51.254.125.191:jscad-git/docs.tar.gz
+
+Push the release contents:
