@@ -1,0 +1,103 @@
+Packages
+* switch to WebPack (replace browserify)
+* create libraries with ES6 import bindings
+* publish both CommonJS and ES6 packages
+
+Array Utils
+* move array utility functions from modeling to here
+* split out functions into separate source
+* add tests if not available
+* add documentation and generate docs
+* expose @jscad/array-utils in web app, like modeling
+
+Modeling
+* new dependency; Array Utils
+* Math
+  * upgrade maths to mirror the API of glmatrix (no optional parameters)
+  * add both clone and copy functions
+    * clone creates a new array from values of the old array; one parameter
+    * copy copies the values from the old array into the new array; two parameters
+* Geometries
+  * add both clone (shallow) and clone (deep) functions
+    * cloneShallow() creates a new object using Object.assign()
+    * cloneDeep() creates a new object by making new allocations of everything
+    * NOTE: applyTransforms() must reset transforms with a NEW mat4 allocation
+* Connectors
+  * re-implement as supported geometry; usable as parameter to transforms, etc.
+* Curves
+  * NEW nurbs
+* Booleans
+  * retesselate fix
+  * port fixTjunctions
+  * dynamic ESP for boolean operations
+* Expansions
+  * rewrite 3D expand / contract
+  * NEW 3D offset
+* Hulls
+  * NEW 3D minkowski ?
+* Text
+  * fix vectorChar() to return an array of segments just like vectorText() ?
+  * change vectorChar() and vectorText() to return array of path2 objects ?
+* Primitives
+  * NEW bezier primitive ?
+  * NEW triangle primitive
+* Measurements
+  * use WeakMap for caching measurements
+  * change align() to use 'point' not 'alignTo' ?
+  * center becomes alias to align
+  * NEW measureCenter
+  * NEW measureCenterOfMass
+  * NEW measureDimensions; width, height, depth
+* REMOVE
+  * Orthonormalbasis
+  * isRetesselated attribute from geom3
+  * fromPointsAndPlane() from poly3
+
+Core
+- add 'use' method to include / use a single source file (remote loading)
+- rework logic for drag-n-drop of STL file
+    - Conversion should happen BEFORE evaluation
+    - Conversions should  create a new file system entry
+    - add conversion task to worker thread?
+    - split out ‘most’ based code into separate package; side-effects?
+
+Web
+- expose @jscad/array-utils
+- change settings
+    - remove vtree options
+    - Remove storage path option
+    - NEW setting for units
+        - micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
+- review storage, as things seems overly complicated and unnecessary
+
+Renderer
+- allow geometry to specify the style of lighting applied
+- change to ignore matrix in geometries (?). not sure this is necessary
+- Fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
+- use WeakMap to track previous solids / geometry
+
+Desktop (NEW)
+- create VUE / React based Desktop APP
+- reload files via livereload, NOT browser based crap
+- uses VTREE for caching of objects
+- full control of view; colors, axes, grid, smoothing, etc.
+- selection of viewed geometries
+- full control of IO deserialization / serialization options
+  - units; micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
+- orientation of view in upper right corner
+
+IO
+- Updates due to changes above
+
+Other
+- create jsfiddle based component for posting bugs / small tests
+- JSCAD language (API) definitions for VIM / EMACS ? maybe TS definitions are enough
+- Portal for sharing designs / parts
+
+Cleanup
+- remove MAKEFILE
+- remove *old* files
+- remove *old* directories
+- remove unused CSS files
+- remove unused HTML files
+
