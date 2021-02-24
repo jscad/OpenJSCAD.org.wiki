@@ -54,50 +54,49 @@ Modeling
   * fromPointsAndPlane() from poly3
 
 Core
-- add 'use' method to include / use a single source file (remote loading)
-- rework logic for drag-n-drop of STL file
-    - Conversion should happen BEFORE evaluation
-    - Conversions should  create a new file system entry
-    - add conversion task to worker thread?
-    - split out ‘most’ based code into separate package; side-effects?
+* add 'use' method to include / use a single source file (remote loading)
+* rework logic for drag-n-drop of STL file
+  * conversion should happen BEFORE evaluation
+    * conversions should create a new file system entry, which is passed into evaluation
+    * add conversion task to worker thread?
+  * split out ‘most’ based code into separate package; side-effects?
 
 Web
-- expose @jscad/array-utils
-- change settings
-    - remove vtree options
-    - Remove storage path option
-    - NEW setting for units
-        - micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
-- review storage, as things seems overly complicated and unnecessary
+* expose @jscad/array-utils
+* change settings
+  * remove vtree options
+  * remove storage path option
+  * NEW setting for units
+    * micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
+* review storage, as things seems overly complicated and unnecessary
 
 Renderer
-- allow geometry to specify the style of lighting applied
-- change to ignore matrix in geometries (?). not sure this is necessary
-- Fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
-- use WeakMap to track previous solids / geometry
+* allow geometry to specify the style of lighting applied
+* change to ignore matrix in geometries (?). not sure this is necessary
+* fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
+* use WeakMap to track previous solids / geometry
 
 Desktop (NEW)
-- create VUE / React based Desktop APP
-- reload files via livereload, NOT browser based crap
-- uses VTREE for caching of objects
-- full control of view; colors, axes, grid, smoothing, etc.
-- selection of viewed geometries
-- full control of IO deserialization / serialization options
-  - units; micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
-- orientation of view in upper right corner
+* create VUE / React based Desktop APP
+* reload files via livereload, NOT browser based crap
+* uses VTREE for caching of objects
+* full control of view; colors, axes, grid, smoothing, etc.
+* selection of viewed geometries
+* full control of IO deserialization / serialization options
+  * units; micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
+* orientation of view in upper right corner
 
 IO
-- Updates due to changes above
+* Updates due to changes above
 
 Other
-- create jsfiddle based component for posting bugs / small tests
-- JSCAD language (API) definitions for VIM / EMACS ? maybe TS definitions are enough
-- Portal for sharing designs / parts
+* create jsfiddle based component for posting bugs / small tests
+* JSCAD language (API) definitions for VIM / EMACS ? maybe TS definitions are enough
+* portal for sharing designs / parts
 
 Cleanup
-- remove MAKEFILE
-- remove *old* files
-- remove *old* directories
-- remove unused CSS files
-- remove unused HTML files
-
+* remove MAKEFILE
+* remove *old* files
+* remove *old* directories
+* remove unused CSS files
+* remove unused HTML files
