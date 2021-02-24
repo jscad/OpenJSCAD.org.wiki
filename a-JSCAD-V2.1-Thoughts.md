@@ -57,9 +57,9 @@ Core
 * add 'use' method to include / use a single source file (remote loading)
 * rework logic for drag-n-drop of STL file
   * conversion should happen BEFORE evaluation
-    * conversions should create a new file system entry, which is passed into evaluation
-    * add conversion task to worker thread?
-  * split out ‘most’ based code into separate package; side-effects?
+  * conversions should create a new file system entry, which is passed into evaluation
+  * add conversion task to worker thread?
+* split out ‘most’ based code into separate package; side-effects?
 
 Web
 * expose @jscad/array-utils
