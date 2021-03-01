@@ -30,6 +30,7 @@ Modeling
   * retesselate fix
   * port fixTjunctions
   * dynamic ESP for boolean operations
+  * NEW scission() to break up solids into pieces #517
 * Expansions
   * rewrite 3D expand / contract
   * NEW 3D offset
