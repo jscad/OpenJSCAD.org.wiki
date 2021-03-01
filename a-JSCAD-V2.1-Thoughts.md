@@ -34,6 +34,8 @@ Modeling
 * Expansions
   * rewrite 3D expand / contract
   * NEW 3D offset
+* Extrusions
+  * NEW projection() from 3D to 2D
 * Hulls
   * NEW 3D minkowski ?
 * Text
