@@ -41,10 +41,11 @@ Modeling
 * Primitives
   * NEW bezier primitive ?
   * NEW triangle primitive
+* Transforms
+  * change align() to use 'point'? ‘relativeTo’? ‘at’?
+  * center becomes alias to align
 * Measurements
   * use WeakMap for caching measurements
-  * change align() to use 'point' not 'alignTo' ?
-  * center becomes alias to align
   * NEW measureCenter
   * NEW measureCenterOfMass
   * NEW measureDimensions; width, height, depth
