@@ -27,8 +27,7 @@ Modeling
 * Curves
   * NEW nurbs
 * Booleans
-  * retesselate fix
-  * port fixTjunctions
+  * change to use mergePolygons (replace retesselate)
   * dynamic ESP for boolean operations
   * NEW scission() to break up solids into pieces #517
 * Expansions
@@ -41,11 +40,12 @@ Modeling
 * Text
   * fix vectorChar() to return an array of segments just like vectorText() ?
   * change vectorChar() and vectorText() to return array of path2 objects ?
+  * remove vectorChar() from exposed API ?
 * Primitives
   * NEW bezier primitive ?
   * NEW triangle primitive
 * Transforms
-  * change align() to use 'point'? ‘relativeTo’? ‘at’?
+  * change align() to use ‘relativeTo’? ‘at’? (verb... align GEOMETRY relative to POINT)
   * center becomes alias to align
 * Measurements
   * use WeakMap for caching measurements
