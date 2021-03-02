@@ -24,10 +24,12 @@ Modeling
     * NOTE: applyTransforms() must reset transforms with a NEW mat4 allocation
 * Connectors
   * re-implement as supported geometry (simple object form)
-    * contains plane (point and vector), and perpendicular (vector)
+    * contains plane, and perpendicular (vector)
     * created from...
+      * plane and perpendicular
       * three points (of plane), and perpendicular
       * closest point on GEOMETRY to POINT, and perpendicular
+  * adding attributes (name, id, etc) is possible
   * usable as parameter to transforms; align, center, mirror, rotate, scale, translate ==> transform(mat4)
 * Curves
   * NEW nurbs
