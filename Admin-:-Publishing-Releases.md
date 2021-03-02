@@ -28,7 +28,7 @@ If there are any issues then stop and fix those now.
 * npm login (permission to publish all NPM packages is required)
 * npm run publish
 
-If there are any issue the stop and fix those now. And publish again.
+If there are any issues then stop and fix those now. And publish again.
 
 **Commit the release:**
 * git tag --list (check that the new tags are present)
