@@ -77,6 +77,7 @@ Web
 * NEW options
   * Units; micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
 * review storage, as things seems overly complicated and unnecessary
+* add more themes ?
 
 Renderer
 * allow geometry to specify the style of lighting applied
