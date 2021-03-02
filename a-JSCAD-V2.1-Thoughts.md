@@ -11,7 +11,7 @@ Array Utils
 * expose @jscad/array-utils in web app, like modeling
 
 Modeling
-* new dependency; Array Utils
+* new dependency; Array Utils (NOTE: These can be exposed as modeling/utils to maintain API)
 * Math
   * upgrade maths to mirror the API of glmatrix (no optional parameters)
   * add both clone and copy functions
