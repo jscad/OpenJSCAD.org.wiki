@@ -67,11 +67,15 @@ Core
 
 Web
 * expose @jscad/array-utils
-* change settings
-  * remove vtree options
-  * remove storage path option
-  * NEW setting for units
-    * micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
+* implement options
+  * Enable zoom to fit on parameter changes 
+  * Enable zoom to fit on design reload
+* remove options
+  * Enable Experimental Geometry Caching
+  * Storage path of settings
+  * Convert external formats to JSCAD scripts
+* NEW options
+  * Units; micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
 * review storage, as things seems overly complicated and unnecessary
 
 Renderer
