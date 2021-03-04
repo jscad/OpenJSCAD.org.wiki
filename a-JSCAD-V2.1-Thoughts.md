@@ -36,6 +36,7 @@ Modeling
 * Booleans
   * change to use mergePolygons (replace retesselate)
   * dynamic ESP for boolean operations
+  * convert trees to ES5 Classes
   * NEW scission() to break up solids into pieces #517
 * Expansions
   * rewrite 3D expand / contract
