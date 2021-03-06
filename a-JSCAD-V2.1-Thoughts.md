@@ -53,7 +53,6 @@ Modeling
   * NEW bezier primitive ?
   * NEW triangle primitive
 * Transforms
-  * change align() to use ‘relativeTo’? ‘at’? (verb... align GEOMETRY relative to POINT)
   * center becomes alias to align
 * Measurements
   * use WeakMap for caching measurements
