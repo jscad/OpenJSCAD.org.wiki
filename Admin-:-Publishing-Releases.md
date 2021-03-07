@@ -38,6 +38,7 @@ If there are any issues then stop and fix those now. And publish again.
 * git push
 * git push --tags
 * Create a NEW PULL REQUEST from the 'pre-release' branch to the major version branch
+* Review the NEW PULL REQUEST and add a comment.
 
 **Push the release to JSCAD Website:**
 
