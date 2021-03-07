@@ -84,7 +84,9 @@ Web
 * NEW options
   * Units; micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
 * review storage, as things seems overly complicated and unnecessary
-* add more themes ?
+* themes
+  * add more?
+  * enhance to supply more color variations
 * editor, add autocomplete for JSCAD API ?
 
 Renderer
