@@ -19,6 +19,7 @@ If necessary, clone the repository and checkout the 'pre-release' branch.
 **Test the release:**
 * git pull
 * git pull origin V2 (merge the changes from the major release branch)
+* npm run clean
 * npm run bootstrap
 * npm test
 
