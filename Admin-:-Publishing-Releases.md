@@ -49,6 +49,7 @@ Create a new set of documentation: (Within the same local repository as above)
 Push the release contents:
 * log into the production host as 'jscad'
 * cd jscad-git
+* mv docs docs-yyyy-mon-dd
 * tar xvf docs.tar.gz
 * become www-data to access the website contents
 * cd /var/www/jscad.xyz/release
