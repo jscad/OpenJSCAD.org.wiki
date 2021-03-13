@@ -1,5 +1,5 @@
 Packages
-* switch to WebPack (replace browserify)
+* switch to WebPack or Rollup (replace browserify)
 * create libraries with ES6 import bindings
 * publish both CommonJS and ES6 packages
 
