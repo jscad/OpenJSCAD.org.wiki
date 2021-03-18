@@ -10,7 +10,7 @@ Scope:
 * use the package name, like 'modeling'
 
 Types:
-* feat : A new feature ==> **MINOR version**, e.g. 2.0.8 ==> 2.1.0
+* feat : A new feature or major revision ==> **MINOR version**, e.g. 2.0.8 ==> 2.1.0
 * fix : A bug fix ==> **PATCH version**, e.g. 2.0.8 ==> 2.0.9
 
 * build : Changes that affect the build system or external dependencies
