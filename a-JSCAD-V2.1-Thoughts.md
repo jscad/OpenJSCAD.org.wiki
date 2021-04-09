@@ -38,6 +38,7 @@ Modeling
   * dynamic ESP for boolean operations
   * convert trees to ES5 Classes
   * NEW scission() to break up solids into pieces #517
+  * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
 * Expansions
   * rewrite 3D expand / contract
   * NEW 3D offset
