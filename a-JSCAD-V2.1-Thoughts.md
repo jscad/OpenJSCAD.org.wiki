@@ -75,6 +75,7 @@ Core
 
 Web
 * expose @jscad/array-utils
+* suck in most-gestures package, and eliminate dependency
 * implement options
   * Enable zoom to fit on parameter changes 
   * Enable zoom to fit on design reload
@@ -122,3 +123,5 @@ Cleanup
 * remove *old* directories
 * remove unused CSS files
 * remove unused HTML files
+* remove unused packages
+  * ui/csg-viewer
