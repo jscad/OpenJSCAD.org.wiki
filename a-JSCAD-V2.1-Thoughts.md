@@ -118,6 +118,10 @@ Other
 * JSCAD language (API) definitions for VIM / EMACS ? maybe TS definitions are enough
 * portal for sharing designs / parts
 
+README Fixes
+* OpenJSCAD.org on main README
+* Remove maxAge from badges
+
 Cleanup
 * remove MAKEFILE
 * remove *old* files
