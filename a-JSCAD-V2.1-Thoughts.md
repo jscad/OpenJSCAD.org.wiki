@@ -73,6 +73,7 @@ Core
   * add conversion task to worker thread?
 * split out ‘most’ based code into separate package; side-effects? move to web?
 * rework core to separate vtree
+* rework evaluation to support async functions, both cli and web
 
 Web
 * expose @jscad/array-utils
