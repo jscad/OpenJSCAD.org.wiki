@@ -121,6 +121,7 @@ Other
 README Fixes
 * OpenJSCAD.org on main README
 * Remove maxAge from badges
+* Review all badges for consistency
 
 Cleanup
 * remove MAKEFILE
