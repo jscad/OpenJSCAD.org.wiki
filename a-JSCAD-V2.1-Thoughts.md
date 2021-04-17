@@ -4,11 +4,11 @@ Packages
 * publish both CommonJS and ES6 packages
 
 Array Utils
-* move array utility functions from modeling to here
-* split out functions into separate source
-* add tests if not available
+* move array utility functions from modeling to here (DONE)
+* split out functions into separate source (DONE)
+* add tests if not available (DONE)
 * add documentation and generate docs
-* expose @jscad/array-utils in web app, like modeling
+* expose @jscad/array-utils in cli and web apps
 
 Modeling
 * new dependency; Array Utils (NOTE: These can be exposed as modeling/utils to maintain API)
@@ -77,6 +77,7 @@ Core
 Web
 * expose @jscad/array-utils
 * suck in most-gestures package, and eliminate dependency
+* improved performance by controlling rendering loops
 * implement options
   * Enable zoom to fit on parameter changes 
   * Enable zoom to fit on design reload
@@ -89,7 +90,7 @@ Web
 * review storage, as things seems overly complicated and unnecessary
 * themes
   * add more?
-  * enhance to supply more color variations
+  * enhance to supply more color variations ?
 * editor, add autocomplete for JSCAD API ?
 
 Renderer
