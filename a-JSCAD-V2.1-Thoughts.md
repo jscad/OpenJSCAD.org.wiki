@@ -121,7 +121,7 @@ Other
 * portal for sharing designs / parts
 
 README Fixes
-* OpenJSCAD.org on main README, strange links 
+* OpenJSCAD.org on main README, strange links, missing logo
 * Remove maxAge from badges
 * Review all badges for consistency
 
