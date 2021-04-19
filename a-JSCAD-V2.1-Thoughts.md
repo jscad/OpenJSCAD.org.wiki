@@ -114,6 +114,7 @@ Desktop (NEW)
 IO
 * Updates due to changes above
 * Create tests for colors, i.e. colors on solids are exported properly, as well as colors on solids are imported properly
+* Create / expose documentation for all deserializers and serializers
 
 Other
 * create jsfiddle based component for posting bugs / small tests
