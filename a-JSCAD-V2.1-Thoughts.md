@@ -100,6 +100,7 @@ Renderer
 * fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
 * use WeakMap to track previous solids / geometry
 * remove dependency on glmatrix, use the math from modeling
+* add alternative frameworks to readme 
 
 Desktop (NEW)
 * create VUE / React based Desktop APP
