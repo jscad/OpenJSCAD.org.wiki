@@ -114,7 +114,10 @@ Desktop (NEW)
 
 IO
 * Updates due to changes above
-* Create tests for colors, i.e. colors on solids are exported properly, as well as colors on solids are imported properly
+* Create tests for colors
+  * colors on solids are exported as a property of shapes
+  * colors on polygons are exported as a property of faces, etc
+  * export VS import
 * Create / expose documentation for all deserializers and serializers
 
 Other
