@@ -7,8 +7,8 @@ Array Utils
 * move array utility functions from modeling to here (DONE)
 * split out functions into separate source (DONE)
 * add tests if not available (DONE)
-* add documentation and generate docs
-* expose @jscad/array-utils in cli and web apps
+* add documentation and generate docs (DONE)
+* expose @jscad/array-utils in cli and web apps (DONE)
 
 Modeling
 * new dependency; Array Utils (NOTE: These can be exposed as modeling/utils to maintain API)
@@ -74,9 +74,9 @@ Core
 * split out ‘most’ based code into separate package; side-effects? move to web?
 * rework core to separate vtree
 * rework evaluation to support async functions, both cli and web
+* expose @jscad/array-utils as part of webRequire (DONE)
 
 Web
-* expose @jscad/array-utils
 * suck in most-gestures package, and eliminate dependency
 * improved performance by controlling rendering loops
 * implement options
