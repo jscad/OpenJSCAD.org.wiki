@@ -4,11 +4,11 @@ Packages
 * publish both CommonJS and ES6 packages
 
 Array Utils
-* move array utility functions from modeling to here (DONE)
-* split out functions into separate source (DONE)
-* add tests if not available (DONE)
-* add documentation and generate docs (DONE)
-* expose @jscad/array-utils in cli and web apps (DONE)
+* [X] move array utility functions from modeling to here
+* [X] split out functions into separate source
+* [X] add tests if not available
+* [X] add documentation and generate docs
+* [X] expose @jscad/array-utils in cli and web apps
 
 Modeling
 * new dependency; Array Utils (NOTE: These can be exposed as modeling/utils to maintain API)
@@ -74,7 +74,7 @@ Core
 * split out ‘most’ based code into separate package; side-effects? move to web?
 * rework core to separate vtree
 * rework evaluation to support async functions, both cli and web
-* expose @jscad/array-utils as part of webRequire (DONE)
+* [X] expose @jscad/array-utils as part of webRequire
 
 Web
 * suck in most-gestures package, and eliminate dependency
@@ -99,8 +99,7 @@ Renderer
 * change to ignore matrix in geometries (?). not sure this is necessary
 * fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
 * use WeakMap to track previous solids / geometry
-* remove dependency on glmatrix, use the math from modeling
-* add alternative frameworks to readme 
+* add list of supporting frameworks to readme 
 
 Desktop (NEW)
 * create VUE / React based Desktop APP
