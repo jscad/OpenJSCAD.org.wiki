@@ -36,7 +36,7 @@ Modeling
 * Booleans
   * change to use mergePolygons (replace retesselate)
   * dynamic ESP for boolean operations
-  * convert trees to ES5 Classes
+  * [X] convert trees to ES5 Classes
   * NEW scission() to break up solids into pieces #517
   * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
 * Expansions
