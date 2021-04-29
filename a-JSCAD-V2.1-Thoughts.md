@@ -99,7 +99,10 @@ Renderer
 * change to ignore matrix in geometries (?). not sure this is necessary
 * fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
 * use WeakMap to track previous solids / geometry
-* add list of supporting frameworks to readme 
+* add list of supporting frameworks to readme
+* improve direct conversions into buffers
+* implement DrawSegments and rework code
+* render slices
 
 Desktop (NEW)
 * create VUE / React based Desktop APP
