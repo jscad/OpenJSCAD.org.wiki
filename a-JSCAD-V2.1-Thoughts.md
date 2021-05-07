@@ -78,10 +78,9 @@ Core
 
 Web
 * suck in most-gestures package, and eliminate dependency
-* improved performance by controlling rendering loops
-* implement options
-  * Enable zoom to fit on parameter changes 
-  * Enable zoom to fit on design reload
+* [X] improved performance by controlling rendering loops
+* [X] implement options
+  * [X] Enable zoom to fit
 * remove options
   * Enable Experimental Geometry Caching
   * Storage path of settings
@@ -97,7 +96,7 @@ Web
 Renderer
 * allow geometry to specify the style of lighting applied
 * change to ignore matrix in geometries (?). not sure this is necessary
-* fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
+* [X] fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
 * use WeakMap to track previous solids / geometry
 * add list of supporting frameworks to readme
 * improve direct conversions into buffers
@@ -129,9 +128,9 @@ Other
 * portal for sharing designs / parts
 
 README Fixes
-* OpenJSCAD.org on main README, strange links, missing logo
-* Remove maxAge from badges
-* Review all badges for consistency
+* [X] OpenJSCAD.org on main README, strange links, missing logo
+* [X] Remove maxAge from badges
+* [X] Review all badges for consistency
 
 Cleanup
 * remove MAKEFILE
