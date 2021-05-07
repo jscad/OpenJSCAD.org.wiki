@@ -92,6 +92,7 @@ Web
   * add more?
   * enhance to supply more color variations ?
 * editor, add autocomplete for JSCAD API ?
+* performance; replace JSON comparisons with object-hash comparisons ?
 
 Renderer
 * allow geometry to specify the style of lighting applied
