@@ -134,11 +134,13 @@ README Fixes
 * [X] Review all badges for consistency
 
 Cleanup
-* remove MAKEFILE
-* remove *old* files
-* remove *old* directories
-* remove unused CSS files
-* remove unused HTML files
-* remove old *.md files
+* remove unused files
+  * MAKEFILE
+  * *old* files
+  * remove unused CSS files
+  * remove unused HTML files
+  * remove old *.md files
+* remove unused directories
+  * *old* directories
 * remove unused packages
   * ui/csg-viewer
