@@ -71,7 +71,7 @@ Core
   * conversion should happen BEFORE evaluation
   * conversions should create a new file system entry, which is passed into evaluation
   * add conversion task to worker thread?
-* split out ‘most’ based code into separate package; side-effects? move to web?
+* [X] split out ‘most’ based code and move to web; observable-utils and sideEffects
 * rework core to separate vtree
 * rework evaluation to support async functions, both cli and web
 * [X] expose @jscad/array-utils as part of webRequire
@@ -92,7 +92,7 @@ Web
   * add more?
   * enhance to supply more color variations ?
 * editor, add autocomplete for JSCAD API ?
-* performance; replace JSON comparisons with object-hash comparisons ?
+* performance; replace JSON comparisons with hash comparisons
 
 Renderer
 * allow geometry to specify the style of lighting applied
