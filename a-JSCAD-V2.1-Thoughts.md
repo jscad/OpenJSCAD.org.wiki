@@ -13,8 +13,8 @@ Array Utils
 Modeling
 * new dependency; Array Utils (NOTE: These can be exposed as modeling/utils to maintain API)
 * Math
-  * upgrade maths to mirror the API of glmatrix (no optional parameters)
-  * add both clone and copy functions
+  * [x] upgrade maths to mirror the API of glmatrix (no optional parameters)
+  * [x] add both clone and copy functions
     * clone creates a new array from values of the old array; one parameter
     * copy copies the values from the old array into the new array; two parameters
 * Geometries
