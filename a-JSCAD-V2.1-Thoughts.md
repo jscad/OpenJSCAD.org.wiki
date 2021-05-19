@@ -77,7 +77,7 @@ Core
 * [X] expose @jscad/array-utils as part of webRequire
 
 Web
-* suck in most-gestures package, and eliminate dependency
+* [X] suck in most-gestures package, and eliminate dependency
 * [X] improved performance by controlling rendering loops
 * [X] implement options
   * [X] Enable zoom to fit
@@ -92,7 +92,7 @@ Web
   * add more?
   * enhance to supply more color variations ?
 * editor, add autocomplete for JSCAD API ?
-* performance; replace JSON comparisons with hash comparisons
+* [X] performance; replace JSON comparisons with id comparisons
 
 Renderer
 * allow geometry to specify the style of lighting applied
