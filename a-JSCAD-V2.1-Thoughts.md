@@ -37,13 +37,13 @@ Modeling
   * change to use mergePolygons (replace retesselate)
   * dynamic ESP for boolean operations
   * [X] convert trees to ES5 Classes
-  * NEW scission() to break up solids into pieces #517
+  * [X] NEW scission() to break up solids into pieces #517
   * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
 * Expansions
   * rewrite 3D expand / contract
   * NEW 3D offset
 * Extrusions
-  * NEW projection() from 3D to 2D
+  * [X] NEW projection() from 3D to 2D
 * Hulls
   * NEW 3D minkowski ?
 * Text
