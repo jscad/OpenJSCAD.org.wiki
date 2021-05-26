@@ -59,6 +59,7 @@ Modeling
   * use WeakMap for caching measurements
   * NEW measureCenter
   * NEW measureCenterOfMass
+  * NEW measureBoundingSphere
   * NEW measureDimensions; width, height, depth
 * REMOVE
   * Orthonormalbasis
