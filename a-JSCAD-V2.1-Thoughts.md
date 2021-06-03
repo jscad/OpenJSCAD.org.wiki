@@ -22,6 +22,7 @@ Modeling
     * cloneShallow() creates a new object using Object.assign()
     * cloneDeep() creates a new object by making new allocations of everything
     * NOTE: applyTransforms() must reset transforms with a NEW mat4 allocation
+  * move slice to geometries
 * Connectors
   * re-implement as supported geometry (simple object form)
     * contains plane, and perpendicular (vector)
