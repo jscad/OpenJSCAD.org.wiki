@@ -21,6 +21,7 @@ Modeling
   * add both clone (shallow) and clone (deep) functions
     * cloneShallow() creates a new object using Object.assign()
     * cloneDeep() creates a new object by making new allocations of everything
+    * alternative: extends() like [Jquery](https://github.com/jquery/jquery/blob/main/src/core.js)
     * NOTE: applyTransforms() must reset transforms with a NEW mat4 allocation
   * move slice to geometries
 * Connectors
