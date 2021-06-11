@@ -119,10 +119,10 @@ Desktop (NEW)
 
 IO
 * Updates due to changes above
-* Create tests for colors
-  * colors on solids are exported as a property of shapes
-  * colors on polygons are exported as a property of faces, etc
-  * export VS import
+* [X] Create tests for colors
+  * [X] colors on solids are exported as a property of shapes
+  * [X] colors on polygons are exported as a property of faces, etc
+  * [X] export VS import
 * Create / expose documentation for all deserializers and serializers
 * Add sections to explain conversions, which can be found in the code
 * switch XML parsing to https://github.com/lddubeau/saxes
@@ -138,13 +138,13 @@ README Fixes
 * [X] Review all badges for consistency
 
 Cleanup
-* remove unused files
+* [X] remove unused files
   * MAKEFILE
   * *old* files
   * remove unused CSS files
   * remove unused HTML files
   * remove old *.md files
-* remove unused directories
+* [X] remove unused directories
   * *old* directories
-* remove unused packages
+* [X] remove unused packages
   * ui/csg-viewer
