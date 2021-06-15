@@ -14,7 +14,7 @@ Modeling
 * new dependency; Array Utils (NOTE: These can be exposed as modeling/utils to maintain API)
 * Math
   * [x] upgrade maths to mirror the API of glmatrix (no optional parameters)
-  * remove vec3.unit(), update libraries with vec3.normalize() instead
+  * remove vec3.unit(), update libraries to use vec3.normalize() instead
   * [x] add both clone and copy functions
     * clone creates a new array from values of the old array; one parameter
     * copy copies the values from the old array into the new array; two parameters
@@ -100,12 +100,13 @@ Web
 
 Renderer
 * allow geometry to specify the style of lighting applied
+* allow geometry to specify a texture
 * change to ignore matrix in geometries (?). not sure this is necessary
 * [X] fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
 * use WeakMap to track previous solids / geometry
 * add list of supporting frameworks to readme
 * improve direct conversions into buffers
-* implement DrawSegments and rework code
+* [X] implement DrawLines for 2D geometry, and rework code
 * render slices
 
 Desktop (NEW)
