@@ -2,6 +2,7 @@ Packages
 * switch to WebPack or Rollup (replace browserify)
 * create libraries with ES6 import bindings
 * publish both CommonJS and ES6 packages
+* update dev dependencies to latest; lerna, etc.
 
 Array Utils
 * [X] move array utility functions from modeling to here
