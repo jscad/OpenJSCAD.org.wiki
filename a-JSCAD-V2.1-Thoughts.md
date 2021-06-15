@@ -26,7 +26,7 @@ Modeling
     * NOTE: applyTransforms() must reset transforms with a NEW mat4 allocation
   * move slice to geometries
 * Connectors
-  * re-implement as supported geometry (simple object form)
+  * re-implement as supported geometry (anonymous object form)
     * contains plane, and perpendicular (vector)
     * created from...
       * plane and perpendicular
