@@ -15,7 +15,7 @@ Modeling
 * new dependency; Array Utils (NOTE: These can be exposed as modeling/utils to maintain API)
 * Math
   * [x] upgrade maths to mirror the API of glmatrix (no optional parameters)
-  * remove vec3.unit(), update libraries to use vec3.normalize() instead
+  * [x] remove vec3.unit(), update libraries to use vec3.normalize() instead
   * [x] add both clone and copy functions
     * clone creates a new array from values of the old array; one parameter
     * copy copies the values from the old array into the new array; two parameters
