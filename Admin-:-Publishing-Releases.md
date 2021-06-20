@@ -17,7 +17,7 @@ If necessary, clone the repository and checkout the 'release' branch.
 **Test the release:**
 * git checkout release
 * git pull
-* npm run clean
+* npm install
 * npm run bootstrap
 * npm test
 
