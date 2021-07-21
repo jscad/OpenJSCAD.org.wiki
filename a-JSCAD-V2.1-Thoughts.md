@@ -1,3 +1,6 @@
+Websites
+* bring back V1 website as part of openjscad.org
+
 Packages
 * switch to WebPack or Rollup (replace browserify)
 * create libraries with ES6 import bindings
