@@ -41,7 +41,7 @@ If there are any issues then stop and fix those now. And publish again.
 
 **Publish the release to JSCAD Website:**
 * log into the production host as 'jscad'
-* sudo www-data
+* sudo -u www-data bash
 * cd /var/www/openjscad.xyz/release
 * ./distribute.sh
 * Verify the changes were completed by accessing the website and the documentation
