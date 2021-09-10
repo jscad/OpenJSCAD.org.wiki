@@ -63,7 +63,7 @@ Modeling
 * Transforms
   * center becomes alias to align
 * Measurements
-  * use WeakMap for caching measurements
+  * [X] use WeakMap for caching measurements
   * NEW measureCenter
   * NEW measureCenterOfMass
   * NEW measureBoundingSphere
