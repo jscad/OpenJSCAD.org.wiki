@@ -131,7 +131,9 @@ IO
   * [X] export VS import
 * Create / expose documentation for all deserializers and serializers
 * Add sections to explain conversions, which can be found in the code
-* switch XML parsing for AMF/SVG to https://github.com/lddubeau/saxes
+* Switch XML parsing to https://github.com/lddubeau/saxes
+  * [X] AMF deserializer
+  * SVG deserializer
 
 Other
 * create jsfiddle based component for posting bugs / small tests
