@@ -1,5 +1,6 @@
 Websites
-* bring back V1 website as part of openjscad.org
+* bring back V1 website as part of openjscad.org (NO. Do not own namespace.)
+* NEW component sharing site
 
 Packages
 * switch to WebPack or Rollup (replace browserify)
