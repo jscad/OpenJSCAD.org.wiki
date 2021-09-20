@@ -83,6 +83,7 @@ Core
 * rework core to separate vtree
 * rework evaluation to support async functions, both cli and web
 * [X] expose @jscad/array-utils as part of webRequire
+* remove support for V1 designs
 
 Web
 * [X] suck in most-gestures package, and eliminate dependency
@@ -101,6 +102,7 @@ Web
   * enhance to supply more color variations ?
 * editor, add autocomplete for JSCAD API ?
 * [X] performance; replace JSON comparisons with id comparisons
+* remove support for V1 designs
 
 Renderer
 * allow geometry to specify the style of lighting applied
