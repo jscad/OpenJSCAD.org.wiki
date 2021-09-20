@@ -1,5 +1,5 @@
 Websites
-* **WILL NOT FIX** bring back V1 website as part of openjscad.org (Do not own namespace.)
+* _**WILL NOT FIX**_ bring back V1 website as part of openjscad.org (Do not own namespace.)
 * NEW component sharing site
 
 Packages
