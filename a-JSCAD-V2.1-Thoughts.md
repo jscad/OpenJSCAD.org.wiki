@@ -73,7 +73,7 @@ Modeling
   * NEW measureDimensions; width, height, depth
 * REMOVE
   * Orthonormalbasis
-  * isRetesselated attribute from geom3
+  * isRetesselated attribute from geom3 (NOTE: This changes binary and json representations!)
   * fromPointsAndPlane() from poly3
 
 Core
