@@ -3,8 +3,8 @@ Websites
 * NEW component sharing site
 
 Packages
-* switch to WebPack or Rollup (replace browserify)
-* create libraries with ES6 import bindings
+* switch to Rollup (replace browserify)
+* create libraries with CommonJS / UMD / ES6 import bindings
 * publish both CommonJS and ES6 packages
 * update dev dependencies to latest; lerna, etc.
 
@@ -41,6 +41,7 @@ Modeling
   * adding attributes (name, id, etc) is possible
   * usable as parameter to transforms; align, center, mirror, rotate, scale, translate ==> transform(mat4)
 * Curves
+  * NEW arc
   * NEW nurbs
 * Booleans
   * change to use mergePolygons (replace retesselate)
@@ -109,7 +110,7 @@ Web
 Renderer
 * allow geometry to specify the style of lighting applied
 * allow geometry to specify a texture
-* change to ignore matrix in geometries (?). not sure this is necessary
+* [X] change to use matrix in geometries
 * [X] fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
 * use WeakMap to track previous solids / geometry
 * add list of supporting frameworks to readme
@@ -128,16 +129,15 @@ Desktop (NEW)
 * orientation of view in upper right corner
 
 IO
-* Updates due to changes above
 * [X] Create tests for colors
   * [X] colors on solids are exported as a property of shapes
   * [X] colors on polygons are exported as a property of faces, etc
   * [X] export VS import
 * Create / expose documentation for all deserializers and serializers
 * Add sections to explain conversions, which can be found in the code
-* Switch XML parsing to https://github.com/lddubeau/saxes
+* [X] Switch XML parsing to https://github.com/lddubeau/saxes
   * [X] AMF deserializer
-  * SVG deserializer
+  * [X] SVG deserializer
 
 Other
 * create jsfiddle based component for posting bugs / small tests
