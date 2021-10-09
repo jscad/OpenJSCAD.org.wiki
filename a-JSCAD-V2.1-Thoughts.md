@@ -5,7 +5,7 @@ Websites
 Packages
 * switch to Rollup (replace browserify)
 * create libraries with CommonJS / UMD / ES6 import bindings
-* publish both CommonJS and ES6 packages
+* publish CommonJS / UMD / ES6 librares
 * update dev dependencies to latest; lerna, etc.
 
 Array Utils
@@ -28,7 +28,7 @@ Modeling
   * add both clone (shallow) and clone (deep) functions
     * cloneShallow() creates a new object using Object.assign()
     * cloneDeep() creates a new object by making new allocations of everything
-    * alternative: extends() like [Jquery](https://github.com/jquery/jquery/blob/main/src/core.js)
+  * [x] correct to retain user attributes (color, name, etc)
     * NOTE: applyTransforms() must reset transforms with a NEW mat4 allocation
   * move slice to geometries
 * Connectors
