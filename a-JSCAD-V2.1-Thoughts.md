@@ -67,10 +67,10 @@ Modeling
   * center becomes alias to align
 * Measurements
   * [X] use WeakMap for caching measurements
-  * NEW measureCenter
-  * NEW measureCenterOfMass
-  * NEW measureBoundingSphere
-  * NEW measureDimensions; width, height, depth
+  * [X] NEW measureCenter
+  * [X] NEW measureCenterOfMass
+  * [X] NEW measureBoundingSphere
+  * [X] NEW measureDimensions; width, height, depth
 * REMOVE
   * Orthonormalbasis
   * isRetesselated attribute from geom3 (NOTE: This changes binary and json representations!)
@@ -101,7 +101,7 @@ Web
   * Units; micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
 * review storage, as things seems overly complicated and unnecessary
 * themes
-  * add more?
+  * [X] add more
   * enhance to supply more color variations ?
 * editor, add autocomplete for JSCAD API ?
 * [X] performance; replace JSON comparisons with id comparisons
