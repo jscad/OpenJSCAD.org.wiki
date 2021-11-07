@@ -73,7 +73,7 @@ Modeling
   * [X] NEW measureDimensions; width, height, depth
 * REMOVE
   * Orthonormalbasis
-  * isRetesselated attribute from geom3 (NOTE: This changes binary and json representations!)
+  * [X] isRetesselated attribute from geom3
   * fromPointsAndPlane() from poly3
 
 Core
@@ -83,7 +83,7 @@ Core
   * conversions should create a new file system entry, which is passed into evaluation
   * add conversion task to worker thread?
 * [X] split out ‘most’ based code and move to web; observable-utils and sideEffects
-* rework core to separate vtree
+* [X] rework core to separate vtree
 * rework evaluation to support async functions, both cli and web
 * [X] expose @jscad/array-utils as part of webRequire
 * remove support for V1 designs
@@ -94,7 +94,7 @@ Web
 * [X] implement options
   * [X] Enable zoom to fit
 * remove options
-  * Enable Experimental Geometry Caching
+  * [X] Enable Experimental Geometry Caching
   * Storage path of settings
   * Convert external formats to JSCAD scripts
 * NEW options
@@ -113,7 +113,7 @@ Renderer
 * [X] change to use matrix in geometries
 * [X] fix to allow geometries with more than 65K polygons / points (dies an ugly death now)
 * use WeakMap to track previous solids / geometry
-* add list of supporting frameworks to readme
+* add list of supporting frameworks to README
 * improve direct conversions into buffers
 * [X] implement DrawLines for 2D geometry, and rework code
 * render slices
