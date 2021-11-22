@@ -23,11 +23,10 @@ Modeling
   * [x] add both clone and copy functions
     * clone creates a new array from values of the old array; one parameter
     * copy copies the values from the old array into the new array; two parameters
-  * remove utils/clamp.js and utils/quantizeForSpace.js
+  * [x] remove utils/clamp.js and utils/quantizeForSpace.js
 * Geometries (immutable)
-  * add both clone (shallow) and clone (deep) functions
-    * cloneShallow() creates a new object using Object.assign()
-    * cloneDeep() creates a new object by making new allocations of everything
+  * [x] change clone to shallow functions
+    * clone creates a new object using Object.assign()
   * [x] correct to retain user attributes (color, name, etc)
     * NOTE: applyTransforms() must reset transforms with a NEW mat4 allocation
   * move slice to geometries
