@@ -71,6 +71,7 @@ Modeling
   * [X] NEW measureCenterOfMass
   * [X] NEW measureBoundingSphere
   * [X] NEW measureDimensions; width, height, depth
+* NEW pipeline operation (see https://github.com/jscad/csg.js/issues/114 )
 * REMOVE
   * Orthonormalbasis
   * [X] isRetesselated attribute from geom3
