@@ -61,7 +61,7 @@ Modeling
   * remove vectorChar() from exposed API ?
 * Primitives
   * NEW bezier primitive ?
-  * NEW triangle primitive
+  * [x] NEW triangle primitive
 * Transforms
   * center becomes alias to align
 * Measurements
