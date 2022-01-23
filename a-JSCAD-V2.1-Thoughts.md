@@ -39,7 +39,7 @@ Modeling
       * closest point on GEOMETRY to POINT, and perpendicular
   * adding attributes (name, id, etc) is possible
   * usable as parameter to transforms; align, center, mirror, rotate, scale, translate ==> transform(mat4)
-* Curves
+* Curves (See http://verbnurbs.com/ for inspiration)
   * NEW arc
   * NEW nurbs
 * Booleans
@@ -60,7 +60,6 @@ Modeling
   * change vectorChar() and vectorText() to return array of path2 objects ?
   * remove vectorChar() from exposed API ?
 * Primitives
-  * NEW bezier primitive ?
   * [x] NEW triangle primitive
 * Transforms
   * center becomes alias to align
@@ -86,7 +85,7 @@ Core
 * [X] rework core to separate vtree
 * rework evaluation to support async functions, both cli and web
 * [X] expose @jscad/array-utils as part of webRequire
-* remove support for V1 designs
+* [X] remove support for V1 designs => add meaning messages for incorrect exports
 
 Web
 * [X] suck in most-gestures package, and eliminate dependency
@@ -102,10 +101,9 @@ Web
 * review storage, as things seems overly complicated and unnecessary
 * themes
   * [X] add more
-  * enhance to supply more color variations ?
+  * [X] enhance to supply more color variations
 * editor, add autocomplete for JSCAD API ?
 * [X] performance; replace JSON comparisons with id comparisons
-* remove support for V1 designs
 
 Renderer
 * allow geometry to specify the style of lighting applied
