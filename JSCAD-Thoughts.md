@@ -73,7 +73,6 @@ Modeling
 * REMOVE
   * Orthonormalbasis
   * [X] isRetesselated attribute from geom3
-  * fromPointsAndPlane() from poly3
 
 Core
 * add 'use' method to include / use a single source file (remote loading)
@@ -95,7 +94,6 @@ Web
 * remove options
   * [X] Enable Experimental Geometry Caching
   * Storage path of settings
-  * Convert external formats to JSCAD scripts
 * NEW options
   * Units; micrometer, millimeter, meter, kilometer, inch, feet, yard, mile
 * review storage, as things seems overly complicated and unnecessary
@@ -140,7 +138,6 @@ IO
 Other
 * create jsfiddle based component for posting bugs / small tests
 * JSCAD language (API) definitions for VIM / EMACS ? maybe TS definitions are enough
-* portal for sharing designs / parts
 
 README Fixes
 * [X] OpenJSCAD.org on main README, strange links, missing logo
