@@ -24,7 +24,7 @@ Modeling
     * clone creates a new array from values of the old array; one parameter
     * copy copies the values from the old array into the new array; two parameters
   * [x] remove utils/clamp.js and utils/quantizeForSpace.js
-  * [] add PI2 to constants, and rework code to use new constant 
+  * add PI2 to constants, and rework code to use new constant 
 * Geometries (immutable)
   * [x] change clone to shallow functions
     * clone creates a new object using Object.assign()
