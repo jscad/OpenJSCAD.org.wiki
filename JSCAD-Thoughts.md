@@ -6,7 +6,8 @@ Packages
 * switch to Rollup (replace browserify)
 * create libraries with CommonJS / UMD / ES6 import bindings
 * publish CommonJS / UMD / ES6 librares
-* update dev dependencies to latest; lerna, etc.
+* [X] update dev dependencies to latest; lerna, etc.
+* replace lerna (end of life) with ??
 
 Array Utils
 * [X] move array utility functions from modeling to here
