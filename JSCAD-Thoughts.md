@@ -8,7 +8,7 @@ Packages
 * create libraries with CommonJS / UMD / ES6 import bindings
 * publish CommonJS / UMD / ES6 librares
 * [X] update dev dependencies to latest; lerna, etc.
-* replace lerna (end of life) with ??
+* replace lerna (end of life) with ?? yarn ?? lerna-lite ??
 
 Array Utils
 * [X] move array utility functions from modeling to here
