@@ -20,24 +20,31 @@ If necessary, clone the repository and checkout the 'release' branch.
 * npm install
 * npm run bootstrap
 * npm test
+* npm test:tsd
+* npm run docs
 
 If there are any issues then stop and fix those now.
 
 **Publish the release:** (Automated so be 100% sure!)
 * npm login (permission to publish all NPM packages is required)
 * npm run publish
+  * a list of version changes will be shown
+  * verify that each version is as expected
+  * answer 'y' to publish
 
-If there are any issues then stop and fix those now. And publish again.
+If there are any surprises then stop and find out why.
 
 **Commit the release:**
-* git diff origin/master (save the changes to CHANGELOG, which will be used for annoucements)
+* git diff origin/master
+  * search for CHANGELOG, and save the notes to a text file
 * git push
 * git push --tags
 
 **Review and Merge the release:**
-* Create a NEW PULL REQUEST from the 'release' branch to the trunk branch
-* Review the NEW PULL REQUEST, and approve if all looks fine.
-* Merge the NEW PULL REQUEST to the trunk branch _**DO NOT SQUASH MERGE, USE NORMAL MERGE**_
+* Create a NEW PULL REQUEST from the 'release' branch
+* Review the NEW PULL REQUEST. only change logs and version bumps should be present
+* Get approve if all looks fine.
+* Merge the NEW PULL REQUEST to the trunk branch _**VERY VERY IMPORTANT, DO NOT SQUASH MERGE, USE NORMAL MERGE**_
 
 **Publish the release to JSCAD Website:**
 * log into the production host as 'jscad'
