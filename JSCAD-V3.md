@@ -25,4 +25,6 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 * Rework to call main asynchronous 
 * Rework to remove AMF support
 
+Renderer
 
+* NEW conversion and rendering of slice
