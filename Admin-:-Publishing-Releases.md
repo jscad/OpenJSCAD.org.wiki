@@ -20,7 +20,7 @@ If necessary, clone the repository and checkout the 'release' branch.
 * npm install
 * npm run bootstrap
 * npm test
-* npm test:tsd
+* npm run test:tsd
 * npm run docs
 
 If there are any issues then stop and fix those now.
