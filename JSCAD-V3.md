@@ -12,6 +12,8 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 * Remove axes parameter for ellipsoid (rework expand 3D)
 * Unify path2.create and path2.fromPoints
 * Unify poly3.create and poly3.fromPoints
+* NEW add support for GLOBAL segments
+* NEW add support for GLOBAL EPS
 
 #### IO and Sub-packages
 
