@@ -15,9 +15,11 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 #### CLI Application 
 
 * Rework to call main asynchronous 
+* Rework to remove AMF support
 
 #### Web UI Application 
 
 * Rework to call main asynchronous 
+* Rework to remove AMF support
 
 
