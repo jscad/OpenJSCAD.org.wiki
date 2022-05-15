@@ -2,11 +2,22 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 
 #### Modeling
 
+* Move slice to geometries 
+
 #### IO and Sub-packages
+
+* Drop AMF support
 
 #### Core
 
+* NEW functionality for converting external formats to JSCAD, with web worker support
+
 #### CLI Application 
 
+* Rework to call mail asynchronous 
+
 #### Web UI Application 
+
+* Rework to call main asynchronous 
+
 
