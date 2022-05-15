@@ -14,7 +14,7 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 
 #### CLI Application 
 
-* Rework to call mail asynchronous 
+* Rework to call main asynchronous 
 
 #### Web UI Application 
 
