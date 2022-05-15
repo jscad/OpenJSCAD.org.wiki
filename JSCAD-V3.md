@@ -1,12 +1,12 @@
 These are thoughts about V3 of JSCAD, which includes API breaking changes across several core libraries. In addition, applications may need changes in order to support core library changes.
 
-### Modeling
+#### Modeling
 
-### IO and Sub-packages
+#### IO and Sub-packages
 
-### Core
+#### Core
 
-### CLI Application 
+#### CLI Application 
 
-### Web UI Application 
+#### Web UI Application 
 
