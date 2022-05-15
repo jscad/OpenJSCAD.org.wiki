@@ -8,6 +8,7 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 * Rework vectorChar() and vectorText() to return array of path2 objects
 * Allow empty / sparse lists in all operations
 * Unify offset and expand, and add a new parameter to control
+* Correct parameter names which are not camelCase
 
 #### IO and Sub-packages
 
