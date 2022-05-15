@@ -2,6 +2,7 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 
 #### Modeling
 
+* NEW add dependency on array-utils (and drop duplicate functions)
 * Move slice to geometries 
 
 #### IO and Sub-packages
