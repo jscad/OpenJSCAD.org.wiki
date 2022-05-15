@@ -6,6 +6,7 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 * Move slice to geometries 
 * Remove Orthonormalbasis (rework functions that used Orthonormalbasis)
 * Rework vectorChar() and vectorText() to return array of path2 objects
+* Allow empty / sparse lists in all operations
 
 #### IO and Sub-packages
 
