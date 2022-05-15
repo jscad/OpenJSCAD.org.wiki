@@ -10,6 +10,8 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 * Unify offset and expand, and add a new parameter to control
 * Correct parameter names which are not camelCase
 * Remove axes parameter for ellipsoid (rework expand 3D)
+* Unify path2.create and path2.fromPoints
+* Unify poly3.create and poly3.fromPoints
 
 #### IO and Sub-packages
 
