@@ -36,6 +36,8 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 
 #### Core
 
+* NEW 'use' function to include / evaluate a single source file (remote loading)
+* Rework evaluation to support async functions, both cli and web
 * Rework to use NEW IO functionality
 * Rework to remove AMF support (if needed)
 
