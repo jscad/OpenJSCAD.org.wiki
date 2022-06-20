@@ -12,8 +12,22 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 * Remove axes parameter for ellipsoid (rework expand 3D)
 * Unify path2.create and path2.fromPoints
 * Unify poly3.create and poly3.fromPoints
+* NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
 * NEW add support for GLOBAL segments
 * NEW add support for GLOBAL EPS
+* NEW Connectors
+  * re-implement as supported geometry (anonymous object form)
+    * contains plane, and perpendicular (vector)
+    * created from...
+      * plane and perpendicular
+      * three points (of plane), and perpendicular
+      * closest point on GEOMETRY to POINT, and perpendicular
+  * adding attributes (name, id, etc) is possible
+  * usable as parameter to transforms; align, center, mirror, rotate, scale, translate ==> transform(mat4)
+* NEW Curves (See http://verbnurbs.com/ for inspiration)
+  * NEW arc
+  * NEW nurbs
+* NEW pipeline operation (see https://github.com/jscad/csg.js/issues/114 )
 
 #### IO and Sub-packages
 
