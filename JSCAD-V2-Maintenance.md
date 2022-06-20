@@ -18,7 +18,7 @@ Array Utils
 * [X] expose @jscad/array-utils in cli and web apps
 
 Modeling
-* new dependency; Array Utils (NOTE: These can be exposed as modeling/utils to maintain API)
+* V3 new dependency; Array Utils (NOTE: These can be exposed as modeling/utils to maintain API)
 * Math
   * [x] upgrade maths to mirror the API of glmatrix (no optional parameters)
   * [x] remove vec3.unit(), update libraries to use vec3.normalize() instead
@@ -32,8 +32,8 @@ Modeling
     * clone creates a new object using Object.assign()
   * [x] correct to retain user attributes (color, name, etc)
     * NOTE: applyTransforms() must reset transforms with a NEW mat4 allocation
-  * move slice to geometries
-* Connectors
+  * V3 move slice to geometries
+* V3 Connectors
   * re-implement as supported geometry (anonymous object form)
     * contains plane, and perpendicular (vector)
     * created from...
@@ -42,7 +42,7 @@ Modeling
       * closest point on GEOMETRY to POINT, and perpendicular
   * adding attributes (name, id, etc) is possible
   * usable as parameter to transforms; align, center, mirror, rotate, scale, translate ==> transform(mat4)
-* Curves (See http://verbnurbs.com/ for inspiration)
+* V3 Curves (See http://verbnurbs.com/ for inspiration)
   * NEW arc
   * NEW nurbs
 * Booleans
@@ -50,17 +50,17 @@ Modeling
   * dynamic ESP for boolean operations
   * [X] convert trees to ES5 Classes
   * [X] NEW scission() to break up solids into pieces #517
-  * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
+  * V3 union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
 * Expansions
   * rewrite 3D expand / contract
-  * NEW 3D offset
+  * V3 3D offset
 * Extrusions
   * [X] NEW projection() from 3D to 2D
 * Hulls
   * NEW 3D minkowski ?
 * Text
   * fix vectorChar() to return an array of segments just like vectorText() ?
-  * change vectorChar() and vectorText() to return array of path2 objects ?
+  * V3 change vectorChar() and vectorText() to return array of path2 objects
   * remove vectorChar() from exposed API ?
 * Primitives
   * [x] NEW triangle primitive
@@ -72,20 +72,20 @@ Modeling
   * [X] NEW measureCenterOfMass
   * [X] NEW measureBoundingSphere
   * [X] NEW measureDimensions; width, height, depth
-* NEW pipeline operation (see https://github.com/jscad/csg.js/issues/114 )
-* REMOVE
-  * Orthonormalbasis
+* V3 pipeline operation (see https://github.com/jscad/csg.js/issues/114 )
+* Others
+  * V3 Remove Orthonormalbasis
   * [X] isRetesselated attribute from geom3
 
 Core
-* add 'use' method to include / use a single source file (remote loading)
+* V3 add 'use' method to include / use a single source file (remote loading)
 * rework logic for drag-n-drop of STL file
   * conversion should happen BEFORE evaluation
   * conversions should create a new file system entry, which is passed into evaluation
   * add conversion task to worker thread?
 * [X] split out ‘most’ based code and move to web; observable-utils and sideEffects
 * [X] rework core to separate vtree
-* rework evaluation to support async functions, both cli and web
+* V3 rework evaluation to support async functions, both cli and web
 * [X] expose @jscad/array-utils as part of webRequire
 * [X] remove support for V1 designs => add meaning messages for incorrect exports
 
