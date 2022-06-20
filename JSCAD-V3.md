@@ -18,10 +18,12 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 #### IO and Sub-packages
 
 * Drop AMF support
+* NEW functionality for converting external formats to JSCAD (without using Core)
 
 #### Core
 
-* NEW functionality for converting external formats to JSCAD, with web worker support
+* Rework to use NEW IO functionality
+* Rework to remove AMF support (if needed)
 
 #### CLI Application 
 
