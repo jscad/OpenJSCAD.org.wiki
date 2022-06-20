@@ -1,5 +1,11 @@
 These are thoughts about V3 of JSCAD, which includes API breaking changes across several core libraries. In addition, applications may need changes in order to support core library changes.
 
+#### Packages
+
+* switch to Rollup (replace browserify)
+* create libraries with CommonJS / UMD / ES6 import bindings
+* publish CommonJS / UMD / ES6 librares
+
 #### Modeling
 
 * NEW add dependency on array-utils (and drop duplicate functions)
