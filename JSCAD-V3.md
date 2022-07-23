@@ -11,6 +11,7 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 * NEW add dependency on array-utils (and drop duplicate functions)
 * Move slice to geometries 
 * Remove Orthonormalbasis (rework functions that used Orthonormalbasis)
+  * ALTERNATIVE: create 'basis' object for providing to/from matrices
 * Rework vectorChar() and vectorText() to return array of path2 objects
 * Allow empty / sparse lists in all operations
 * Unify offset and expand, and add a new parameter to control
