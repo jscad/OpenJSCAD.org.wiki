@@ -12,7 +12,7 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 * Move slice to geometries 
 * Remove Orthonormalbasis (rework functions that used Orthonormalbasis)
   * ALTERNATIVE: create 'basis' object for providing to/from matrices
-* Rework vectorChar() and vectorText() to return array of path2 objects
+* Rework vectorChar() and vectorText() to return array of path2 objects #1067
 * Allow empty / sparse lists in all operations
 * Unify offset and expand, and add a new parameter to control
 * Correct parameter names which are not camelCase
