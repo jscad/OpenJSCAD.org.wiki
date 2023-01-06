@@ -9,6 +9,8 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 #### Modeling
 
 * NEW add dependency on array-utils (and drop duplicate functions)
+* [X] Rework poly2 into a complete geometry
+* Rework geom2 into a list of outlines
 * Move slice to geometries 
 * Remove Orthonormalbasis (rework functions that used Orthonormalbasis)
   * ALTERNATIVE: create 'basis' object for providing to/from matrices
@@ -38,9 +40,11 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 
 #### IO and Sub-packages
 
-* Drop AMF support
+* Drop AMF support / code
+* Drop GCODE support / code
+* Drop SCAD support / code
 * NEW functionality for converting external formats to JSCAD (separate functionality from Core)
-* publish all IO libraries
+* Package and publish all IO libraries
 
 #### Core
 
