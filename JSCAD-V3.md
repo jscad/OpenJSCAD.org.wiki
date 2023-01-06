@@ -2,9 +2,9 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 
 #### Packages
 
-* switch to Rollup (replace browserify)
-* create libraries with CommonJS / UMD / ES6 import bindings
-* publish CommonJS / UMD / ES6 librares
+* switch to Rollup (replace browserify) to package libraries with UMD / ES6 import bindings
+  * NOTE: web UI cannot use Rollup due to webworkify / most libraries
+* publish UMD / ES6 librares
 
 #### Modeling
 
