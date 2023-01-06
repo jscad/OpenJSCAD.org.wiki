@@ -60,9 +60,11 @@ These are thoughts about V3 of JSCAD, which includes API breaking changes across
 
 #### Web UI Application 
 
+* Create reusable viewer components
 * Rework to call main asynchronous 
 * Rework to remove AMF support
 
 #### Renderer
 
+* Adjust viewer for geom2 changes
 * NEW conversion and rendering of slice
