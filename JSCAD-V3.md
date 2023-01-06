@@ -1,4 +1,6 @@
-These are thoughts about V3 of JSCAD, which includes API breaking changes across several core libraries. In addition, applications may need changes in order to support core library changes.
+These are **thoughts** about V3 of JSCAD, which includes API breaking changes across several core libraries. Some of these **thoughts** may become impractical or undesirable, so consider everything in flux and changing.
+
+In addition, CLI / WEB applications will require changes in order to support the core library changes.
 
 #### Packages
 
