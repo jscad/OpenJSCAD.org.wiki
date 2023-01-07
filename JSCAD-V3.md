@@ -11,6 +11,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 #### Modeling
 
 * NEW add dependency on array-utils (and drop duplicate functions)
+* [X] Rework 2D booleans to use martinez
 * [X] Rework poly2 into a complete geometry
 * Rework geom2 into a list of outlines
 * Move slice to geometries 
