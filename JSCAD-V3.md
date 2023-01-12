@@ -13,7 +13,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * NEW add dependency on array-utils (and drop duplicate functions)
 * [X] Rework 2D booleans to use martinez
 * [X] Rework poly2 into a complete geometry
-* Rework geom2 into a list of outlines
+* [X] Rework geom2 into a list of outlines
 * Move slice to geometries 
 * Remove Orthonormalbasis (rework functions that used Orthonormalbasis)
   * ALTERNATIVE: create 'basis' object for providing to/from matrices
@@ -23,7 +23,8 @@ In addition, CLI / WEB applications will require changes in order to support the
 * Correct parameter names which are not camelCase
 * Remove axes parameter for ellipsoid (rework expand 3D)
 * Unify path2.create and path2.fromPoints
-* Unify poly3.create and poly3.fromPoints
+* [X] Unify poly3.create and poly3.fromPoints
+* [X] Unify geom2.create and geom2.fromPoints
 * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
 * NEW add support for GLOBAL segments
 * NEW add support for GLOBAL EPS
