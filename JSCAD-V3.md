@@ -14,7 +14,8 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] Rework 2D booleans to use martinez
 * [X] Rework poly2 into a complete geometry
 * [X] Rework geom2 into a list of outlines
-* Move slice to geometries 
+* [X] Rework slice into a list of contours
+* [X] Move slice to geometries 
 * Remove Orthonormalbasis (rework functions that used Orthonormalbasis)
   * ALTERNATIVE: create 'basis' object for providing to/from matrices
 * Rework vectorChar() and vectorText() to return array of path2 objects #1067
