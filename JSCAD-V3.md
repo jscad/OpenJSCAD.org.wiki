@@ -36,7 +36,7 @@ In addition, CLI / WEB applications will require changes in order to support the
       * plane and perpendicular
       * three points (of plane), and perpendicular
       * closest point on GEOMETRY to POINT, and perpendicular
-  * adding attributes (name, id, etc) is possible
+  * adding 'properties' (name, id, etc) is possible
   * usable as parameter to transforms; align, center, mirror, rotate, scale, translate ==> transform(mat4)
 * NEW Curves (See http://verbnurbs.com/ for inspiration)
   * NEW arc
@@ -56,7 +56,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 
 * NEW 'use' function to include / evaluate a single source file (remote loading)
 * Rework evaluation to support async functions, both cli and web
-* Rework to use NEW IO functionality
+* [X] Rework to use NEW IO functionality
 * Rework to remove AMF support (if needed)
 
 #### CLI Application 
