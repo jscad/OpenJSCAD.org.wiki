@@ -63,8 +63,8 @@ In addition, CLI / WEB applications will require changes in order to support the
 
 #### CLI Application 
 
-* Rework to call main asynchronous 
-* Rework to remove AMF support
+* [X] Rework to call main asynchronous 
+* [X] Rework to remove AMF support
 
 #### Web UI Application 
 
