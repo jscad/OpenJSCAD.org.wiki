@@ -56,6 +56,8 @@ In addition, CLI / WEB applications will require changes in order to support the
 
 * NEW 'use' function to include / evaluate a single source file (remote loading)
 * Rework evaluation to support async functions, both cli and web
+  * [X] cli evaluation requires dynamic import (async)
+  * web ??
 * [X] Rework to use NEW IO functionality
 * Rework to remove AMF support (if needed)
 
