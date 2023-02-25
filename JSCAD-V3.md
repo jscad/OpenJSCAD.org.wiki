@@ -23,7 +23,6 @@ In addition, CLI / WEB applications will require changes in order to support the
 * Unify offset and expand, and add a new parameter to control
 * Correct parameter names which are not camelCase
 * Remove axes parameter for ellipsoid (rework expand 3D)
-* Unify path2.create and path2.fromPoints
 * [X] Unify poly3.create and poly3.fromPoints
 * [X] Unify geom2.create and geom2.fromPoints
 * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
