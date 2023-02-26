@@ -21,7 +21,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * Rework vectorChar() and vectorText() to return array of path2 objects #1067
 * Allow empty / sparse lists in all operations
 * Unify offset and expand, and add a new parameter to control
-* Correct parameter names which are not camelCase
+* [X] Correct parameter names which are not camelCase
 * Remove axes parameter for ellipsoid (rework expand 3D)
 * [X] Unify poly3.create and poly3.fromPoints
 * [X] Unify geom2.create and geom2.fromPoints
