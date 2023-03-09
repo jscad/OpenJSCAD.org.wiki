@@ -16,8 +16,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] Rework geom2 into a list of outlines
 * [X] Rework slice into a list of contours
 * [X] Move slice to geometries 
-* Remove Orthonormalbasis (rework functions that used Orthonormalbasis)
-  * ALTERNATIVE: create 'basis' object for providing to/from matrices
+* [X] rework OrthonormaFormula for providing to/from matrices
 * Rework vectorChar() and vectorText() to return array of path2 objects #1067
 * Allow empty / sparse lists in all operations
 * Unify offset and expand, and add a new parameter to control
