@@ -10,6 +10,15 @@ In addition, CLI / WEB applications will require changes in order to support the
 
 #### Modeling
 
+| Geometry | V2 | V3 | Notes |
+| -------- | -------------  | ------ | --- |
+| geom2    | { sides: [[vec2, vec2],...] } | { outlines: [[vec2, ...], ...] } | transforms |
+| geom3    | { polygons: [poly3, ...] } | { polygons: [poly3, ...] } | transforms |
+| path2    | { points: [vec2, ...], isClosed: true } | { points: [vec2, ...], isClosed: true } | transforms |
+| poly2    | { vertices: [vec2, ...] } | { points: [vec2, ...] } | |
+| poly3    | { vertices: [vec3, ...] } | { vertices: [vec3, ...] } | |
+| slice    | { edges: [[vec3, vec3], ...] } | { contours: [[vec3, ...], ...] } | transforms |
+ 
 * NEW add dependency on array-utils (and drop duplicate functions)
 * [X] Rework 2D booleans to use martinez
 * [X] Rework poly2 into a complete geometry
