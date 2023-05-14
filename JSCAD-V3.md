@@ -54,7 +54,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 
 * Drop GCODE support / code
 * [X] NEW functionality for converting external formats to JSCAD (separate functionality from Core)
-* NEW 3MF deserializer
+* [X] NEW 3MF deserializer
 * Package and publish all IO libraries
 
 Note: AMF and SCAD packages will be kept but not included until someone ports the code to V3.
