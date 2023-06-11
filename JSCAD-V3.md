@@ -84,3 +84,14 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
 
 * Adjust viewer for geom2 changes
 * NEW conversion and rendering of slice
+
+### Website
+
+* Prepare to host both V2 and V3
+  * create V2 hosting area
+  * duplicate V2 WEBUI
+  * duplicate V2 DOCWIKI
+  * create website forward to V2
+* Publish V3
+  * create V3 hosting area
+  * ...
