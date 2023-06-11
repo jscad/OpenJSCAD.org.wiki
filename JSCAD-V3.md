@@ -26,7 +26,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] Rework slice into a list of contours
 * [X] Move slice to geometries 
 * [X] rework OrthonormaFormula for providing to/from matrices
-* Rework vectorChar() and vectorText() to return array of path2 objects #1067
+* [X] Rework vectorChar() and vectorText() to return array of path2 objects #1067
 * Allow empty / sparse lists in all operations
 * Unify offset and expand, and add a new parameter to control
 * [X] Correct parameter names which are not camelCase
@@ -72,6 +72,7 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
 
 * [X] Rework to call main asynchronous 
 * [X] Rework to remove AMF support
+* Rework conversions to deserialize geometries, not source
 
 #### Web UI Application 
 
