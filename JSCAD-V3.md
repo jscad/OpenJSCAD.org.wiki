@@ -82,7 +82,7 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
 
 #### Renderer
 
-* Adjust viewer for geom2 changes
+* [X] Adjust viewer for geom2 changes
 * NEW conversion and rendering of slice
 
 #### Website
