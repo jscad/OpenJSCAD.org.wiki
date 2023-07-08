@@ -66,7 +66,6 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
   * [X] cli evaluation requires dynamic import (async)
   * web ??
 * [X] Rework to use NEW IO functionality
-* Rework to remove AMF support (if needed)
 
 #### CLI Application 
 
