@@ -52,7 +52,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 
 #### IO and Sub-packages
 
-* Drop GCODE support / code
+* [X] Drop GCODE support / code
 * [X] NEW functionality for converting external formats to JSCAD (separate functionality from Core)
 * [X] NEW 3MF deserializer
 * Package and publish all IO libraries
