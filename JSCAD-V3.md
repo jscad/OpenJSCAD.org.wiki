@@ -28,6 +28,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] rework OrthonormaFormula for providing to/from matrices
 * [X] Rework vectorChar() and vectorText() to return array of path2 objects #1067
 * Allow empty / sparse lists in all operations
+* [X Allow empty geometries in all operations
 * [X] Unify offset and expand, and add a new parameter to control
 * [X] Correct parameter names which are not camelCase
 * Remove axes parameter for ellipsoid (rework expand 3D)
