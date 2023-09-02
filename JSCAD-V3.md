@@ -4,7 +4,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 
 #### Packages
 
-* switch to Rollup (replace browserify) to package libraries with UMD / ES6 import bindings
+* [X] switch to Rollup (replace browserify) to package libraries with UMD / ES6 import bindings
   * NOTE: web UI cannot use Rollup due to webworkify / most libraries
 * publish UMD / ES6 librares
 
@@ -51,14 +51,20 @@ In addition, CLI / WEB applications will require changes in order to support the
   * NEW nurbs
 * NEW pipeline operation (see https://github.com/jscad/csg.js/issues/114 )
 
-#### IO and Sub-packages
+#### IO Sub-packages
 
 * [X] Drop GCODE support / code
 * [X] NEW functionality for converting external formats to JSCAD (separate functionality from Core)
 * [X] NEW 3MF deserializer
-* Package and publish all IO libraries
+* [X] Package all IO libraries as UMD and ES modules
+* Publish all IO libraries
 
 Note: AMF and SCAD packages will be kept but not included until someone ports the code to V3.
+
+#### Utility Sub-packages
+
+* move array-utils out of utils
+* package as UMD and ES libraries
 
 #### Core
 
@@ -84,6 +90,7 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
 
 * [X] Adjust viewer for geom2 changes
 * NEW conversion and rendering of slice
+* [X] Package as UMD and ES libraries
 
 #### Website
 
