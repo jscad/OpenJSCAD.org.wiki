@@ -6,7 +6,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 
 * [X] switch to Rollup (replace browserify) to package libraries with UMD / ES6 import bindings
   * NOTE: web UI cannot use Rollup due to webworkify / most libraries
-* publish UMD / ES6 librares
+* [X] publish UMD / ES6 librares
 
 #### Modeling
 
@@ -60,14 +60,14 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] NEW functionality for converting external formats to JSCAD (separate functionality from Core)
 * [X] NEW 3MF deserializer
 * [X] Package all IO libraries as UMD and ES modules
-* Publish all IO libraries
+* [X] Publish all IO libraries
 
 Note: AMF and SCAD packages will be kept but not included until someone ports the code to V3.
 
 #### Utility Sub-packages
 
 * move array-utils out of utils
-* package as UMD and ES libraries
+* [X] package as UMD and ES libraries
 
 #### Core
 
