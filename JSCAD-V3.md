@@ -30,6 +30,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] Rework OrthonormaFormula for providing to/from matrices
 * [X] Rework vectorChar() and vectorText() to return array of path2 objects #1067
 * [X] Rework options to vectorChar() and vectorText() to align with the general API
+* [] Rework extrudeRotate to support axis rotation #1277 
 * Allow empty / sparse lists in all operations
 * [X] Allow empty geometries in all operations
 * [X] Unify offset and expand, and add a new parameter to control
