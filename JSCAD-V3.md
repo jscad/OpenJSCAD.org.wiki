@@ -30,12 +30,13 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] Rework OrthonormaFormula for providing to/from matrices
 * [X] Rework vectorChar() and vectorText() to return array of path2 objects #1067
 * [X] Rework options to vectorChar() and vectorText() to align with the general API
-* [] Rework extrudeRotate to support axis rotation #1277 
+* Rework extrudeRotate to support axis rotation #1277 
+* Rework expand 3D
 * Allow empty / sparse lists in all operations
 * [X] Allow empty geometries in all operations
 * [X] Unify offset and expand, and add a new parameter to control
 * [X] Correct parameter names which are not camelCase
-* Remove axes parameter for ellipsoid (rework expand 3D)
+* Remove axes parameter for ellipsoid
 * [X] Unify poly3.create and poly3.fromPoints
 * [X] Unify geom2.create and geom2.fromPoints
 * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
