@@ -32,7 +32,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] Rework options to vectorChar() and vectorText() to align with the general API
 * Rework extrudeRotate to support axis rotation #1277 
 * Rework expand 3D
-* Allow empty / sparse lists in all operations
+* [X] Allow empty / sparse lists in all operations
 * [X] Allow empty geometries in all operations
 * [X] Unify offset and expand, and add a new parameter to control
 * [X] Correct parameter names which are not camelCase
@@ -55,6 +55,7 @@ In addition, CLI / WEB applications will require changes in order to support the
   * NEW arc
   * NEW nurbs
 * NEW pipeline operation (see https://github.com/jscad/csg.js/issues/114 )
+* NEW simplify for path2/path3/geom2/geom3
 
 #### IO Sub-packages
 
