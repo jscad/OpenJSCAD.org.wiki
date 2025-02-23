@@ -57,6 +57,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * NEW pipeline operation (see https://github.com/jscad/csg.js/issues/114 )
 * NEW simplify for path2/path3/geom2/geom3 (see https://github.com/mourner/simplify-js and ??)
 * NEW scission for geom2
+* NEW path3 geometry for support of 3D arcs, etc
 
 #### IO Sub-packages
 
