@@ -39,6 +39,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * Remove axes parameter for ellipsoid
 * [X] Unify poly3.create and poly3.fromPoints
 * [X] Unify geom2.create and geom2.fromPoints
+* [] remove to/fromCompactBinary functions from geometries
 * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
 * NEW add support for GLOBAL segments
 * NEW add support for GLOBAL EPS
