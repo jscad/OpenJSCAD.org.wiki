@@ -72,7 +72,7 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
 
 #### Utility Sub-packages
 
-* move array-utils out of utils
+* [X] move array-utils out of utils
 * [X] package as UMD and ES libraries
 
 #### Core
