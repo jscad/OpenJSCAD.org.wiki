@@ -40,7 +40,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * Remove axes parameter for ellipsoid
 * [X] Unify poly3.create and poly3.fromPoints
 * [X] Unify geom2.create and geom2.fromPoints
-* [] remove to/fromCompactBinary functions from geometries
+* [X] remove to/fromCompactBinary functions from geometries
 * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
 * NEW add support for GLOBAL segments
 * NEW add support for GLOBAL EPS
@@ -88,6 +88,7 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
 
 * [X] Rework to call main asynchronous 
 * [X] Rework to remove AMF support
+* [X] Replace parameter parsing with Commander (new style)
 * Rework conversions to deserialize geometries, not source
 
 #### Web UI Application 
@@ -106,9 +107,9 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
 #### Website
 
 * Prepare to host both V2 and V3
-  * create V2 hosting area
-  * duplicate V2 WEBUI
-  * duplicate V2 DOCWIKI
+  * [X] create V2 hosting area
+  * [X] duplicate V2 WEBUI
+  * [X] duplicate V2 DOCWIKI
   * create website forward to V2
 * Publish V3
   * create V3 hosting area
