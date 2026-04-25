@@ -60,6 +60,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * NEW simplify for path2/path3/geom2/geom3 (see https://github.com/mourner/simplify-js and ??)
 * NEW scission for geom2
 * [X] NEW path3 geometry for support of 3D arcs, etc
+* NEW add resize() to transforms, much like align()
 
 #### IO Sub-packages
 
@@ -110,7 +111,9 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
   * [X] create V2 hosting area
   * [X] duplicate V2 WEBUI
   * [X] duplicate V2 DOCWIKI
-  * create website forward to V2
+  * NEW home page
 * Publish V3
-  * create V3 hosting area
-  * ...
+  * [X] create V3 hosting area
+  * [X] create V3 UI from jscadui
+  * [X] create V3 docs
+  * duplicate DOCWIKI for V3
