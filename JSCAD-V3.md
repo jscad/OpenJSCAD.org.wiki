@@ -69,6 +69,7 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] NEW 3MF deserializer
 * [X] Package all IO libraries as UMD and ES modules
 * [X] Publish all IO libraries
+* [] Add support for path3 to X3D and DXF IO packages
 
 Note: AMF and SCAD packages will be kept but not included until someone ports the code to V3.
 
