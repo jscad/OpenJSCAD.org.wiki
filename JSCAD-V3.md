@@ -69,7 +69,8 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] NEW 3MF deserializer
 * [X] Package all IO libraries as UMD and ES modules
 * [X] Publish all IO libraries
-* [] Add support for path3 to X3D and DXF IO packages
+* [] Add support for path3 to X3D IO packages
+* [] Add support for path3 to DXF IO packages
 
 Note: AMF and SCAD packages will be kept but not included until someone ports the code to V3.
 
@@ -80,10 +81,8 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
 
 #### Core
 
-* NEW 'use' function to include / evaluate a single source file (remote loading)
 * Rework evaluation to support async functions, both cli and web
   * [X] cli evaluation requires dynamic import (async)
-  * web ??
 * [X] Rework to use NEW IO functionality
 
 #### CLI Application 
@@ -112,9 +111,9 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
   * [X] create V2 hosting area
   * [X] duplicate V2 WEBUI
   * [X] duplicate V2 DOCWIKI
-  * NEW home page
+  * [X] NEW home page
 * Publish V3
   * [X] create V3 hosting area
   * [X] create V3 UI from jscadui
   * [X] create V3 docs
-  * duplicate DOCWIKI for V3
+  * [X] duplicate DOCWIKI for V3
