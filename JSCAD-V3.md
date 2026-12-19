@@ -20,7 +20,6 @@ In addition, CLI / WEB applications will require changes in order to support the
 | poly3    | { vertices: [vec3, ...] } | { vertices: [vec3, ...] } |  |
 | slice    | { edges: [[vec3, ...], ...] } | { contours: [[vec3, ...], ...] } |  |
  
-* NEW add dependency on array-utils (and drop duplicate functions)
 * [X] Rework 2D booleans to use martinez
 * [X] Rework poly2 into a complete geometry
 * [X] Rework geom2 into a list of outlines
@@ -58,7 +57,7 @@ In addition, CLI / WEB applications will require changes in order to support the
   * NEW nurbs
 * NEW pipeline operation (see https://github.com/jscad/csg.js/issues/114 )
 * NEW simplify for path2/path3/geom2/geom3 (see https://github.com/mourner/simplify-js and ??)
-* NEW scission for geom2
+* [X] NEW scission for geom2
 * [X] NEW path3 geometry for support of 3D arcs, etc
 * NEW add resize() to transforms, much like align()
 
@@ -95,14 +94,14 @@ Note: AMF and SCAD packages will be kept but not included until someone ports th
 #### Web UI Application 
 
 * Create reusable viewer components
-* Rework to call main asynchronous 
-* Rework to remove AMF support
+* [X] Rework to call main asynchronous 
+* [X] Rework to remove AMF support
 
 #### Renderer
 
 * [X] Adjust viewer for geom2 changes
-* NEW conversion and rendering of slice
-* NEW conversion and rendering of path3
+* [X] NEW conversion and rendering of slice
+* [X] NEW conversion and rendering of path3
 * [X] Package as UMD and ES libraries
 
 #### Website
