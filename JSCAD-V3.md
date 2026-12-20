@@ -30,19 +30,17 @@ In addition, CLI / WEB applications will require changes in order to support the
 * [X] Rework OrthonormaFormula for providing to/from matrices
 * [X] Rework vectorChar() and vectorText() to return array of path2 objects #1067
 * [X] Rework options to vectorChar() and vectorText() to align with the general API
-* Rework extrudeRotate to support axis rotation #1277 
+* [X] Rework extrudeRotate to support axis rotation #1277 
 * Rework expand 3D
 * [X] Allow empty / sparse lists in all operations
 * [X] Allow empty geometries in all operations
 * [X] Unify offset and expand, and add a new parameter to control
 * [X] Correct parameter names which are not camelCase
-* Remove axes parameter for ellipsoid
+* Remove axis parameter for ellipsoid
 * [X] Unify poly3.create and poly3.fromPoints
 * [X] Unify geom2.create and geom2.fromPoints
 * [X] remove to/fromCompactBinary functions from geometries
 * NEW union / intersect / subtract for paths (See http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Paths-Combining.html)
-* NEW add support for GLOBAL segments
-* NEW add support for GLOBAL EPS
 * NEW Connectors
   * re-implement as supported geometry (anonymous object form)
     * contains plane, and perpendicular (vector)
@@ -53,10 +51,9 @@ In addition, CLI / WEB applications will require changes in order to support the
   * adding 'properties' (name, id, etc) is possible
   * usable as parameter to transforms; align, center, mirror, rotate, scale, translate ==> transform(mat4)
 * NEW Curves (See http://verbnurbs.com/ for inspiration)
-  * NEW arc
-  * NEW nurbs
 * NEW pipeline operation (see https://github.com/jscad/csg.js/issues/114 )
 * NEW simplify for path2/path3/geom2/geom3 (see https://github.com/mourner/simplify-js and ??)
+* NEW smoothing for path2/path3/geom2/geom3
 * [X] NEW scission for geom2
 * [X] NEW path3 geometry for support of 3D arcs, etc
 * NEW add resize() to transforms, much like align()
